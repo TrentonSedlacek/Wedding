@@ -6,7 +6,8 @@
 :root {
   --bg: #f3f5f2; --panel: #ffffff; --ink: #1d2620; --muted: #5d6a61; --line: #c9d1ca;
   --land: #e9ede7; --county: #b9c3bb; --state: #56625a;
-  --b1: #1f4a35; --b2: #3f7a57; --b3: #8cb796; --b4: #c4703f; --origin: #7a1f2b;
+  --b1: #1f4a35; --b2: #3f7a57; --b3: #6f9f7c; --b4: #b5602f; --origin: #7a1f2b;
+  --a1: #b7cdbd; --a2: #cddcd0; --a3: #dfe8e0; --a4: #f0e0d3;
   --halo: #f3f5f2;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
   --body: "Public Sans", system-ui, sans-serif;
@@ -14,11 +15,13 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #121714; --panel: #1a211c; --ink: #e6ebe6; --muted: #9aa79e; --line: #2f3a33;
   --land: #18201b; --county: #34413a; --state: #8a988f;
-  --b1: #6fbf8f; --b2: #3f8a61; --b3: #2a5a40; --b4: #d98a5a; --origin: #e0707f; --halo: #121714; color-scheme: dark } }
+  --b1: #8fd3a8; --b2: #5fae80; --b3: #3f8a61; --b4: #e09060; --origin: #f08a97; --halo: #121714;
+  --a1: #2c4a37; --a2: #24392b; --a3: #1d2b22; --a4: #33261d; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #121714; --panel: #1a211c; --ink: #e6ebe6; --muted: #9aa79e; --line: #2f3a33;
   --land: #18201b; --county: #34413a; --state: #8a988f;
-  --b1: #6fbf8f; --b2: #3f8a61; --b3: #2a5a40; --b4: #d98a5a; --origin: #e0707f; --halo: #121714; color-scheme: dark }
+  --b1: #8fd3a8; --b2: #5fae80; --b3: #3f8a61; --b4: #e09060; --origin: #f08a97; --halo: #121714;
+  --a1: #2c4a37; --a2: #24392b; --a3: #1d2b22; --a4: #33261d; color-scheme: dark }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.5; }
 .wrap { max-width: 1100px; margin: 0 auto; padding-block: 24px 40px;
   padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
@@ -77,7 +80,7 @@ circle.hit { stroke: var(--origin); stroke-width: 2.5px; }
     <div class="tablebox"><table id="ctab"><thead><tr><th>County</th><th>State</th><th class="n">Towns</th><th class="n">Nearest</th><th class="n">Farthest</th></tr></thead><tbody></tbody></table></div>
   </section>
 
-  <p class="note">Drive times: Valhalla routing on OpenStreetMap roads (the FOSSGIS public server), no traffic, read Nov 29, 2026. Lincoln reads 58 minutes. Shading is a grid of points about 4 miles apart, so its edge is approximate; the town dots are routed one by one. Towns are the Census 2024 Gazetteer places (cities, villages and unincorporated places), placed at each one's center. County lines: Census 2023 cartographic boundaries.</p>
+  <p class="note">Drive times: Valhalla routing on OpenStreetMap roads (the FOSSGIS public server), no traffic, read Nov 29, 2026. Lincoln reads 58 minutes. The shaded areas within 30 and 60 minutes are the routing server's own drive-time areas. It stops at 60 minutes, so the 90 and 100 minute areas are built from 30 and 40 minute areas drawn outward from 36 points on the 60 minute edge, and read a little small between those points. The town dots are routed one by one and are the exact figures. Towns are the Census 2024 Gazetteer places (cities, villages and unincorporated places), placed at each one's center. County lines: Census 2023 cartographic boundaries.</p>
 </div>
 
 <script>
@@ -90,7 +93,7 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const BANDS = [["b1", "Within 30 min"], ["b2", "30 to 60 min"], ["b3", "60 to 90 min"], ["b4", "90 to 100 min (boundary)"]];
 
 el("rect", { x: 0, y: 0, width: D.W, height: D.H, fill: "var(--land)" });
-for (const [b] of BANDS) el("path", { d: D.cells[b], fill: `var(--${b})`, "fill-opacity": b === "b4" ? .45 : .55, stroke: "none" });
+for (const b of ["b4", "b3", "b2", "b1"]) el("path", { d: D.cells[b], fill: `var(--a${b[1]})`, stroke: "none" });
 el("path", { d: D.countyPath, fill: "none", stroke: "var(--county)", "stroke-width": .8 });
 el("path", { d: D.statePath, fill: "none", stroke: "var(--state)", "stroke-width": 1.8 });
 for (const s of D.stateLabels) { const t = el("text", { x: s.x, y: s.y, class: "state-label", "text-anchor": "middle" }); t.textContent = s.t; }

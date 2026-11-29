@@ -1,6 +1,6 @@
 """Builds maps/area-map.html: the drive-time area, counties and towns.
 
-Inputs: data/towns.csv, data/grid.csv and the Census cartographic boundary
+Inputs: data/towns.csv, data/shade.json (scripts/shade.py) and the Census cartographic boundary
 shapefiles (cb_2023_us_county_500k for assigning towns to counties,
 cb_2023_us_county_20m and cb_2023_us_state_20m for drawing). Also writes the
 county of each town back into data/towns.csv.
@@ -88,18 +88,19 @@ def main(cb_dir, html_out):
     st = shapefile.Reader(f"{cb_dir}/cb_2023_us_state_20m")
     states = "".join(path_of(sr.shape) for sr in st.iterShapeRecords() if sr.record["STATEFP"] in STATES)
 
-    grid = list(csv.DictReader(open("data/grid.csv")))
-    step = abs(float(grid[1]["lat"]) - float(grid[0]["lat"])) or 0.06
-    cells = {cls: [] for _, cls in BANDS}
-    for g in grid:
-        if not g["drive_min"]:
-            continue
-        cls = band(float(g["drive_min"]))
-        if cls:
-            la, lo = float(g["lat"]), float(g["lon"])
-            x1, y1 = xy(la + step / 2, lo - step / COS / 2)
-            x2, y2 = xy(la - step / 2, lo + step / COS / 2)
-            cells[cls].append(f"M{x1},{y1}H{x2}V{y2}H{x1}Z")
+    shade = json.load(open("data/shade.json"))
+    cells = {}
+    for mins, cls in BANDS:
+        d = []
+        for ring in shade[str(mins)]:
+            pts_, last = [], None
+            for lon, lat in ring:
+                p = xy(lat, lon)
+                if last is None or abs(p[0] - last[0]) + abs(p[1] - last[1]) >= 1.5:
+                    pts_.append(p); last = p
+            if len(pts_) > 2:
+                d.append("M" + "L".join(f"{x},{y}" for x, y in pts_) + "Z")
+        cells[cls] = "".join(d)
 
     pts = []
     for t in towns:
@@ -118,7 +119,7 @@ def main(cb_dir, html_out):
     county_rows = sorted(({"c": c, "s": s, "n": len(v), "lo": min(v), "hi": max(v)} for (c, s), v in by_county.items()),
                          key=lambda r: r["lo"])
     data = {"W": W, "H": H, "ox": ox, "oy": oy, "towns": pts, "counties": county_rows,
-            "cells": {k: "".join(v) for k, v in cells.items()}, "countyPath": counties, "statePath": states,
+            "cells": cells, "countyPath": counties, "statePath": states,
             "stateLabels": [dict(zip("txy", (n, *xy(la, lo)))) for n, la, lo in
                             [("NEBRASKA", 41.95, -97.55), ("IOWA", 42.0, -94.75), ("MISSOURI", 40.15, -94.75), ("KANSAS", 39.98, -96.9)]]}
     tpl = open(__file__.rsplit("/", 1)[0] + "/area_map_template.html").read()
