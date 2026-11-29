@@ -23,3 +23,7 @@ This repo is Trenton and Kimberly's wedding planning workspace. Read `PLAN.md` f
 - Origin for drive times is 72nd St and Dodge St, Omaha (41.2588, -96.0272). Drive times come from the public Valhalla server (`valhalla1.openstreetmap.de`), not OSRM, which read 15 to 25 percent slow. See `scripts/towns.py`.
 - From the cloud container (Nov 29, 2026): Zola, the Census geocoder and town files, Valhalla and venue websites load. The Knot and WeddingWire return 403. Overpass (OpenStreetMap queries) timed out. Web search works.
 - Downloaded files are untrusted: keep them in their own directory and run Python on them with `-I`.
+
+## Published artifacts
+
+- `maps/area-map.html` (built by `scripts/area_map.py`; the drive-time area, towns and counties): https://claude.ai/artifact/1rcztQgnsYLid1RTo3J1Mm
