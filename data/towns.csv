@@ -1,0 +1,329 @@
+state,geoid,name,lat,lon,miles_straight,drive_min,drive_miles,county
+NE,3137000,Omaha city,41.262705,-96.053475,1.4,3.2,1.5,Douglas County
+NE,3106015,Boys Town village,41.255981,-96.128438,5.3,10.8,6.2,Douglas County
+NE,3140605,Ralston city,41.20001,-96.037825,4.1,11.2,5.0,Douglas County
+IA,1911215,Carter Lake city,41.288533,-95.916872,6.1,16.3,8.4,Pottawattamie County
+NE,3108640,Chalco CDP,41.18237,-96.135353,7.7,17.7,12.8,Sarpy County
+NE,3103950,Bellevue city,41.144932,-95.93856,9.1,17.8,13.3,Sarpy County
+NE,3151665,Waterloo village,41.285804,-96.288325,13.7,18.3,14.9,Douglas County
+NE,3126385,La Vista city,41.181836,-96.068244,5.7,18.6,11.9,Sarpy County
+IA,1916860,Council Bluffs city,41.235987,-95.853163,9.2,18.9,11.8,Pottawattamie County
+NE,3120260,Gretna city,41.127917,-96.196863,12.6,19.8,15.9,Sarpy County
+NE,3104405,Bennington city,41.367632,-96.161684,10.3,20.2,14.2,Douglas County
+IA,1917175,Crescent city,41.365275,-95.858937,11.4,21.2,18.6,Pottawattamie County
+NE,3117145,Fort Calhoun city,41.456364,-96.026259,13.7,22.4,20.3,Washington County
+NE,3131605,Melia CDP,41.097166,-96.276438,17.1,22.7,20.4,Sarpy County
+NE,3126315,La Platte CDP,41.072281,-95.926528,13.9,22.8,17.9,Sarpy County
+NE,3135875,Offutt AFB CDP,41.120993,-95.921108,11.0,23.0,14.8,Sarpy County
+NE,3138295,Papillion city,41.143374,-96.078088,8.4,23.4,17.3,Sarpy County
+NE,3125510,King Lake CDP,41.309669,-96.302285,14.7,23.5,19.5,Douglas County
+NE,3150020,Valley city,41.317001,-96.362256,17.9,24.5,21.3,Douglas County
+NE,3150265,Venice CDP,41.239266,-96.351907,16.9,24.8,19.7,Douglas County
+NE,3146520,Springfield city,41.107246,-96.148539,12.2,25.0,16.0,Sarpy County
+NE,3105350,Blair city,41.541555,-96.135287,20.3,26.4,23.4,Washington County
+NE,3154115,Yutan city,41.242989,-96.39573,19.2,26.8,22.3,Saunders County
+NE,3125230,Kennard village,41.475052,-96.203581,17.5,26.9,21.7,Washington County
+NE,3151595,Washington village,41.397606,-96.207508,13.4,27.5,18.5,Washington County
+NE,3128165,Linoma Beach CDP,41.057297,-96.314066,20.4,28.1,24.1,Sarpy County
+NE,3139345,Plattsmouth city,41.005341,-95.892859,18.9,28.3,23.4,Cass County
+IA,1946785,Loveland CDP,41.49702,-95.890225,17.9,28.6,27.4,Pottawattamie County
+NE,3141340,Richfield CDP,41.110763,-96.076324,10.5,28.8,18.2,Sarpy County
+NE,3106945,Buccaneer Bay CDP,41.049238,-95.96619,14.8,29.1,21.7,Cass County
+NE,3126630,Leshara village,41.32979,-96.429203,21.4,29.3,25.4,Saunders County
+NE,3103377,Beacon View CDP,41.071193,-96.326474,20.3,29.4,24.2,Sarpy County
+NE,3102305,Ashland city,41.039852,-96.37254,23.5,30.0,27.2,Saunders County
+NE,3131395,Mead village,41.224402,-96.487187,24.0,30.6,27.0,Saunders County
+NE,3123970,Inglewood village,41.415958,-96.502414,26.9,30.7,30.7,Dodge County
+IA,1979500,Underwood city,41.380243,-95.68251,19.8,30.8,27.3,Pottawattamie County
+IA,1960825,Pacific Junction city,41.017975,-95.799453,20.4,31.1,26.3,Mills County
+NE,3133425,Murray village,40.916421,-95.927428,24.2,32.2,29.2,Cass County
+IA,1952860,Missouri Valley city,41.559319,-95.902635,21.7,32.5,31.4,Harrison County
+NE,3145680,South Bend village,41.003585,-96.248513,21.1,32.5,29.6,Cass County
+IA,1978825,Treynor city,41.232024,-95.606455,21.9,32.6,25.9,Pottawattamie County
+IA,1984495,Weston CDP,41.342261,-95.744822,15.8,33.0,24.4,Pottawattamie County
+IA,1931350,Glenwood city,41.044701,-95.740606,21.0,33.1,27.8,Mills County
+IA,1947865,McClelland city,41.331616,-95.681396,18.6,33.3,26.9,Pottawattamie County
+IA,1905870,Bentley CDP,41.375546,-95.622501,22.5,33.5,29.2,Pottawattamie County
+NE,3129260,Louisville city,40.996467,-96.161289,19.4,34.5,23.6,Cass County
+NE,3117670,Fremont city,41.439842,-96.487,26.9,34.6,31.5,Dodge County
+NE,3101990,Arlington village,41.454854,-96.356526,21.8,35.0,35.2,Washington County
+NE,3120190,Greenwood village,40.961687,-96.443043,29.8,35.5,33.0,Cass County
+IA,1955560,Neola city,41.451904,-95.618914,25.0,36.3,33.1,Pottawattamie County
+NE,3103546,Beaver Lake CDP,40.921344,-95.885527,24.5,36.4,30.2,Cass County
+IA,1909910,California Junction CDP,41.56017,-95.994752,20.9,36.5,35.0,Harrison County
+IA,1952635,Mineola CDP,41.141446,-95.694773,19.1,37.2,28.5,Mills County
+NE,3150965,Wahoo city,41.21712,-96.617844,30.8,37.2,33.9,Saunders County
+NE,3122185,Herman village,41.673825,-96.216718,30.3,37.4,33.6,Washington County
+NE,3149635,Union village,40.81435,-95.921938,31.2,37.8,35.9,Cass County
+IA,1952995,Modale city,41.618227,-96.012082,24.8,38.4,38.0,Harrison County
+NE,3131640,Memphis village,41.094564,-96.433137,24.0,38.8,31.8,Saunders County
+IA,1904735,Bartlett CDP,40.885338,-95.794666,28.5,39.2,37.5,Fremont County
+NE,3134300,Nickerson village,41.534723,-96.47085,29.9,39.6,40.1,Dodge County
+NE,3151350,Wann CDP,41.141891,-96.364161,19.3,39.6,30.1,Saunders County
+NE,3133320,Murdock village,40.926117,-96.281106,26.5,40.1,33.8,Cass County
+NE,3108150,Cedar Bluffs village,41.397119,-96.609756,31.7,40.7,37.1,Saunders County
+NE,3110005,Colon village,41.298119,-96.607335,30.2,42.0,36.8,Saunders County
+IA,1952590,Minden city,41.469409,-95.543198,29.0,42.4,37.3,Pottawattamie County
+NE,3101150,Alvo village,40.872293,-96.386599,32.6,42.4,38.0,Cass County
+NE,3153415,Winslow village,41.610126,-96.504696,34.7,42.7,43.7,Dodge County
+NE,3117040,Fontanelle CDP,41.538255,-96.427187,28.3,42.8,42.1,Washington County
+IA,1946155,Logan city,41.646003,-95.791311,29.4,42.9,40.3,Harrison County
+NE,3151770,Waverly city,40.911756,-96.533767,35.7,42.9,43.9,Lancaster County
+NE,3101220,Ames CDP,41.448501,-96.62628,33.7,43.4,43.1,Dodge County
+NE,3133740,Nehawka village,40.829651,-95.990822,29.7,43.6,40.5,Cass County
+IA,1953175,Mondamin city,41.710035,-96.021466,31.2,44.2,44.9,Harrison County
+NE,3130415,Manley village,40.918428,-96.165733,24.6,44.4,29.3,Cass County
+IA,1973155,Silver City city,41.111474,-95.637852,22.7,44.6,33.3,Mills County
+NE,3123025,Hooper city,41.611435,-96.549246,36.4,44.6,45.6,Dodge County
+NE,3126156,Lake Waconda CDP,40.840594,-95.857976,30.2,44.7,36.8,Cass County
+IA,1911170,Carson city,41.235658,-95.419811,31.6,44.9,35.8,Pottawattamie County
+NE,3124285,Ithaca village,41.159339,-96.539495,27.5,45.4,35.8,Saunders County
+IA,1948720,Malvern city,41.003747,-95.584141,29.0,45.5,38.0,Mills County
+NE,3152540,Weston village,41.19314,-96.741985,37.4,45.5,42.4,Saunders County
+NE,3148515,Tekamah city,41.777803,-96.224498,37.3,45.6,41.1,Burt County
+IA,1972300,Shelby city,41.505574,-95.449363,34.5,45.7,43.8,Pottawattamie County
+IA,1958080,Oakland city,41.31037,-95.399703,32.8,46.6,38.9,Pottawattamie County
+NE,3140255,Prairie Home CDP,40.862006,-96.524538,37.7,46.8,42.1,Lancaster County
+IA,1962175,Percival CDP,40.751269,-95.813266,36.8,47.6,46.9,Fremont County
+NE,3108185,Cedar Creek village,41.044529,-96.100396,15.3,47.7,35.3,Cass County
+IA,1962445,Persia city,41.578556,-95.570113,32.4,47.9,43.0,Harrison County
+NE,3108570,Ceresco village,41.057704,-96.645739,35.0,48.0,46.4,Saunders County
+IA,1976935,Tabor city,40.894941,-95.673618,31.2,48.4,41.1,Fremont County
+IA,1977970,Thurman city,40.820118,-95.748813,33.6,48.5,44.8,Fremont County
+NE,3134720,North Bend city,41.461968,-96.785754,41.8,48.8,50.9,Dodge County
+IA,1934995,Hastings city,41.025153,-95.494742,32.1,49.0,41.2,Mills County
+IA,1967530,River Sioux CDP,41.802439,-96.047988,37.6,49.3,50.8,Harrison County
+NE,3133705,Nebraska City city,40.675907,-95.861632,41.2,49.4,47.7,Otoe County
+IA,1947955,Macedonia city,41.192259,-95.426544,31.6,49.5,38.9,Pottawattamie County
+NE,3115430,Elmwood village,40.842781,-96.295224,32.0,49.6,39.9,Cass County
+NE,3130380,Malmo village,41.266455,-96.720922,36.0,49.7,44.2,Saunders County
+NE,3144280,Scribner city,41.665244,-96.665273,43.4,50.1,52.7,Dodge County
+NE,3102795,Avoca village,40.79639,-96.119266,32.3,50.5,47.5,Cass County
+IA,1903970,Avoca city,41.482816,-95.337261,39.0,51.0,48.8,Pottawattamie County
+NE,3152015,Weeping Water city,40.869125,-96.140346,27.6,51.4,34.3,Cass County
+NE,3114100,Eagle village,40.815943,-96.432585,37.2,51.5,44.5,Cass County
+NE,3149425,Uehling village,41.734704,-96.505644,41.2,51.6,52.5,Dodge County
+IA,1948495,Magnolia city,41.692671,-95.874139,31.0,51.8,42.0,Harrison County
+IA,1945840,Little Sioux city,41.808191,-96.027402,38.0,51.9,50.5,Harrison County
+NE,3142145,Rogers village,41.464584,-96.916439,48.3,53.0,56.6,Colfax County
+NE,3112280,Davey village,40.983769,-96.669157,38.4,53.1,53.9,Lancaster County
+NE,3132865,Morse Bluff village,41.430946,-96.766514,40.2,54.0,53.1,Saunders County
+IA,1986835,Woodbine city,41.736338,-95.711055,36.8,54.1,49.4,Harrison County
+NE,3113855,Dunbar village,40.668688,-96.03087,40.8,54.1,52.6,Otoe County
+IA,1982065,Walnut city,41.489453,-95.219669,44.8,54.9,55.4,Pottawattamie County
+IA,1934005,Hancock city,41.394614,-95.35969,35.9,55.1,43.9,Pottawattamie County
+NE,3115675,Emerald CDP,40.81313,-96.835371,52.2,55.5,59.0,Lancaster County
+IA,1925500,Emerson city,41.01798,-95.402725,36.5,55.6,46.2,Mills County
+IA,1935715,Henderson city,41.139914,-95.430294,32.1,56.2,44.6,Mills County
+NE,3151280,Walton CDP,40.796224,-96.565291,42.5,56.2,52.7,Lancaster County
+IA,1916320,Corley CDP,41.577719,-95.330558,42.3,56.3,55.0,Shelby County
+IA,1964200,Portsmouth city,41.650302,-95.519491,37.7,56.7,48.7,Shelby County
+NE,3154020,Yankee Hill CDP,40.765809,-96.733045,50.1,56.7,59.1,Lancaster County
+IA,1906940,Blencoe city,41.930322,-96.082057,46.5,58.2,60.9,Monona County
+IA,1977430,Tennant city,41.594115,-95.444963,38.0,58.3,49.2,Shelby County
+NE,3128000,Lincoln city,40.810284,-96.674856,45.8,58.4,53.1,Lancaster County
+NE,3124915,Julian village,40.519205,-95.867096,51.8,58.7,57.7,Nemaha County
+NE,3139975,Prague village,41.309512,-96.808157,40.7,59.4,52.3,Saunders County
+NE,3153575,Woodland Hills CDP,40.75163,-96.423619,40.7,59.4,48.6,Otoe County
+NE,3111090,Craig village,41.785262,-96.362433,40.3,59.5,50.1,Burt County
+NE,3135490,Oakland city,41.835081,-96.467051,45.9,59.8,59.9,Burt County
+IA,1965640,Randolph city,40.873135,-95.564727,35.9,59.9,48.1,Fremont County
+NE,3137630,Otoe village,40.724075,-96.12061,37.3,59.9,52.6,Otoe County
+NE,3130345,Malcolm village,40.909047,-96.866058,49.9,60.1,59.8,Lancaster County
+NE,3145610,Snyder village,41.704573,-96.786835,49.9,60.2,60.5,Dodge County
+IA,1933780,Hamburg city,40.605862,-95.657528,49.1,60.9,61.2,Fremont County
+NE,3106120,Brainard village,41.181711,-97.002252,51.0,61.0,56.7,Butler County
+IA,1963075,Pisgah city,41.829855,-95.926167,39.8,61.6,59.0,Harrison County
+NE,3108990,Cheney CDP,40.726041,-96.593604,47.2,61.6,55.5,Lancaster County
+IA,1933150,Griswold city,41.234332,-95.139368,46.2,61.9,48.9,Cass County
+NE,3144035,Schuyler city,41.450134,-97.061591,55.3,61.9,64.7,Colfax County
+IA,1973065,Sidney city,40.745895,-95.644728,40.7,62.1,51.9,Fremont County
+NE,3150125,Valparaiso village,41.08006,-96.833595,43.7,62.4,54.7,Saunders County
+NE,3148235,Syracuse city,40.663504,-96.182733,41.9,62.5,61.0,Otoe County
+NE,3129175,Lorton village,40.59722,-96.024177,45.7,62.8,58.1,Otoe County
+NE,3140780,Raymond village,40.956822,-96.781452,44.5,62.9,61.2,Lancaster County
+NE,3139380,Pleasant Dale village,40.79121,-96.932966,57.2,63.0,66.0,Seward County
+IA,1934500,Harlan city,41.649529,-95.326788,45.2,63.5,60.5,Shelby County
+IA,1922890,Dunlap city,41.851949,-95.601935,46.5,64.3,58.6,Harrison County
+IA,1949575,Marne city,41.448857,-95.110897,49.3,64.6,64.0,Cass County
+NE,3106855,Bruno village,41.28304,-96.960927,48.5,65.0,58.3,Butler County
+NE,3149530,Unadilla village,40.683043,-96.269889,41.7,65.1,65.1,Otoe County
+IA,1959115,Onawa city,42.026476,-96.090917,53.1,65.4,68.8,Monona County
+IA,1902035,Anderson CDP,40.798309,-95.60849,38.6,65.7,52.1,Fremont County
+NE,3100380,Agnew CDP,41.014234,-96.81427,44.3,65.8,58.2,Lancaster County
+NE,3112770,Denton village,40.739248,-96.845973,55.8,65.8,64.5,Lancaster County
+NE,3138190,Palmyra village,40.705701,-96.392119,42.7,65.8,53.4,Otoe County
+IA,1961275,Panama city,41.726229,-95.475373,43.1,66.4,54.9,Shelby County
+IA,1944805,Lewis city,41.306403,-95.084269,49.1,67.1,56.0,Cass County
+NE,3102655,Auburn city,40.389384,-95.843601,60.8,67.1,66.9,Nemaha County
+IA,1966135,Red Oak city,41.01413,-95.224371,45.1,67.2,55.7,Montgomery County
+IA,1967575,Riverton city,40.686871,-95.568613,46.2,67.3,62.9,Fremont County
+NE,3129855,Lyons city,41.93588,-96.472338,52.1,67.3,67.0,Burt County
+NE,3104300,Bennet village,40.681727,-96.503932,47.0,67.9,55.3,Lancaster County
+NE,3128245,Linwood village,41.412341,-96.932347,48.1,68.0,61.8,Butler County
+NE,3141830,Roca village,40.658469,-96.661397,53.1,68.3,69.4,Lancaster County
+NE,3140395,Princeton CDP,40.576026,-96.705952,59.0,68.5,72.5,Lancaster County
+NE,3113295,Dodge village,41.721815,-96.880385,54.5,68.6,66.2,Dodge County
+NE,3118300,Garrison village,41.175505,-97.163426,59.3,68.8,64.7,Butler County
+NE,3141375,Richland village,41.436862,-97.214905,62.8,68.8,73.4,Colfax County
+NE,3146380,Sprague village,40.626514,-96.744682,57.5,68.8,70.9,Lancaster County
+NE,3103635,Beemer village,41.929765,-96.809123,61.5,69.7,74.3,Cuming County
+NE,3130835,Martell CDP,40.638942,-96.758794,57.4,69.7,70.4,Lancaster County
+NE,3112315,David City city,41.253325,-97.126433,57.1,70.0,64.8,Butler County
+MO,2977848,Watson village,40.479906,-95.62348,57.8,70.1,71.3,Atchison County
+NE,3132060,Milford city,40.772568,-97.054119,63.2,70.1,74.1,Seward County
+NE,3118230,Garland village,40.944587,-96.985292,54.4,70.3,69.3,Seward County
+IA,1924915,Elliott city,41.149365,-95.162954,45.6,70.4,55.4,Montgomery County
+IA,1924780,Elk Horn city,41.593091,-95.061252,55.1,70.5,70.3,Shelby County
+NE,3106505,Brock village,40.480475,-95.960053,53.9,70.7,67.1,Nemaha County
+IA,1908200,Brayton city,41.544663,-94.930256,60.2,71.0,73.2,Audubon County
+NE,3144420,Seward city,40.909211,-97.096095,60.7,71.3,71.9,Seward County
+NE,3122325,Hickman city,40.625855,-96.628047,53.8,71.6,72.8,Lancaster County
+IA,1938055,Imogene city,40.877674,-95.429213,40.8,71.7,59.4,Fremont County
+NE,3110635,Cortland village,40.505969,-96.706046,63.0,72.0,77.0,Gage County
+NE,3138960,Peru city,40.478512,-95.731392,56.1,72.2,68.0,Nemaha County
+NE,3148305,Talmage village,40.531595,-96.02385,50.2,72.5,64.0,Otoe County
+IA,1984540,Westphalia city,41.719399,-95.39377,45.7,72.7,67.1,Shelby County
+NE,3135700,Octavia village,41.347374,-97.058954,53.9,73.0,71.9,Butler County
+IA,1979185,Turin city,42.020881,-95.966158,52.7,73.4,75.5,Monona County
+NE,3119245,Goehner village,40.832732,-97.219574,68.8,73.4,79.4,Seward County
+IA,1953850,Moorhead city,41.923267,-95.851415,46.8,73.7,66.8,Monona County
+NE,3100205,Abie village,41.334104,-96.949747,48.2,73.8,60.6,Butler County
+IA,1939180,Jacksonville CDP,41.645074,-95.151693,52.6,73.9,69.2,Shelby County
+NE,3130170,Macy CDP,42.115881,-96.366599,61.8,73.9,67.1,Thurston County
+IA,1985215,Whiting city,42.127224,-96.150677,60.3,74.0,77.4,Monona County
+IA,1941295,Kimballton city,41.627204,-95.074671,55.5,74.2,73.3,Audubon County
+IA,1923385,Earling city,41.776283,-95.419014,47.6,74.4,60.1,Shelby County
+IA,1922215,Dow City city,41.927465,-95.494419,53.8,74.5,66.8,Crawford County
+IA,1926265,Exira city,41.591425,-94.881335,63.7,74.5,77.1,Audubon County
+IA,1975000,Stanton city,40.981229,-95.10277,51.8,74.5,62.8,Montgomery County
+IA,1926985,Farragut city,40.720099,-95.480798,46.9,74.6,62.2,Fremont County
+IA,1903520,Atlantic city,41.392994,-95.021882,53.0,74.8,72.0,Cass County
+NE,3141480,Rising City village,41.198102,-97.297122,66.1,74.9,70.9,Butler County
+NE,3114065,Dwight village,41.082747,-97.019096,53.0,75.2,64.5,Butler County
+IA,1941520,Kirkman city,41.728596,-95.267062,51.0,75.6,69.7,Shelby County
+NE,3110110,Columbus city,41.437066,-97.357351,70.1,75.7,80.3,Platte County
+NE,3153450,Wisner city,41.989686,-96.914926,68.2,75.9,81.1,Cuming County
+NE,3106750,Brownville village,40.397617,-95.661086,62.5,76.2,76.5,Nemaha County
+IA,1902755,Arion city,41.947755,-95.462354,55.8,76.3,68.8,Crawford County
+MO,2957332,Phelps City CDP,40.400635,-95.594955,63.5,76.9,77.3,Atchison County
+NE,3152575,West Point city,41.837741,-96.705918,53.2,76.9,68.3,Cuming County
+IA,1914880,Coburg city,40.918635,-95.26549,46.1,77.0,63.9,Montgomery County
+IA,1986610,Wiota city,41.40078,-94.887329,59.9,77.3,78.8,Cass County
+NE,3120610,Hallam village,40.536507,-96.786789,63.8,77.6,79.0,Lancaster County
+IA,1932295,Grant city,41.143271,-94.98417,54.8,77.7,64.6,Montgomery County
+IA,1919585,Defiance city,41.825022,-95.340111,52.8,77.8,72.4,Shelby County
+IA,1925815,Essex city,40.832802,-95.305347,47.8,77.9,63.9,Page County
+NE,3113505,Douglas village,40.593182,-96.38823,49.7,78.3,61.5,Otoe County
+NE,3124670,Johnson village,40.410459,-95.999865,58.6,78.7,77.2,Nemaha County
+NE,3138225,Panama village,40.599804,-96.511169,52.1,78.7,61.9,Lancaster County
+IA,1972525,Shenandoah city,40.758206,-95.372068,48.6,78.8,65.6,Page County
+NE,3123340,Howells village,41.724232,-97.004645,59.9,78.9,72.5,Colfax County
+IA,1973605,Sloan city,42.233062,-96.22483,68.1,79.4,83.5,Woodbury County
+NE,3148340,Tamora CDP,40.894445,-97.229266,67.5,80.2,79.3,Seward County
+NE,3110390,Cook village,40.510575,-96.161637,52.2,80.3,72.4,Johnson County
+IA,1902260,Anita city,41.443717,-94.765961,66.7,80.4,82.8,Cass County
+IA,1911530,Castana city,42.073358,-95.910388,56.6,80.4,81.0,Monona County
+MO,2962696,Rock Port city,40.410911,-95.533087,64.0,80.4,79.1,Atchison County
+NE,3142250,Rosalie village,42.057348,-96.512761,60.6,80.6,78.0,Thurston County
+IA,1973785,Soldier city,41.984306,-95.780438,51.7,80.7,72.2,Monona County
+NE,3103005,Bancroft village,42.010439,-96.573486,59.1,80.8,77.4,Cuming County
+NE,3116935,Firth village,40.535457,-96.604168,58.4,81.0,80.5,Lancaster County
+NE,3144595,Shelby village,41.194247,-97.426267,72.8,81.1,77.5,Polk County
+NE,3147115,Stella village,40.232302,-95.773422,72.2,81.2,81.1,Richardson County
+NE,3133950,Nemaha village,40.338801,-95.675965,66.2,81.3,79.1,Nemaha County
+NE,3111370,Crete city,40.624769,-96.952498,65.2,81.5,77.9,Saline County
+IA,1917760,Cumberland city,41.273178,-94.870503,60.1,82.0,67.2,Cass County
+IA,1900370,Adair city,41.500225,-94.644052,73.6,82.1,85.6,Adair County
+NE,3112420,Dawson village,40.130886,-95.830079,78.6,82.1,84.8,Richardson County
+NE,3126150,Lakeview CDP,41.499135,-97.373736,71.8,82.3,84.9,Platte County
+NE,3153275,Winnebago village,42.23838,-96.471521,71.5,82.6,77.5,Thurston County
+NE,3139065,Pickrell village,40.378319,-96.729117,71.0,82.7,88.1,Gage County
+NE,3103530,Beaver Crossing village,40.777916,-97.282465,73.4,82.8,86.3,Seward County
+IA,1903655,Audubon city,41.718019,-94.928372,65.1,83.0,86.1,Audubon County
+IA,1909145,Buck Grove city,41.917703,-95.395193,56.0,83.2,72.4,Crawford County
+NE,3113435,Dorchester village,40.648011,-97.115439,70.8,83.2,86.0,Saline County
+NE,3151245,Walthill village,42.148853,-96.49287,66.0,83.5,82.2,Thurston County
+MO,2916462,Corning town,40.248604,-95.454498,76.0,84.3,87.4,Holt County
+NE,3146835,Staplehurst village,40.974663,-97.173191,62.8,84.3,81.3,Seward County
+NE,3112525,Decatur village,42.005886,-96.248312,52.9,84.5,70.0,Burt County
+NE,3139135,Pilger village,42.007495,-97.054876,74.1,84.6,90.1,Stanton County
+IA,1980985,Villisca city,40.929875,-94.981108,59.0,84.7,72.0,Montgomery County
+IA,1970320,Salix city,42.311921,-96.292189,74.0,85.2,89.5,Woodbury County
+IA,1939000,Irwin city,41.790131,-95.206781,56.1,85.4,76.8,Shelby County
+NE,3109270,Clatonia village,40.465345,-96.85113,69.7,85.4,87.4,Gage County
+NE,3147850,Surprise village,41.104445,-97.309013,67.5,85.4,77.4,Butler County
+NE,3125720,Kramer CDP,40.591319,-96.873283,63.9,85.5,80.2,Lancaster County
+IA,1937200,Hornick city,42.228989,-96.096459,67.1,86.1,89.7,Woodbury County
+NE,3113890,Duncan village,41.390436,-97.492713,76.6,86.1,89.8,Platte County
+NE,3149915,Utica village,40.895279,-97.345349,73.1,86.2,85.3,Seward County
+MO,2972340,Tarkio city,40.442988,-95.383516,65.6,86.5,86.1,Atchison County
+NE,3103600,Bee village,41.00641,-97.058268,56.4,86.5,81.0,Seward County
+NE,3107205,Burr village,40.535947,-96.299775,51.9,86.6,75.9,Otoe County
+IA,1919945,Denison city,42.015886,-95.352404,62.9,86.8,76.5,Crawford County
+NE,3149460,Ulysses village,41.07208,-97.203115,62.5,87.1,74.4,Butler County
+NE,3137525,Osceola city,41.178484,-97.550044,79.3,87.2,84.2,Polk County
+NE,3139310,Platte Center village,41.537427,-97.488475,78.1,87.2,92.7,Platte County
+NE,3148480,Tecumseh city,40.371817,-96.188706,61.9,87.8,86.1,Johnson County
+IA,1950250,Massena city,41.250632,-94.769859,65.3,88.0,72.0,Cass County
+IA,1911395,Casey city,41.507457,-94.521366,79.9,88.6,92.4,Guthrie County
+NE,3109200,Clarkson city,41.723424,-97.12152,65.1,88.6,78.6,Colfax County
+NE,3104020,Bellwood village,41.341897,-97.239856,63.2,88.9,76.4,Butler County
+NE,3150510,Verdon village,40.149086,-95.711196,78.4,88.9,90.6,Richardson County
+NE,3123445,Humboldt city,40.165819,-95.94432,75.6,89.0,87.6,Richardson County
+NE,3103390,Beatrice city,40.273281,-96.745954,77.8,89.2,94.8,Gage County
+NE,3122920,Homer village,42.322495,-96.49121,77.3,89.5,83.6,Dakota County
+NE,3145225,Shubert village,40.235914,-95.683615,72.9,89.8,86.1,Richardson County
+MO,2917056,Craig city,40.192383,-95.374257,81.2,89.9,94.0,Holt County
+IA,1912900,Charter Oak city,42.067838,-95.589526,60.3,90.1,75.4,Crawford County
+IA,1979995,Ute city,42.050259,-95.705776,57.1,90.1,78.4,Monona County
+NE,3117775,Friend city,40.650513,-97.283795,77.9,90.1,93.8,Saline County
+IA,1968385,Rodney city,42.204484,-95.95073,65.5,90.3,85.0,Monona County
+IA,1956865,Nodaway city,40.936099,-94.897373,62.9,90.4,75.9,Adams County
+NE,3113015,De Witt village,40.394888,-96.921794,75.8,90.4,95.8,Saline County
+NE,3138750,Pender village,42.110646,-96.711619,68.6,90.6,84.7,Thurston County
+MO,2923266,Fairfax city,40.339503,-95.392039,71.7,90.7,90.0,Atchison County
+IA,1949170,Mapleton city,42.167315,-95.790869,63.9,91.4,90.1,Monona County
+IA,1971625,Sergeant Bluff city,42.397549,-96.350934,80.4,91.4,96.7,Woodbury County
+NE,3110495,Cordova village,40.716373,-97.351602,78.6,91.4,93.2,Seward County
+NE,3150895,Waco village,40.897,-97.461747,78.8,91.9,96.8,York County
+NE,3100240,Adams village,40.459011,-96.507363,60.7,92.3,91.0,Gage County
+IA,1987420,Yorktown city,40.735257,-95.154337,58.1,92.7,77.9,Page County
+IA,1948855,Manilla city,41.892555,-95.234506,60.0,92.8,84.9,Crawford County
+IA,1973650,Smithland city,42.228903,-95.931578,67.2,93.1,87.0,Woodbury County
+IA,1919765,Deloit city,42.097175,-95.317356,68.5,93.4,82.5,Crawford County
+NE,3148410,Tarnov village,41.614799,-97.502478,80.3,93.4,98.5,Platte County
+NE,3132585,Monroe village,41.474054,-97.599088,82.9,93.5,94.6,Platte County
+NE,3114975,Elk Creek village,40.288253,-96.126943,67.3,93.7,88.6,Johnson County
+NE,3154045,York city,40.869389,-97.592739,85.9,93.7,102.5,York County
+IA,1908425,Bridgewater city,41.247107,-94.668949,70.6,93.8,77.4,Adair County
+NE,3147465,Stromsburg city,41.116416,-97.590615,81.9,94.2,91.3,Polk County
+NE,3129960,McCool Junction village,40.744616,-97.600062,89.4,94.8,104.3,York County
+NE,3145400,Silver Creek village,41.315343,-97.665134,85.1,94.8,99.9,Merrick County
+IA,1932565,Gray city,41.841711,-94.985863,67.2,95.0,96.9,Audubon County
+NE,3143370,Salem village,40.076889,-95.728522,83.1,95.5,93.3,Richardson County
+NE,3147150,Sterling village,40.461295,-96.377365,58.1,95.9,71.2,Johnson County
+IA,1977340,Templeton city,41.918097,-94.940666,72.3,96.2,100.0,Carroll County
+NE,3152960,Wilber city,40.480914,-96.964863,72.7,96.2,94.2,Saline County
+IA,1957045,Northboro city,40.60733,-95.29247,59.1,96.3,80.8,Page County
+NE,3146030,South Sioux City city,42.462124,-96.412965,85.5,96.4,102.2,Dakota County
+IA,1980130,Vail city,42.059715,-95.200454,69.9,96.8,85.0,Crawford County
+IA,1973335,Sioux City city,42.49538,-96.389495,87.4,96.9,102.9,Woodbury County
+MO,2950312,Mound City city,40.136503,-95.233739,88.0,96.9,102.0,Holt County
+IA,1903340,Aspinwall city,41.91052,-95.134972,64.5,97.2,88.7,Crawford County
+IA,1951105,Menlo city,41.522126,-94.403754,86.1,97.2,99.9,Guthrie County
+IA,1966855,Ricketts city,42.127962,-95.574864,64.4,97.2,80.5,Crawford County
+IA,1975990,Stuart city,41.500464,-94.318105,90.2,97.2,102.6,Adair County
+IA,1914970,Coin city,40.655828,-95.234878,58.7,97.4,79.7,Page County
+NE,3126560,Leigh village,41.703261,-97.240679,69.9,97.7,84.7,Colfax County
+MO,2978622,Westboro city,40.53505,-95.321106,62.1,97.8,83.2,Atchison County
+NE,3123480,Humphrey city,41.688506,-97.485148,81.1,97.8,102.7,Platte County
+NE,3112000,Dakota City city,42.418115,-96.420744,82.6,98.3,91.4,Dakota County
+IA,1916500,Corning city,40.992369,-94.738794,69.5,98.7,82.6,Adams County
+IA,1913575,Clarinda city,40.737707,-95.033748,63.1,99.1,86.7,Page County
+NE,3116340,Exeter village,40.64454,-97.448793,85.5,99.3,102.6,Fillmore County
+IA,1918390,Danbury city,42.236429,-95.721581,69.4,99.4,96.7,Woodbury County
+IA,1914385,Climbing Hill CDP,42.339375,-96.081085,74.7,99.5,98.3,Woodbury County
+NE,3148270,Table Rock village,40.178281,-96.088715,74.7,99.6,94.7,Pawnee County
+IA,1960240,Oto city,42.282168,-95.894552,71.0,99.8,92.0,Woodbury County
+NE,3103040,Barada village,40.21846,-95.5778,75.6,100.0,92.4,Richardson County

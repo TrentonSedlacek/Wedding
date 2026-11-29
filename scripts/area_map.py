@@ -7,6 +7,8 @@ county of each town back into data/towns.csv.
 """
 import csv, json, math, sys
 import shapefile
+from shapely.geometry import Polygon
+from shapely.ops import unary_union
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from towns import ORIGIN  # noqa: E402
@@ -20,7 +22,7 @@ K = W / (2 * SPAN_LON * COS)
 SPAN_LAT = 1.45
 H = round(2 * SPAN_LAT * K)
 BANDS = [(30, "b1"), (60, "b2"), (90, "b3"), (100, "b4")]
-LABELS = {"Omaha city", "Lincoln city", "Fremont city", "Council Bluffs city", "Blair city", "Wahoo city",
+LABELS = {"Lincoln city", "Fremont city", "Council Bluffs city", "Blair city", "Wahoo city",
           "Nebraska City city", "Plattsmouth city", "Seward city", "Columbus city", "Atlantic city", "Harlan city",
           "Red Oak city", "Shenandoah city", "Onawa city", "Missouri Valley city", "Auburn city", "Beatrice city",
           "Crete city", "Tekamah city", "West Point city", "Schuyler city", "David City city", "Denison city",
@@ -89,17 +91,18 @@ def main(cb_dir, html_out):
     states = "".join(path_of(sr.shape) for sr in st.iterShapeRecords() if sr.record["STATEFP"] in STATES)
 
     shade = json.load(open("data/shade.json"))
+    # The 90 and 100 minute areas are unions of 36 overlapping areas each, so
+    # merge and simplify them (about 0.6 miles) before drawing.
     cells = {}
     for mins, cls in BANDS:
+        shape = unary_union([Polygon(r).buffer(0) for r in shade[str(mins)] if len(r) > 3]).simplify(0.008)
+        polys = list(shape.geoms) if shape.geom_type == "MultiPolygon" else [shape]
         d = []
-        for ring in shade[str(mins)]:
-            pts_, last = [], None
-            for lon, lat in ring:
-                p = xy(lat, lon)
-                if last is None or abs(p[0] - last[0]) + abs(p[1] - last[1]) >= 1.5:
-                    pts_.append(p); last = p
-            if len(pts_) > 2:
-                d.append("M" + "L".join(f"{x},{y}" for x, y in pts_) + "Z")
+        for poly in polys:
+            for ring in [poly.exterior, *poly.interiors]:
+                pts_ = [xy(lat, lon) for lon, lat in ring.coords]
+                if len(pts_) > 3:
+                    d.append("M" + "L".join(f"{round(x)},{round(y)}" for x, y in pts_) + "Z")
         cells[cls] = "".join(d)
 
     pts = []

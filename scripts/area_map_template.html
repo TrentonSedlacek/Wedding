@@ -93,7 +93,7 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const BANDS = [["b1", "Within 30 min"], ["b2", "30 to 60 min"], ["b3", "60 to 90 min"], ["b4", "90 to 100 min (boundary)"]];
 
 el("rect", { x: 0, y: 0, width: D.W, height: D.H, fill: "var(--land)" });
-for (const b of ["b4", "b3", "b2", "b1"]) el("path", { d: D.cells[b], fill: `var(--a${b[1]})`, stroke: "none" });
+for (const b of ["b4", "b3", "b2", "b1"]) el("path", { d: D.cells[b], fill: `var(--a${b[1]})`, "fill-rule": "evenodd", stroke: "none" });
 el("path", { d: D.countyPath, fill: "none", stroke: "var(--county)", "stroke-width": .8 });
 el("path", { d: D.statePath, fill: "none", stroke: "var(--state)", "stroke-width": 1.8 });
 for (const s of D.stateLabels) { const t = el("text", { x: s.x, y: s.y, class: "state-label", "text-anchor": "middle" }); t.textContent = s.t; }
