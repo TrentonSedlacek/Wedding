@@ -1,14 +1,12 @@
 """Builds maps/area-map.html: the drive-time area, counties and towns.
 
-Inputs: data/towns.csv, data/shade.json (scripts/shade.py) and the Census cartographic boundary
+Inputs: data/towns.csv (after scripts/consensus.py) and the Census cartographic boundary
 shapefiles (cb_2023_us_county_500k for assigning towns to counties,
 cb_2023_us_county_20m and cb_2023_us_state_20m for drawing). Also writes the
 county of each town back into data/towns.csv.
 """
 import csv, json, math, sys
 import shapefile
-from shapely.geometry import Polygon
-from shapely.ops import unary_union
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 from towns import ORIGIN  # noqa: E402
@@ -90,27 +88,12 @@ def main(cb_dir, html_out):
     st = shapefile.Reader(f"{cb_dir}/cb_2023_us_state_20m")
     states = "".join(path_of(sr.shape) for sr in st.iterShapeRecords() if sr.record["STATEFP"] in STATES)
 
-    shade = json.load(open("data/shade.json"))
-    # The 90 and 100 minute areas are unions of 36 overlapping areas each, so
-    # merge and simplify them (about 0.6 miles) before drawing.
-    cells = {}
-    for mins, cls in BANDS:
-        shape = unary_union([Polygon(r).buffer(0) for r in shade[str(mins)] if len(r) > 3]).simplify(0.008)
-        polys = list(shape.geoms) if shape.geom_type == "MultiPolygon" else [shape]
-        d = []
-        for poly in polys:
-            for ring in [poly.exterior, *poly.interiors]:
-                pts_ = [xy(lat, lon) for lon, lat in ring.coords]
-                if len(pts_) > 3:
-                    d.append("M" + "L".join(f"{round(x)},{round(y)}" for x, y in pts_) + "Z")
-        cells[cls] = "".join(d)
-
     pts = []
     for t in towns:
-        m = float(t["drive_min"])
+        m = float(t["median_min"])
         x, y = xy(float(t["lat"]), float(t["lon"]))
         name = t["name"].rsplit(" ", 1)[0] if t["name"].split()[-1] in ("city", "village", "town", "CDP") else t["name"]
-        pts.append({"n": name, "s": t["state"], "c": t["county"], "m": m, "mi": float(t["drive_miles"]),
+        pts.append({"n": name, "s": t["state"], "c": t["county"], "m": m, "e": [float(t["valhalla_min"]), float(t["osrm_min"]), float(t["brouter_min"])], "v": t["verdict"],
                     "x": x, "y": y, "b": band(m), "l": t["name"] in LABELS, "cdp": t["name"].endswith("CDP")})
     ox, oy = xy(LAT0, LON0)
 
@@ -118,11 +101,12 @@ def main(cb_dir, html_out):
     for p in pts:
         if p["m"] <= 90:
             k = (p["c"], p["s"])
-            by_county.setdefault(k, []).append(p["m"])
-    county_rows = sorted(({"c": c, "s": s, "n": len(v), "lo": min(v), "hi": max(v)} for (c, s), v in by_county.items()),
+            by_county.setdefault(k, []).append(p)
+    county_rows = sorted(({"c": c, "s": s, "n": len(v), "lo": min(p["m"] for p in v), "hi": max(p["m"] for p in v),
+                           "split": sum(p["v"] == "split" for p in v)} for (c, s), v in by_county.items()),
                          key=lambda r: r["lo"])
     data = {"W": W, "H": H, "ox": ox, "oy": oy, "towns": pts, "counties": county_rows,
-            "cells": cells, "countyPath": counties, "statePath": states,
+            "countyPath": counties, "statePath": states,
             "stateLabels": [dict(zip("txy", (n, *xy(la, lo)))) for n, la, lo in
                             [("NEBRASKA", 41.95, -97.55), ("IOWA", 42.0, -94.75), ("MISSOURI", 40.15, -94.75), ("KANSAS", 39.98, -96.9)]]}
     tpl = open(__file__.rsplit("/", 1)[0] + "/area_map_template.html").read()
