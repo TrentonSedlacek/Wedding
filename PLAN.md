@@ -6,6 +6,8 @@ Last updated Nov 29, 2026.
 
 Find every place within 90 minutes' drive of 72nd and Dodge that could hold a wedding ceremony or reception, and record the guest capacity each one states. Then, for any guest count, answer two questions: what share of venues can hold that many, and which ones. The wedding is in summer 2028. The guest count is still open, and the result should work for any count. Widen to 2 hours once 90 minutes is done.
 
+The real question behind it (Trenton, Nov 29): how big can the wedding get while the venue is still good and still affordable. So the search is a census, not a sample aimed at one size, but three things are collected for every venue before anything else: seated capacity, enough of the pricing to work out a total at a given guest count, and a quality signal (ratings and review counts).
+
 ## Definitions
 
 - Drive time: Valhalla (OpenStreetMap routing, the FOSSGIS public server) from 72nd and Dodge to the venue, with no traffic. Lincoln reads 58 minutes. Venues between 90 and 100 minutes are kept and flagged so the line can move. The OSRM server read 15 to 25 percent slower (Columbus 97 minutes against Valhalla's 76), so it is not used.
@@ -16,6 +18,8 @@ Find every place within 90 minutes' drive of 72nd and Dodge that could hold a we
 ## What the answer will look like
 
 For each guest count from 50 to 400: the share of venues that can hold it, among venues that state a seated capacity, with the count that state no capacity shown beside it (and the share if all of those could, or none could). Broken out by venue type and by drive time band, with the matching venues listed and mapped. Churches and halls change the totals a lot, so every share is shown per type as well as overall.
+
+The second view answers "biggest while still good and affordable": each venue plotted by seated capacity against its total cost at that size (or cost per guest), colored by rating. The venues no other venue beats on all three (bigger, cheaper and better rated) are named as the frontier. A total is worked out only from stated prices: rental fee for a summer Saturday, per-person catering and bar prices, food and drink minimums, required fees. Where the stated pieces don't add up to a total, the venue is shown as "price not stated" instead of estimated. Whether outside catering is allowed is recorded early, because at large guest counts the catering bill is most of the cost.
 
 ## Where the data lives
 
@@ -43,7 +47,7 @@ The repo is the database, as in Job-Search.
    - Every agent gets a town list and marks each town searched, so coverage can be measured.
    - Overlap check: compare what the two sweeps found among wedding-market venues to estimate how many both missed (capture-recapture, the Chapman estimator). The sweeps are not truly independent, since both find the popular venues, so read it as a floor. Its main use is pointing at the region that needs another pass.
 3. Clean. Merge duplicates (name, address, phone, website domain), geocode with the Census geocoder, compute drive time, drop anything over 100 minutes.
-4. Details. Agents take batches of about 15 venues and read each venue's own pages (weddings, events, rentals, FAQ, pricing PDFs) and its Zola record. Capacity first, then the rest: indoor and outdoor spaces, ceremony on site, rain plan, air conditioning (summer), catering rules (in-house only, outside allowed, approved list), bar rules, stated prices and minimums by day and season, deposit, end time, lodging on site or nearby, getting-ready rooms, accessibility and walking distance, parking, how far ahead they book, an LGBTQ+-affirming statement, rating and review count, and how to contact them. Anything missing is "not stated".
+4. Details. Agents take batches of about 15 venues and read each venue's own pages (weddings, events, rentals, FAQ, pricing PDFs) and its Zola record. Capacity, pricing (each piece with its season and day) and ratings first, then the rest: indoor and outdoor spaces, ceremony on site, rain plan, air conditioning (summer), catering rules (in-house only, outside allowed, approved list), bar rules, stated prices and minimums by day and season, deposit, end time, lodging on site or nearby, getting-ready rooms, accessibility and walking distance, parking, how far ahead they book, an LGBTQ+-affirming statement, rating and review count, and how to contact them. Anything missing is "not stated".
 5. Check. A second agent re-reads a random 10 percent of venues without seeing the first values. Agreement is measured per field, and any capacity disagreement is read again. Run checks: share with a seated capacity, duplicates, rows without a source link.
 6. Iterate. Rerun the thin towns and regions, then widen to 2 hours as a second ring.
 7. Results. An artifact with a guest count slider: the share that can hold that many, by type and drive time, with the matching venues listed and on a map. `venues.csv` to download.
