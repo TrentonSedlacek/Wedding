@@ -10,7 +10,7 @@ The real question behind it (Trenton, Nov 29): how big can the wedding get while
 
 ## Definitions
 
-- Drive time: Valhalla (OpenStreetMap routing, the FOSSGIS public server) from 72nd and Dodge to the venue, with no traffic. Lincoln reads 58 minutes. Venues between 90 and 100 minutes are kept and flagged so the line can move. The OSRM server read 15 to 25 percent slower (Columbus 97 minutes against Valhalla's 76), so it is not used.
+- Drive time: the median of three routing engines (Valhalla, OSRM, BRouter) from 72nd and Dodge, no traffic. They share OpenStreetMap roads but assume different speeds: against published Omaha drive times, Valhalla ran about 6 minutes fast, OSRM 3.5 slow and BRouter about even. A town where the engines fall on both sides of 90 minutes is "disputed" and stays in the search, flagged. By the median, 252 places are within 90 minutes; 214 by all three; 278 by at least one (Nov 29).
 - Venue: anything that could host a ceremony or reception, tagged by type: event venue or barn, hotel, restaurant or brewery or winery, country or golf club, museum or garden or zoo or historic site, church or chapel, hall (VFW, Legion, Knights of Columbus, Eagles, Elks, Sokol, fire hall), community center or fairground or auditorium, park or park shelter or state park lodge, college, farm or orchard, private estate or rental home.
 - Capacity: only as the venue or a listing states it, never estimated. Kept as separate fields: seated dinner, standing or cocktail, ceremony, an unlabeled maximum, and a minimum. Each value keeps its quote and link. The venue's own site beats a directory. A venue with several rooms gets one row per space, and its capacity is the largest single space unless it states a combined figure.
 - "Holds X guests" means a seated dinner capacity of X or more. A venue that states only an unlabeled maximum is counted in its own band, because a "capacity 300" is often a standing figure.
@@ -40,7 +40,7 @@ The repo is the database, as in Job-Search.
 
 ## Phases
 
-1. Area. Done Nov 29: `data/towns.csv`. Next, split the towns into about eight regions by county so no two agents search the same town.
+1. Area. Done Nov 29: `data/towns.csv`, with three engines' times, the median and a verdict per town. The search covers the 278 places at least one engine puts within 90 minutes. Next, split the towns into about eight regions by county so no two agents search the same town.
 2. Find every venue. Two independent sweeps per region:
    - Sweep A, the wedding market: Zola, The Knot and WeddingWire through search results, local wedding guides and "best venues in" lists.
    - Sweep B, places that don't advertise weddings: town by town, city and county rental pages (park shelters, lodges, community centers, auditoriums), fairgrounds, halls, churches and chapels, hotels, restaurants with private rooms, breweries, wineries, golf and country clubs, museums, gardens, zoos, colleges, state parks, farms and orchards, private estates.

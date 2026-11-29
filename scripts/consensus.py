@@ -20,7 +20,7 @@ def main():
         t["valhalla_min"] = t.pop("drive_min", t.get("valhalla_min"))
         t["valhalla_miles"] = t.pop("drive_miles", t.get("valhalla_miles"))
         t["osrm_min"], t["brouter_min"] = e["osrm_min"], e["brouter_min"]
-        times = [float(t[k]) for k in ("valhalla_min", "osrm_min", "brouter_min") if t[k] not in ("", None)]
+        times = [float(t[k]) for k in ("valhalla_min", "osrm_min", "brouter_min") if t[k] not in ("", None, "None")]
         t["median_min"] = round(statistics.median(times), 1)
         t["verdict"] = "in" if max(times) <= LIMIT else "out" if min(times) > LIMIT else "split"
     with open("data/towns.csv", "w", newline="") as f:

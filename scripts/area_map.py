@@ -93,7 +93,7 @@ def main(cb_dir, html_out):
         m = float(t["median_min"])
         x, y = xy(float(t["lat"]), float(t["lon"]))
         name = t["name"].rsplit(" ", 1)[0] if t["name"].split()[-1] in ("city", "village", "town", "CDP") else t["name"]
-        pts.append({"n": name, "s": t["state"], "c": t["county"], "m": m, "e": [float(t["valhalla_min"]), float(t["osrm_min"]), float(t["brouter_min"])], "v": t["verdict"],
+        pts.append({"n": name, "s": t["state"], "c": t["county"], "m": m, "e": [float(t[k]) if t[k] not in ("", "None") else None for k in ("valhalla_min", "osrm_min", "brouter_min")], "v": t["verdict"],
                     "x": x, "y": y, "b": band(m), "l": t["name"] in LABELS, "cdp": t["name"].endswith("CDP")})
     ox, oy = xy(LAT0, LON0)
 

@@ -116,7 +116,7 @@ const ol = el("text", { x: D.ox + 10, y: D.oy - 9, class: "town-label", "font-we
 const tip = document.getElementById("tip"), box = document.getElementById("mapbox");
 function show(i) {
   const t = D.towns[i], c = dots[i]; if (!c) return;
-  tip.innerHTML = `<strong>${t.n}, ${t.s}</strong>${t.c || "County not found"}<br>${Math.round(t.m)} min (median)<br>Valhalla ${Math.round(t.e[0])}, OSRM ${Math.round(t.e[1])}, BRouter ${Math.round(t.e[2])}` + (t.v === "split" ? "<br>The three disagree about 90 min" : "");
+  tip.innerHTML = `<strong>${t.n}, ${t.s}</strong>${t.c || "County not found"}<br>${Math.round(t.m)} min (median)<br>${["Valhalla", "OSRM", "BRouter"].map((n, k) => `${n} ${t.e[k] == null ? "no route" : Math.round(t.e[k])}`).join(", ")}` + (t.v === "split" ? "<br>The three disagree about 90 min" : "");
   tip.hidden = false;
   const r = c.getBoundingClientRect(), br = box.getBoundingClientRect();
   let x = r.left - br.left + 10, y = r.top - br.top - 10 - tip.offsetHeight;

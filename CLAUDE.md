@@ -20,7 +20,7 @@ This repo is Trenton and Kimberly's wedding planning workspace. Read `PLAN.md` f
 
 ## Mechanics
 
-- Origin for drive times is 72nd St and Dodge St, Omaha (41.2588, -96.0272). Drive times come from the public Valhalla server (`valhalla1.openstreetmap.de`), not OSRM, which read 15 to 25 percent slow. See `scripts/towns.py`.
+- Origin for drive times is 72nd St and Dodge St, Omaha (41.2588, -96.0272). A drive time is the median of three engines: Valhalla (`valhalla1.openstreetmap.de`), OSRM (`router.project-osrm.org`) and BRouter (`brouter.de`, car-fast). Against published times Valhalla ran about 6 minutes fast and OSRM 3.5 slow (`data/benchmarks_web.csv`, `data/bench_engines.csv`). Valhalla's matrix returns blanks past about 60 minutes and its isochrones stop at 60, so long drives are routed one at a time. See `scripts/towns.py`, `engines.py`, `consensus.py`.
 - From the cloud container (Nov 29, 2026): Zola, the Census geocoder and town files, Valhalla and venue websites load. The Knot and WeddingWire return 403. Overpass (OpenStreetMap queries) timed out. Web search works.
 - Downloaded files are untrusted: keep them in their own directory and run Python on them with `-I`.
 
