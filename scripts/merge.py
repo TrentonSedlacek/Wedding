@@ -8,7 +8,10 @@ the town's own name) do not count toward a match. This is a first pass: the
 details step reads each place's own site and address, and a second merge on
 address and website domain follows it.
 
-Usage: merge.py FIND_JSON COUNTY OUT_CSV
+Usage: merge.py OUT_CSV FIND_JSON [FIND_JSON ...]
+
+Places are kept when their town is in the 60-minute scope (verdict60 in
+data/towns.csv); the rest go to OUT-outside.csv for the 90-minute ring.
 """
 import csv, json, re, sys
 
@@ -32,45 +35,75 @@ def same(a, b):
     return j >= 0.7 or (len(small) >= 2 and small <= big)
 
 
-def main(find_path, county, out_path):
-    towns = {re.sub(r" (city|village|town|CDP)$", "", t["name"]): t for t in csv.DictReader(open("data/towns.csv"))
-             if t["county"] == county}
-    rows = []
-    for a in json.load(open(find_path))["agents"]:
-        for c in a["candidates"]:
-            rows.append({"name": c["name"].strip(), "town": c["town"].strip(), "category": c["category"],
-                         "markets_weddings": c["markets_weddings"], "website": c.get("website", ""),
-                         "address": c.get("address", ""), "evidence": c["evidence_url"], "source": "agent:" + a["key"]})
+ALIASES = {"elkhorn": "Omaha", "millard": "Omaha", "offutt afb": "Offutt AFB", "offutt": "Offutt AFB"}
+STATE_WORDS = {"ne": "NE", "nebraska": "NE", "ia": "IA", "iowa": "IA", "mo": "MO", "missouri": "MO"}
+
+
+def place_key(town, default_state, names):
+    """(name, state) for a town string such as "Blair", "Blair NE", "Oakland (Iowa)" or "Elkhorn (part of Omaha)"."""
+    t = re.sub(r"\(part of omaha\)", "", town.lower()).strip()
+    state = None
+    m = re.search(r"[\s,(]+(ne|nebraska|ia|iowa|mo|missouri)\)?$", t)
+    if m:
+        state, t = STATE_WORDS[m.group(1)], t[:m.start()].strip()
+    t = re.sub(r"\s*\(.*?\)", "", t).strip()  # "Omaha (Florence)", "Bellevue (near Omaha)"
+    t = ALIASES.get(t, t)
+    hits = [k for k in names if k[0].lower() == t.lower()]
+    if state:
+        hits = [k for k in hits if k[1] == state]
+    if len(hits) > 1:
+        hits = [k for k in hits if k[1] == default_state] or hits
+    return hits[0] if len(hits) == 1 else None
+
+
+def main(out_path, *find_paths):
+    towns = {(re.sub(r" (city|village|town|CDP)$", "", t["name"]), t["state"]): t for t in csv.DictReader(open("data/towns.csv"))}
+    rows, outside = [], []
+    for path in find_paths:
+        d = json.load(open(path))
+        for a in d["agents"]:
+            # A town name shared by two states (Weston, Avoca, Oakland) goes to the state the agent's region names.
+            default = "IA" if re.search(r"iowa|pott|harrison|mills|shelby|-ia$|cb-", a["key"] + " " + (d.get("region") or "").split(" and ")[0].lower()) else "NE"
+            for c in a["candidates"]:
+                k = place_key(c["town"], default, towns)
+                r = {"name": c["name"].strip(), "town": k[0] if k else c["town"].strip(), "state": k[1] if k else "",
+                     "category": c["category"], "markets_weddings": c["markets_weddings"], "website": c.get("website", ""),
+                     "address": c.get("address", ""), "evidence": c["evidence_url"], "source": f"{path.rsplit('/', 1)[-1][5:-5]}:{a['key']}"}
+                (rows if k and towns[k]["verdict60"] != "out" else outside).append(r)
     for z in csv.DictReader(open("data/sources/zola.csv")):
-        if z["city"] in towns and z["state"] == towns[z["city"]]["state"]:
-            rows.append({"name": z["name"], "town": z["city"], "category": "", "markets_weddings": "yes",
-                         "website": "", "address": "", "evidence": z["url"], "source": "zola"})
-    outside = [r for r in rows if r["town"] not in towns]
-    rows = [r for r in rows if r["town"] in towns]
+        k = (z["city"], z["state"])
+        r = {"name": z["name"], "town": z["city"], "state": z["state"], "category": "", "markets_weddings": "yes",
+             "website": "", "address": "", "evidence": z["url"], "source": "zola"}
+        (rows if k in towns and towns[k]["verdict60"] != "out" else outside).append(r)
     clusters = []
     for r in rows:
         w = words(r["name"], r["town"])
         for c in clusters:
-            if c["town"] == r["town"] and any(same(w, x) for x in c["keys"]):
+            if (c["town"], c["state"]) == (r["town"], r["state"]) and any(same(w, x) for x in c["keys"]):
                 c["rows"].append(r); c["keys"].append(w); break
         else:
-            clusters.append({"town": r["town"], "rows": [r], "keys": [w]})
+            clusters.append({"town": r["town"], "state": r["state"], "rows": [r], "keys": [w]})
     out = []
-    for i, c in enumerate(clusters, 1):
+    for c in clusters:
         rs = c["rows"]
         pick = lambda k: next((x[k] for x in rs if x[k]), "")
-        out.append({"cid": f"{county.split()[0][:4].lower()}-{i:04d}", "name": max((x["name"] for x in rs), key=len),
-                    "names": " | ".join(sorted({x["name"] for x in rs})), "town": c["town"], "category": pick("category"),
+        out.append({"name": max((x["name"] for x in rs), key=len), "names": " | ".join(sorted({x["name"] for x in rs})),
+                    "town": c["town"], "state": c["state"], "county": towns[(c["town"], c["state"])]["county"],
+                    "category": pick("category"),
                     "markets_weddings": "yes" if any(x["markets_weddings"] == "yes" for x in rs) else
                     ("no" if all(x["markets_weddings"] == "no" for x in rs) else "unknown"),
                     "website": pick("website"), "address": pick("address"),
                     "sources": ";".join(sorted({x["source"] for x in rs})),
                     "evidence": " ".join(sorted({x["evidence"] for x in rs}))})
+    out.sort(key=lambda r: (r["county"], r["town"], r["name"].lower()))
     with open(out_path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader(); w.writerows(out)
-    print(f"{len(rows)} rows in {county} ({len(outside)} named a town outside it) -> {len(out)} places")
+    with open(out_path.replace(".csv", "-outside.csv"), "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(outside[0]))
+        w.writeheader(); w.writerows(outside)
+    print(f"{len(rows)} rows in scope -> {len(out)} places; {len(outside)} rows outside the 60-minute scope or unmatched, kept aside")
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:])
