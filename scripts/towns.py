@@ -12,9 +12,11 @@ import csv, json, math, sys, time, urllib.error, urllib.request
 
 ORIGIN = (41.2588, -96.0272)  # 72nd St and Dodge St, Omaha
 STATES = {"NE", "IA", "MO", "KS", "SD"}
-RADIUS_MI = 130
+RADIUS_MI = 110  # a 100-minute drive never reaches further in a straight line here
+MATRIX_MI = 90  # the public matrix refuses any point over 150 km away; further points use /route
 KEEP_MIN = 100  # 90-minute limit plus a 10-minute boundary band
 VALHALLA = "https://valhalla1.openstreetmap.de/sources_to_targets"
+ROUTE = "https://valhalla1.openstreetmap.de/route"
 
 
 def miles(a, b):
@@ -63,8 +65,27 @@ def main(gaz_path, out_path):
             r["drive_min"] = None if c.get("time") is None else round(c["time"] / 60, 1)
             r["drive_miles"] = None if c.get("distance") is None else round(c["distance"], 1)
 
-    for i in range(0, len(rows), 45):
-        ask(rows[i:i + 45])
+    near = [r for r in rows if r["miles_straight"] <= MATRIX_MI]
+    far = [r for r in rows if r["miles_straight"] > MATRIX_MI]
+    for i in range(0, len(near), 45):
+        ask(near[i:i + 45])
+        print(f"matrix {min(i + 45, len(near))}/{len(near)}", flush=True)
+    for n, r in enumerate(far, 1):
+        body = json.dumps({"locations": [{"lat": ORIGIN[0], "lon": ORIGIN[1]}, {"lat": r["lat"], "lon": r["lon"]}],
+                           "costing": "auto", "units": "miles"}).encode()
+        req = urllib.request.Request(ROUTE, data=body, headers={"User-Agent": "venue-research/0.1", "Content-Type": "application/json"})
+        time.sleep(1.0)
+        try:
+            with urllib.request.urlopen(req, timeout=90) as resp:
+                t = json.load(resp)["trip"]["summary"]
+            r["drive_min"], r["drive_miles"] = round(t["time"] / 60, 1), round(t["length"], 1)
+        except urllib.error.HTTPError as e:
+            if e.code != 400:
+                raise
+            r["drive_min"] = r["drive_miles"] = None
+            print("unroutable:", r["name"], r["state"], e.read()[:120], flush=True)
+        if n % 25 == 0:
+            print(f"route {n}/{len(far)}", flush=True)
     keep = sorted((r for r in rows if r["drive_min"] is not None and r["drive_min"] <= KEEP_MIN), key=lambda r: r["drive_min"])
     with open(out_path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(keep[0]))
