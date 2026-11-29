@@ -9,7 +9,7 @@ script does not make, so coverage comes from asking every town: each town's
 and is named in the output. Capacity here is Zola's single max, which does
 not say seated or standing.
 
-Usage: zola.py YYYY-MM-DD COUNTY [COUNTY ...]  (or ALL)
+Usage: zola.py YYYY-MM-DD COUNTY [COUNTY ...]  (or ALL for the 90-minute area, SCOPE60 for the 60-minute one)
 """
 import csv, json, re, sys, time, urllib.error, urllib.request
 
@@ -47,8 +47,9 @@ def cents(v):
 
 
 def main(counties, today):
-    towns = [t for t in csv.DictReader(open("data/towns.csv")) if t["verdict"] != "out"
-             and ("ALL" in counties or t["county"] in counties)]
+    scope = "verdict60" if "SCOPE60" in counties else "verdict"
+    towns = [t for t in csv.DictReader(open("data/towns.csv")) if t[scope] != "out"
+             and ({"ALL", "SCOPE60"} & counties or t["county"] in counties)]
     try:
         seen = {r["uuid"]: r for r in csv.DictReader(open(OUT))}
     except FileNotFoundError:

@@ -58,7 +58,7 @@ circle.hit { stroke: var(--origin); stroke-width: 2.5px; }
 <div class="wrap">
   <header style="display:grid;gap:6px">
     <h1>Venue Search Area</h1>
-    <p class="sub">Every town and Census place within 90 minutes' drive of 72nd and Dodge, which sets where the venue search looks. Each town's time is the median of three routing engines; a dashed ring marks a town where they disagree about the 90 minute line.</p>
+    <p class="sub">The venue search covers every place within 60 minutes of 72nd and Dodge by at least one of three routing engines (bright dots). The 60 to 90 minute ring (faded dots) is kept for later. Each dot's color is the median of the three engines; a dashed ring marks a town where they disagree about the 90 minute line.</p>
   </header>
 
   <div class="strip" id="strip"></div>
@@ -102,6 +102,7 @@ const g = el("g", {});
 for (const [i, t] of D.towns.entries()) {
   const split = t.v === "split";
   const c = el("circle", { cx: t.x, cy: t.y, r: !t.b ? 2.2 : t.cdp ? 2.8 : 3.8, class: "t", fill: t.b ? `var(--${t.b})` : "var(--county)",
+    "fill-opacity": t.s60 ? 1 : .35,
     stroke: split ? "var(--ink)" : "var(--panel)", "stroke-width": split ? 1.6 : 1, "stroke-dasharray": split ? "2 1.4" : "none", tabindex: 0, "data-i": i }, g);
   c.setAttribute("aria-label", `${t.n}, ${t.s}: ${t.m} minutes`);
   dots[i] = c;
@@ -135,8 +136,9 @@ for (const t of D.towns) if (t.b) counts[t.b]++;
 const in90 = counts.b1 + counts.b2 + counts.b3;
 const nsplit = D.towns.filter(t => t.v === "split").length, nall = D.towns.filter(t => t.v === "in").length;
 const states = {}; for (const t of D.towns) if (t.m <= 90) states[t.s] = (states[t.s] || 0) + 1;
+const n60 = D.towns.filter(t => t.s60).length;
 const strip = document.getElementById("strip");
-strip.innerHTML = `<span class="chip"><b>${in90}</b> places within 90 min (${Object.entries(states).sort((a, b) => b[1] - a[1]).map(([s, n]) => `${n} ${s}`).join(", ")})</span>` +
+strip.innerHTML = `<span class="chip"><b>${n60}</b> places in the search now (within 60 min by at least one engine)</span><span class="chip"><b>${in90}</b> within 90 min (${Object.entries(states).sort((a, b) => b[1] - a[1]).map(([s, n]) => `${n} ${s}`).join(", ")})</span>` +
   BANDS.map(([b, label]) => `<span class="chip"><span class="sw" style="background:var(--${b})"></span>${label}: ${counts[b]}</span>`).join("") +
   `<span class="chip"><span class="sw" style="border:1.6px dashed var(--ink)"></span>${nsplit} where the three disagree about 90 min</span>` +
   `<span class="chip note">All three agree within 90 min: ${nall}</span>`;

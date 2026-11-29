@@ -23,6 +23,8 @@ def main():
         times = [float(t[k]) for k in ("valhalla_min", "osrm_min", "brouter_min") if t[k] not in ("", None, "None")]
         t["median_min"] = round(statistics.median(times), 1)
         t["verdict"] = "in" if max(times) <= LIMIT else "out" if min(times) > LIMIT else "split"
+        # The search scope since Nov 29: within 60 minutes by at least one engine (Kim's ask); 90 is kept for later.
+        t["verdict60"] = "in" if max(times) <= 60 else "out" if min(times) > 60 else "split"
     with open("data/towns.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(towns[0]))
         w.writeheader(); w.writerows(towns)
