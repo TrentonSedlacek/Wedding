@@ -37,7 +37,8 @@ const RULES = `Rules:
 - Search each town by name, one town at a time, and add a "towns" entry for every town in your list: how you searched it and how many places you found. Zero is a fine answer for a small place, but say you looked.
 - Report searches_used honestly.`
 
-const intro = `You are one of several research agents building a census of every place that could host a wedding ceremony or reception, any size and any kind, within an hour of Omaha. Include places that never mention weddings if they rent space for private events. This run covers ${A.region}.`
+const introFor = region => `You are one of several research agents building a census of every place that could host a wedding ceremony or reception, any size and any kind, within an hour of Omaha. Include places that never mention weddings if they rent space for private events. This run covers ${region}.`
+const intro = introFor(A.region)
 
 const jobs = A.mode === 'slices'
   ? A.slices.map(s => ({ key: s.key, prompt: `${intro} Its towns: ${A.towns.join(', ')}.
@@ -53,9 +54,20 @@ Your towns: ${g.towns.join(', ')}. Cover every kind of place in them: ${ALL_KIND
 
 ${RULES}` }))
 
+// Gap jobs carried over from an earlier region's critic: their own region, scope, reason and the names already found there.
+for (const e of (A.extra_jobs || [])) jobs.push({ key: e.key, extra: true, prompt: `${introFor(e.region)} Towns for this pass: ${e.towns.join(', ')}.
+
+Your scope: ${e.scope}
+
+A reviewer of the first pass asked for this because: ${e.why}
+
+${e.known ? 'Already found in this region (do not repeat these): ' + e.known : 'The first pass found the large, well-known places. Concentrate on what the reviewer named; repeats are merged later, so do not spend effort avoiding them.'}
+
+${RULES}` })
+
 phase('Find')
 const results = (await parallel(jobs.map(j => () =>
-  agent(j.prompt, { label: 'find:' + j.key, phase: 'Find', schema: FIND, model: 'sonnet' }).then(r => r && { key: j.key, ...r })))).filter(Boolean)
+  agent(j.prompt, { label: 'find:' + j.key, phase: 'Find', schema: FIND, model: 'sonnet' }).then(r => r && { key: j.key, extra: !!j.extra, ...r })))).filter(Boolean)
 const norm = n => n.toLowerCase().replace(/^the /, '').replace(/[^a-z0-9]+/g, ' ').trim()
 const seen = new Map()
 for (const r of results) for (const c of r.candidates) seen.set(norm(c.name) + '|' + norm(c.town), c)
@@ -63,8 +75,11 @@ const searches = results.reduce((n, r) => n + (r.searches_used || 0), 0)
 log(`Find: ${seen.size} distinct candidates from ${results.length} of ${jobs.length} agents; ${searches} searches reported`)
 
 phase('Gaps')
-const listing = [...seen.values()].map(c => `${c.name} (${c.town}; ${c.category})`).sort().join('\n')
-const coverage = results.flatMap(r => r.towns.map(t => `${r.key}: ${t.town}: ${t.found} (${t.how})`)).join('\n')
+const main = results.filter(r => !r.extra)
+const mainSeen = new Map()
+for (const r of main) for (const c of r.candidates) mainSeen.set(norm(c.name) + '|' + norm(c.town), c)
+const listing = [...mainSeen.values()].map(c => `${c.name} (${c.town}; ${c.category})`).sort().join('\n')
+const coverage = main.flatMap(r => r.towns.map(t => `${r.key}: ${t.town}: ${t.found} (${t.how})`)).join('\n')
 const critic = await agent(`You review one region of a census of every place that could host a wedding ceremony or reception, any kind, including places that never advertise weddings but rent space for private events. Region: ${A.region}; towns: ${A.towns.join(', ')}.
 
 Places found so far:
