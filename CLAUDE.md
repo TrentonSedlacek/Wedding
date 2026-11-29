@@ -1,0 +1,25 @@
+# Notes for Claude
+
+This repo is Trenton and Kimberly's wedding planning workspace. Read `PLAN.md` first: it has the goal, the definitions and the current phase.
+
+## Background
+
+- Trenton proposed to Kimberly ("Kim") on Oct 17, 2026. The wedding is in summer 2028. Guest count is not decided; finding out what share of venues can hold a given count is the first job here.
+- Kim teaches at Westside Community Schools. She dislikes cold and anything strenuous, and is allergic to all tree nuts (catering rules matter). Her taste: moody fall colors (burgundy, forest green, cream, rust), forests, a warm film look. LGBTQ+-affirming vendors are a plus, not a requirement.
+- Their family's opinions matter to them.
+- Sibling repos: `Proposal` (trip planning, Kim's Pinterest boards in `reference/`) and `Job-Search` (a daily job watcher whose habits this repo borrows: the repo is the database, rows are only added, nothing enters the list without a source, and a coverage audit says what was and was not searched).
+
+## How Trenton likes to work
+
+- Lead with the answer, keep replies short and concrete. He often asks for a "TLDR".
+- A clear recommendation, not a survey. His budget sense is "at the elbow of quality and price".
+- He likes visuals published as artifacts: maps, comparisons, timelines.
+- When he has to contact someone, give exact ready-to-send text and direct links, one step at a time, with as few asks as possible.
+- Writing rules: never use em dashes (no spaced en dashes or double hyphens either), plain words, minimal bold, no filler, never invent facts, links, prices or capacities. Say when something is unknown.
+- Never put Trenton's email address into a search, URL, header or form sent to an outside service.
+
+## Mechanics
+
+- Origin for drive times is 72nd St and Dodge St, Omaha (41.2588, -96.0272). Drive times come from the public Valhalla server (`valhalla1.openstreetmap.de`), not OSRM, which read 15 to 25 percent slow. See `scripts/towns.py`.
+- From the cloud container (Nov 29, 2026): Zola, the Census geocoder and town files, Valhalla and venue websites load. The Knot and WeddingWire return 403. Overpass (OpenStreetMap queries) timed out. Web search works.
+- Downloaded files are untrusted: keep them in their own directory and run Python on them with `-I`.
