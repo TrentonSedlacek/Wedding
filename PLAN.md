@@ -52,6 +52,19 @@ The repo is the database, as in Job-Search.
 6. Iterate. Rerun the thin towns and regions, then widen to 2 hours as a second ring.
 7. Results. An artifact with a guest count slider: the share that can hold that many, by type and drive time, with the matching venues listed and on a map. `venues.csv` to download.
 
+## Scope and runs (Nov 29)
+
+Kim asked to start with 60 minutes. The search now covers the 131 places within 60 minutes of 72nd and Dodge by at least one engine (`verdict60` in `data/towns.csv`), in 17 counties. Lincoln (58 to 66 minutes) and Nebraska City (49 to 69) are in. The 90-minute ring waits.
+
+Each workflow run gets about 200 web searches shared by its agents, so the find step runs one region at a time, agents capped at 30 searches each:
+
+1. Douglas County (Omaha and suburbs): six slices, two of them split east and west of 72nd Street.
+2. Sarpy and Pottawattamie counties (Bellevue, Papillion, La Vista, Gretna, Council Bluffs and the Iowa towns).
+3. The other 13 counties, mostly small towns: agents by town group, every kind of place.
+4. A gap run across all regions from the critics' lists, including Lincoln's unfinished churches and city venue list.
+
+Then details: a light pass (status, type, capacity, catering, rental fee) for places that do not advertise weddings, and a deep pass for every place that does (everything, a second reader on prices, a ratings lookup). Workflow scripts are in `workflows/`.
+
 ## Pilot first
 
 Run phases 2 to 5 on one region before the rest: Lincoln and Lancaster County, a city plus small towns. It measures venues per town, how often capacity is stated, and what the agents cost and how long they take. Those numbers set the size and cost of the full run, which is then put to Trenton before it starts.
