@@ -1,0 +1,8 @@
+- v0326: Shadow Ridge Country Club, Omaha, NE; address 1501 South 188 Plaza, Omaha, NE 68130; listed at https://www.cvent.com/venues/omaha/special-event-venue/shadow-ridge-country-club/venue-7d6cc5e8-8b1c-4a7b-bc42-eb0ba86369a9
+- v0328: Simply Ballroom, Omaha, NE; address 2679 Farnam Street, Omaha, NE 68131; listed at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2
+- v0354: Stone Creek Golf Course, Omaha, NE; address 6220 N 160th Ave, Omaha, NE 68116; listed at https://www.cvent.com/venues/omaha/golf-course/stone-creek-golf-course/venue-b1798c29-8db5-426b-9dde-3203e74a8e68
+- v0372: The Hitch, Omaha, NE; address 7013 Dodge Street, Omaha, NE 68132; listed at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2
+- v0391: The Venue at Highlander, Omaha, NE; address 2120 N. 30th Street, Omaha, NE 68111; listed at https://www.theknot.com/marketplace/the-venue-at-highlander-omaha-ne-2008626 https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2
+- v0421: The Wiebe Ralston Banquet Hall (Ralston Arena), Ralston, NE; address 7300 Q Street, Ralston, NE 68127; listed at https://cvent.com/venues/ralston/special-event-venue/the-wiebe-ralston-banquet-hall/venue-772b2d7e-670c-475a-8750-d15853eb1cc3 https://wedding-spot.com/venue/7432/ralston-arena
+- v0455: Small's Fruit Farm, Mondamin, IA; address 1844 194th Street, Mondamin, IA 51557; listed at https://www.thisisiowa.com/the-apple-of-mondamins-eye/
+- v0479: Billy's Restaurant, Lincoln, NE; address 1301 H Street, Lincoln, NE (from a web search summary, not the venue's own page); listed at https://eventective.com/waverly-ne/wedding-venues

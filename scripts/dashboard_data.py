@@ -61,6 +61,11 @@ def domain(url):
 
 def main():
     seed = list(csv.DictReader(open("data/venues-seed.csv")))
+    # Official links found by the website pass for wedding places that had only a directory listing.
+    try:
+        found_sites = {x["id"]: x for x in json.load(open("data/sources/websites.json"))}
+    except FileNotFoundError:
+        found_sites = {}
     det = json.load(open("data/sources/details.json"))
     geo = {g["id"]: g for g in csv.DictReader(open("data/venue_geo.csv"))}
     rows = []
@@ -88,7 +93,11 @@ def main():
             "id": s["id"], "name": m.get("official_name") or s["name"], "town": s["town"], "state": s["state"],
             "county": s["county"], "tier": s["tier"], "read": bool(m), "status": m.get("status", "not_read"),
             "type": m.get("type") or s["category"] or "other", "weddings": m.get("markets_weddings") or s["markets_weddings"],
-            "website": m.get("website", ""), "address": m.get("address", ""),
+            "website": m.get("website", "") if str(m.get("website", "")).startswith("http") else
+                       (found_sites.get(s["id"], {}).get("website") or ""),
+            "website_kind": "own_site" if str(m.get("website", "")).startswith("http") else found_sites.get(s["id"], {}).get("kind", ""),
+            "listings": [u for u in dict.fromkeys(s["evidence"].split()) if u.startswith("http")][:3],
+            "address": m.get("address", ""),
             "lat": num(g.get("lat")), "lon": num(g.get("lon")), "geo_basis": g.get("geo_basis", ""),
             "drive_median": num(g.get("median_min")), "drive_fastest": num(g.get("min_min")),
             "drive_valhalla": num(g.get("valhalla_min")), "drive_osrm": num(g.get("osrm_min")), "drive_brouter": num(g.get("brouter_min")),
