@@ -28,3 +28,4 @@ This repo is Trenton and Kimberly's wedding planning workspace. Read `PLAN.md` f
 
 - `maps/area-map.html` (built by `scripts/area_map.py`; the drive-time area, towns and counties): https://claude.ai/artifact/1rcztQgnsYLid1RTo3J1Mm
 - The dashboard, "Wedding Venue Census" (an Artifact of the Data type; its page and datasets live in the artifact's store, a copy of the page in `dashboard/index.html`): https://claude.ai/artifact/NRDhDyLK1nrhbJGS7asUXZ. To refresh it: run `scripts/dashboard_data.py` and `scripts/dashboard_extras.py`, upload `dashboard/venues.json` and `coverage.json` as assets, and point `datasets/venues` and `datasets/coverage` at the new `/_blob/` urls. Shortlist marks are saved rows under `data/shortlist/marks`; only editors can save.
+- `app/` holds a Streamlit satellite map of the same data (`streamlit run app/streamlit_app.py`; see `app/README.md`). `app/venue_logic.py` mirrors the dashboard's counting and price rules: change both together.
