@@ -2,7 +2,7 @@
 
 Last updated Nov 30, 2026.
 
-Status: the 60-minute census is done. 1,041 places found in 17 counties, all read; 953 operating after removing likely duplicates. Results are in the dashboard (link in `CLAUDE.md`), the data in `data/venues.csv` and `dashboard/venues.json`. Next: the 60 to 90 minute ring when wanted, and a ratings pass for places that host weddings (only about one in five has a rating with a review count).
+Status: the 60-minute census is done. 1,052 places found in 17 counties, all read; 959 operating after removing likely duplicates (Nov 30, after keeping chain locations apart). Results are in the dashboard (link in `CLAUDE.md`), the data in `data/venues.csv` and `dashboard/venues.json`. Next: the 60 to 90 minute ring when wanted, and a ratings pass for places that host weddings (only about one in five has a rating with a review count).
 
 ## Goal
 
