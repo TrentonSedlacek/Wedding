@@ -312,8 +312,9 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       const byId = new Map(venues.map((v) => [v.id, v]));
       const rows = pool.filter((v) => v.holds === 'seated' || v.holds === 'maybe').map((v) => {
         const pr = priceAt(byId.get(v.id), g);
-        return pr && { id: v.id, name: v.name, town: v.town, capacity: Math.max(v.seated || 0, v.other_max || 0),
-          capacity_basis: v.seated != null && v.seated >= g ? 'seated' : 'maximum', total: pr.total, per_guest: pr.total / g,
+        const seatedFits = v.seated != null && v.seated >= g;
+        return pr && { id: v.id, name: v.name, town: v.town, capacity: seatedFits ? v.seated : Math.max(v.seated || 0, v.other_max || 0),
+          capacity_basis: seatedFits ? 'seated' : 'maximum, not said to be seated', total: pr.total, per_guest: pr.total / g,
           basis: pr.basis, rating: v.rating, rating_count: v.rating_count };
       }).filter(Boolean);
       // Frontier, within like prices only (rental plus food apart from rental alone): sorted by capacity, a place is
@@ -416,12 +417,13 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const rows = d.data, g = params().guests;
     if (!rows.length) { el.replaceChildren(); putText(el, `No place that can hold ${fmtInt(g)} guests states enough prices to add up. Try fewer guests or every place.`); return; }
     const w = Math.max(280, el.clientWidth), h = 300, m = { t: 12, r: 16, b: 36, l: 64 };
-    const x = d3.scaleLinear().domain([Math.min(g, d3.min(rows, (r) => r.capacity)) * 0.95, d3.max(rows, (r) => r.capacity) * 1.05]).nice().range([m.l, w - m.r]);
-    const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.total) * 1.08]).nice().range([h - m.b, m.t]);
+    // Log scales: a few arenas and one large wedding package would otherwise press every other place into a corner.
+    const x = d3.scaleLog().domain([Math.min(g, d3.min(rows, (r) => r.capacity)) * 0.9, d3.max(rows, (r) => r.capacity) * 1.1]).range([m.l, w - m.r]);
+    const y = d3.scaleLog().domain([Math.max(10, d3.min(rows, (r) => r.total) * 0.8), d3.max(rows, (r) => r.total) * 1.2]).range([h - m.b, m.t]);
     const svg = d3.create('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', `Price against capacity for ${rows.length} places that can hold ${g} guests`);
-    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 7)).call((a) => a.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
-    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => '$' + d3.format('~s')(v)).tickSize(-(w - m.l - m.r))).call((a) => { a.select('.domain').remove(); a.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); });
-    svg.append('text').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('Most guests it holds');
+    svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 420 ? 3 : 6, '~s')).call((a) => a.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickFormat((v) => { const t = y.tickFormat(5, '~s')(v); return t ? '$' + t : ''; }).tickSize(-(w - m.l - m.r))).call((a) => { a.select('.domain').remove(); a.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); });
+    svg.append('text').attr('x', w - m.r).attr('y', h - 4).attr('text-anchor', 'end').text('Most guests it holds (log scale)');
     svg.append('text').attr('x', 4).attr('y', m.t + 2).attr('dominant-baseline', 'hanging').text('Price');
     for (const food of [true, false]) {
       const front = rows.filter((r) => r.frontier && (r.basis === 'food') === food).sort((a, b) => d3.ascending(a.capacity, b.capacity));
