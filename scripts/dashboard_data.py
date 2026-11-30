@@ -1,0 +1,142 @@
+"""Builds the dashboard's data file, dashboard/venues.json, one row per place.
+
+Joins the seed list, the details readings (data/sources/details.json), the
+venue locations and drive times (data/venue_geo.csv) and the find sources.
+Every figure keeps the quote and link it was read from, so the page can show
+where a number came from. Capacity for "holds X guests" is the seated figure;
+a place that states only a standing or unlabeled maximum is kept apart, as
+the plan says. A second pass marks likely duplicates the name merge missed
+(dup_of): the same website domain or street address in one town, with a
+word of the name in common, and the page leaves them
+out of every count.
+"""
+import csv, json, re, sys
+from urllib.parse import urlparse
+
+
+sys.path.insert(0, __file__.rsplit("/", 1)[0])
+from merge import words  # noqa: E402
+
+
+EXTRA = {"state", "recreation", "area", "sra", "lake", "lakes", "view", "venue", "venues", "community", "senior",
+         "village", "city", "facility", "a", "in", "on", "for", "visit", "rentals", "rental"}
+
+
+def core(name, town):
+    return words(name, town) - EXTRA
+
+
+def alike(a, b):
+    """Both names reduce to nothing but generic words, or half their distinctive words are shared."""
+    if not a and not b:
+        return True
+    return bool(a and b) and len(a & b) / len(a | b) >= 0.5
+
+
+def clip(s, n=220):
+    s = (s or "").strip()
+    return s if len(s) <= n else s[:n - 1] + "…"
+
+
+def num(v):
+    try:
+        return None if v in (None, "", "None") else float(v)
+    except ValueError:
+        return None
+
+
+def domain(url):
+    try:
+        h = urlparse(url if "://" in (url or "") else "https://" + (url or "")).hostname or ""
+    except ValueError:
+        return ""
+    h = h.lower().removeprefix("www.")
+    # Shared hosts say nothing about which place a page is for.
+    shared = ("facebook.com", "instagram.com", "lincoln.ne.gov", "zola.com", "theknot.com", "weddingwire.com",
+              "eventective.com", "cvent.com", "google.com", "sites.google.com", "wixsite.com", "squarespace.com",
+              "marriott.com", "hilton.com", "ihg.com", "hyatt.com", "choicehotels.com", "wyndhamhotels.com",
+              "bestwestern.com", "radissonhotels.com", "opentable.com", "yelp.com", "tripadvisor.com", "peerspace.com")
+    return "" if not h or any(h == s or h.endswith("." + s) for s in shared) else h
+
+
+def main():
+    seed = list(csv.DictReader(open("data/venues-seed.csv")))
+    det = json.load(open("data/sources/details.json"))
+    geo = {g["id"]: g for g in csv.DictReader(open("data/venue_geo.csv"))}
+    rows = []
+    for s in seed:
+        m = det["main"].get(s["id"]) or {}
+        c = m.get("capacity") or {}
+        seconds = det["prices"].get(s["id"], [])
+        seen, prices = set(), []
+        for p in (m.get("prices") or []) + [p for x in seconds for p in x.get("prices") or []]:
+            k = (p.get("item"), p.get("low"), p.get("high"), p.get("unit"))
+            if k in seen or p.get("low") is None:
+                continue
+            seen.add(k)
+            prices.append({"item": p.get("item"), "low": p.get("low"), "high": p.get("high"), "unit": p.get("unit"),
+                           "when": clip(p.get("when"), 80), "quote": clip(p.get("quote")), "url": p.get("url", "")})
+        cat = (m.get("catering") or {})
+        if cat.get("policy") in (None, "not_stated"):
+            cat = next((x["catering"] for x in seconds if (x.get("catering") or {}).get("policy") not in (None, "not_stated")), cat)
+        other = {o["field"]: {"value": clip(o.get("value"), 160), "quote": clip(o.get("quote")), "url": o.get("url", "")}
+                 for o in m.get("other") or [] if o.get("field") != "other"}
+        best = max(m.get("ratings") or [{}], key=lambda r: r.get("count") or 0)
+        g = geo.get(s["id"], {})
+        seated, standing, unl = c.get("seated_max"), c.get("standing_max"), c.get("unlabeled_max")
+        rows.append({
+            "id": s["id"], "name": m.get("official_name") or s["name"], "town": s["town"], "state": s["state"],
+            "county": s["county"], "tier": s["tier"], "read": bool(m), "status": m.get("status", "not_read"),
+            "type": m.get("type") or s["category"] or "other", "weddings": m.get("markets_weddings") or s["markets_weddings"],
+            "website": m.get("website", ""), "address": m.get("address", ""),
+            "lat": num(g.get("lat")), "lon": num(g.get("lon")), "geo_basis": g.get("geo_basis", ""),
+            "drive_median": num(g.get("median_min")), "drive_fastest": num(g.get("min_min")),
+            "drive_valhalla": num(g.get("valhalla_min")), "drive_osrm": num(g.get("osrm_min")), "drive_brouter": num(g.get("brouter_min")),
+            "seated": seated, "standing": standing, "ceremony": c.get("ceremony_max"), "unlabeled": unl,
+            "min_guests": c.get("min_guests"),
+            "biggest_any": max([v for v in (seated, standing, unl, c.get("ceremony_max")) if v] or [None], key=lambda v: v or 0),
+            "spaces": [{"name": clip(sp.get("name"), 80), "setting": sp.get("setting"), "seated": sp.get("seated"),
+                        "standing": sp.get("standing"), "ceremony": sp.get("ceremony"), "unlabeled": sp.get("unlabeled_max"),
+                        "quote": clip(sp.get("quote")), "url": sp.get("url", "")} for sp in c.get("spaces") or []],
+            "catering": cat.get("policy") or "not_stated", "catering_quote": clip(cat.get("quote")), "catering_url": cat.get("url", ""),
+            "alcohol": (m.get("alcohol") or {}).get("policy") or "not_stated",
+            "prices": prices,
+            "rating": best.get("rating"), "rating_count": best.get("count"), "rating_source": best.get("source", ""),
+            "rating_url": best.get("url", ""),
+            "air_conditioning": other.get("air_conditioning"), "accessibility": other.get("accessibility"),
+            "lgbtq": other.get("lgbtq_affirming"), "ceremony_on_site": other.get("ceremony_on_site"),
+            "rain_plan": other.get("rain_plan"), "lodging": other.get("lodging"), "end_time": other.get("end_time"),
+            "booking_window": other.get("booking_window"),
+            "found_by": s["sources"], "notes": clip(m.get("notes"), 300), "dup_of": None})
+    # Second merge: same website domain or same street address in the same town.
+    first = {}
+    for r in rows:
+        if not r["read"] or r["status"] != "operating":
+            continue
+        keys = []
+        d = domain(r["website"])
+        if d:
+            keys.append(("d", d, r["town"]))
+        street = re.sub(r"[^a-z0-9 ]", "", (r["address"] or "").lower().split(",")[0]).strip()
+        if re.match(r"\d+ \w", street):
+            keys.append(("a", street, r["town"]))
+        # A shared domain or street is a duplicate only when the names also share a word: a state
+        # parks domain or a city site covers many different places.
+        mine = core(r["name"], r["town"])
+        for k in keys:
+            other = first.get(k)
+            if other and other["id"] != r["id"] and alike(mine, core(other["name"], r["town"])):
+                r["dup_of"] = other["id"]; break
+        else:
+            for k in keys:
+                first.setdefault(k, r)
+    import os
+    os.makedirs("dashboard", exist_ok=True)
+    json.dump(rows, open("dashboard/venues.json", "w"), separators=(",", ":"))
+    live = [r for r in rows if r["status"] == "operating" and not r["dup_of"]]
+    print(f"{len(rows)} rows; operating and not duplicate {len(live)}; likely duplicates {sum(bool(r['dup_of']) for r in rows)}; "
+          f"size {os.path.getsize('dashboard/venues.json') // 1024} KB")
+
+
+if __name__ == "__main__":
+    main()
