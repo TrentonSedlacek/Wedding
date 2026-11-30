@@ -27,6 +27,18 @@ def words(name, town):
     return (w - GENERIC - set(re.findall(r"[a-z]+", town.lower()))) or w
 
 
+# Words that name one location of a chain. Two names in one town merge only when they name the same location,
+# or neither names one: "Hilton Garden Inn Omaha West" is not "Hilton Garden Inn Omaha". A parenthesis that names a
+# room ("East Community Room") is about a space inside one place, so it is not read as a location.
+LOCATION = re.compile(r"\b(west|east|north|south|northwest|southwest|downtown|old market|midtown|airport|village pointe|"
+                      r"regency|aksarben|benson|dundee|millard|elkhorn|legacy|haymarket|capitol district|riverfront)\b", re.I)
+
+
+def location_of(name):
+    outside = re.sub(r"\([^)]*\b(room|hall|ballroom|suite|lounge|center|centre|space|terrace)\b[^)]*\)", " ", name, flags=re.I)
+    return frozenset(m.group(1).lower() for m in LOCATION.finditer(outside))
+
+
 def same(a, b):
     if not a or not b:
         return False
@@ -81,10 +93,11 @@ def main(out_path, *find_paths):
     for r in rows:
         w = words(r["name"], r["town"])
         for c in clusters:
-            if (c["town"], c["state"]) == (r["town"], r["state"]) and any(same(w, x) for x in c["keys"]):
+            if ((c["town"], c["state"]) == (r["town"], r["state"]) and location_of(r["name"]) == c["loc"]
+                    and any(same(w, x) for x in c["keys"])):
                 c["rows"].append(r); c["keys"].append(w); break
         else:
-            clusters.append({"town": r["town"], "state": r["state"], "rows": [r], "keys": [w]})
+            clusters.append({"town": r["town"], "state": r["state"], "rows": [r], "keys": [w], "loc": location_of(r["name"])})
     out = []
     for c in clusters:
         rs = c["rows"]

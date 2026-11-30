@@ -33,6 +33,26 @@ def alike(a, b):
     return bool(a and b) and len(a & b) / len(a | b) >= 0.5
 
 
+# A listing link must be about the place itself: a directory's page for that venue, never a list of venues, a
+# search, a map or a form. Evidence URLs from the find step include all of those.
+NOT_A_LISTING = re.compile(r"jotform|mapquest|topoquest|wikipedia|google\.|bing\.|duckduckgo|/search|[?&]q=|/c/|find-venues|"
+                           r"/near/|/types/|/wedding-venues/?$|/wedding-venues/[a-z-]+/[a-z-]+/?$|/[a-z-]+-ne/wedding-venues|"
+                           r"reception-venues-|/venues/?$|/list|/category/|/tag/", re.I)
+
+
+def venue_listings(urls, name, town, website):
+    keep = []
+    name_words = {w for w in core(name, town) if len(w) >= 4}
+    for u in urls:
+        if not u.startswith("http") or NOT_A_LISTING.search(u) or (website and domain(u) and domain(u) == domain(website)):
+            continue
+        path = urlparse(u).path.lower()
+        # A venue page names the place in its path or carries the site's id for it.
+        if any(w in path for w in name_words) or re.search(r"\d{4,}|/biz/|/venue/|/r/", path):
+            keep.append(u)
+    return keep[:3]
+
+
 def clip(s, n=220):
     s = (s or "").strip()
     return s if len(s) <= n else s[:n - 1] + "…"
@@ -96,7 +116,8 @@ def main():
             "website": m.get("website", "") if str(m.get("website", "")).startswith("http") else
                        (found_sites.get(s["id"], {}).get("website") or ""),
             "website_kind": "own_site" if str(m.get("website", "")).startswith("http") else found_sites.get(s["id"], {}).get("kind", ""),
-            "listings": [u for u in dict.fromkeys(s["evidence"].split()) if u.startswith("http")][:3],
+            "listings": venue_listings(list(dict.fromkeys(s["evidence"].split())), m.get("official_name") or s["name"], s["town"],
+                                       m.get("website", "")),
             "address": m.get("address", ""),
             "lat": num(g.get("lat")), "lon": num(g.get("lon")), "geo_basis": g.get("geo_basis", ""),
             "drive_median": num(g.get("median_min")), "drive_fastest": num(g.get("min_min")),
@@ -117,28 +138,43 @@ def main():
             "rain_plan": other.get("rain_plan"), "lodging": other.get("lodging"), "end_time": other.get("end_time"),
             "booking_window": other.get("booking_window"),
             "found_by": s["sources"], "notes": clip(m.get("notes"), 300), "dup_of": None})
-    # Second merge: same website domain or same street address in the same town.
-    first = {}
-    for r in rows:
-        if not r["read"] or r["status"] != "operating":
-            continue
-        keys = [("n", " ".join(sorted(core(r["name"], r["town"]))), r["town"])] if core(r["name"], r["town"]) else []
+    # Second merge: the same website domain, street address or distinctive name in one town, between places of
+    # the same kind (a church and its social hall share an address but are different rooms). Of a matching group,
+    # the record with the most stated figures stays and the others point to it.
+    def richness(r):
+        return sum(r[k] is not None for k in ("seated", "standing", "unlabeled", "ceremony")) * 3 + len(r["prices"]) + bool(r["website"])
+
+    def keys_of(r):
+        ks = [("n", " ".join(sorted(core(r["name"], r["town"]))), r["town"], r["type"])] if core(r["name"], r["town"]) else []
         d = domain(r["website"])
         if d:
-            keys.append(("d", d, r["town"]))
+            ks.append(("d", d, r["town"], r["type"]))
         street = re.sub(r"[^a-z0-9 ]", "", (r["address"] or "").lower().split(",")[0]).strip()
         if re.match(r"\d+ \w", street):
-            keys.append(("a", street, r["town"]))
-        # A shared domain or street is a duplicate only when the names also share a word: a state
-        # parks domain or a city site covers many different places.
+            ks.append(("a", street, r["town"], r["type"]))
+        return ks
+
+    live = [r for r in rows if r["read"] and r["status"] == "operating"]
+    groups, owner = [], {}
+    for r in live:
         mine = core(r["name"], r["town"])
-        for k in keys:
-            other = first.get(k)
-            if other and other["id"] != r["id"] and alike(mine, core(other["name"], r["town"])):
-                r["dup_of"] = other["id"]; break
+        hit = None
+        for k in keys_of(r):
+            g = owner.get(k)
+            if g is not None and any(alike(mine, core(o["name"], o["town"])) for o in groups[g]):
+                hit = g; break
+        if hit is None:
+            groups.append([r]); hit = len(groups) - 1
         else:
-            for k in keys:
-                first.setdefault(k, r)
+            groups[hit].append(r)
+        for k in keys_of(r):
+            owner.setdefault(k, hit)
+    for g in groups:
+        if len(g) > 1:
+            keep = max(g, key=richness)
+            for r in g:
+                if r is not keep:
+                    r["dup_of"] = keep["id"]
     import os
     os.makedirs("dashboard", exist_ok=True)
     json.dump(rows, open("dashboard/venues.json", "w"), separators=(",", ":"))

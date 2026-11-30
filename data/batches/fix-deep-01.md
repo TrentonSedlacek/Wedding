@@ -1,0 +1,5 @@
+- v1043: District Loft, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v1044: Hilton Garden Inn Omaha West, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v1045: The RiverFront: Gene Leahy Mall, Heartland of America Park, Lewis and Clark Landing, Omaha, NE (found as park_shelter_lodge; website https://theriverfrontomaha.com/; address 900 Farnam St, Suite 100, Omaha, NE 68102 (office); Gene Leahy Mall spans Douglas to Farnam, 8th to 13th; seen at https://theriverfrontomaha.com/events/)
+- v1046: Venues by Abraham Catering, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/venues-by-abraham-catering-omaha-ne-740864)
+- v1047: VFW Post 2503, Omaha, NE (found as hall_fraternal; seen at https://eventective.com/omaha-ne/wedding-venues)

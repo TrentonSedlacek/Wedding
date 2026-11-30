@@ -25,7 +25,7 @@
 .wv-link { color: inherit; }
 .wv :is(button, input, select, textarea, a, summary):focus-visible { outline: 2px solid var(--color-fg-muted); outline-offset: 2px; }
 
-.wv-tabs { display: flex; gap: var(--cds-gap-lg); overflow-x: auto; border-bottom: 1px solid var(--color-border-line); scrollbar-width: none; }
+.wv-tabs { display: flex; flex-wrap: wrap; gap: 0 var(--cds-gap-lg); border-bottom: 1px solid var(--color-border-line); }
 .wv-tab { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 0; color: var(--color-fg-muted); cursor: pointer; white-space: nowrap; }
 .wv-tab[aria-selected=true] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
 .wv-panel { display: grid; gap: var(--cds-gap-lg); min-width: 0; }
@@ -142,15 +142,15 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   </section>
 
   <nav class="wv-tabs" id="tabs" role="tablist" aria-label="Views">
-    <button type="button" class="wv-tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
-    <button type="button" class="wv-tab" role="tab" data-tab="map" aria-selected="false">Map</button>
-    <button type="button" class="wv-tab" role="tab" data-tab="prices" aria-selected="false">Prices</button>
-    <button type="button" class="wv-tab" role="tab" data-tab="places" aria-selected="false">All places</button>
-    <button type="button" class="wv-tab" role="tab" data-tab="shortlist" aria-selected="false">Shortlist <span class="wv-num" data-draw="sl-count" data-source="shortlist"></span></button>
-    <button type="button" class="wv-tab" role="tab" data-tab="about" aria-selected="false">About</button>
+    <button type="button" class="wv-tab" role="tab" id="tab-overview" data-tab="overview" aria-controls="overview" aria-selected="true" tabindex="0">Overview</button>
+    <button type="button" class="wv-tab" role="tab" id="tab-map" data-tab="map" aria-controls="map" aria-selected="false" tabindex="-1">Map</button>
+    <button type="button" class="wv-tab" role="tab" id="tab-prices" data-tab="prices" aria-controls="prices" aria-selected="false" tabindex="-1">Prices</button>
+    <button type="button" class="wv-tab" role="tab" id="tab-places" data-tab="places" aria-controls="places" aria-selected="false" tabindex="-1">All places</button>
+    <button type="button" class="wv-tab" role="tab" id="tab-shortlist" data-tab="shortlist" aria-controls="shortlist" aria-selected="false" tabindex="-1">Shortlist <span class="wv-num" data-draw="sl-count" data-source="shortlist"></span></button>
+    <button type="button" class="wv-tab" role="tab" id="tab-about" data-tab="about" aria-controls="about" aria-selected="false" tabindex="-1">About</button>
   </nav>
 
-  <section class="wv-panel" id="overview" role="tabpanel">
+  <section class="wv-panel" id="overview" role="tabpanel" aria-labelledby="tab-overview">
     <h2>How many places fit <span class="wv-num" data-draw="g-1">—</span> guests?</h2>
     <div class="wv-tiles">
       <div class="wv-tile ok" id="tile-seated"><span class="wv-big" data-draw="t-seated" data-source="holds" data-field="seated_yes" data-row="0">—</span><span>can seat that many for dinner</span></div>
@@ -169,13 +169,13 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     </div></details>
   </section>
 
-  <section class="wv-panel" id="map" role="tabpanel" hidden>
+  <section class="wv-panel" id="map" role="tabpanel" aria-labelledby="tab-map" hidden>
     <div class="wv-map" data-draw="map" data-source="pool counties" role="img" aria-label="Map of the places shown, colored by whether they fit the guest count"></div>
     <div class="wv-key"><span><i style="background: var(--color-ok)"></i>Seats the guests</span><span><i style="background: var(--color-warn)"></i>Might fit</span><span><i style="background: var(--cds-chart-muted)"></i>Too small</span><span><i style="background: var(--color-panel); box-shadow: inset 0 0 0 1px var(--cds-chart-axis)"></i>Size not listed</span></div>
     <p class="wv-small">Tap a dot for the place. Drag to move. Zoom with the buttons, ctrl and scroll, or two fingers. Places without a street address sit near their town's center.</p>
   </section>
 
-  <section class="wv-panel" id="prices" role="tabpanel" hidden>
+  <section class="wv-panel" id="prices" role="tabpanel" aria-labelledby="tab-prices" hidden>
     <h2>What <span class="wv-num" data-draw="g-2">—</span> guests costs</h2>
     <div class="wv-block" id="best-value">
       <h3>Most room for the money</h3>
@@ -193,7 +193,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     </div></details>
   </section>
 
-  <section class="wv-panel" id="places" role="tabpanel" hidden>
+  <section class="wv-panel" id="places" role="tabpanel" aria-labelledby="tab-places" hidden>
     <div class="wv-tools">
       <div class="wv-field"><label for="wv-search">Search</label><input id="wv-search" class="wv-input wv-search" type="search" placeholder="Name or town" autocomplete="off"></div>
       <div class="wv-field"><label for="wv-sort">Sort</label>
@@ -216,11 +216,11 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     </div>
   </section>
 
-  <section class="wv-panel" id="shortlist" role="tabpanel" hidden>
+  <section class="wv-panel" id="shortlist" role="tabpanel" aria-labelledby="tab-shortlist" hidden>
     <ul class="wv-list" data-draw="shortlist" data-source="shortlist"></ul>
   </section>
 
-  <section class="wv-panel" id="about" role="tabpanel" hidden>
+  <section class="wv-panel" id="about" role="tabpanel" aria-labelledby="tab-about" hidden>
     <h2>How this was made</h2>
     <p>Research agents looked for every place in the 131 towns within 60 minutes of 72nd and Dodge by at least one of three map engines, kind by kind and town by town. Each place was then read from its own website. Wedding venues got a full reading and a second check of their prices; other places got a short one.</p>
     <details class="wv-how" id="limits"><summary>What it can't tell you</summary><div>
@@ -250,7 +250,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       <div class="wv-field" style="padding-top: var(--cds-gap-sm)">
         <label for="wv-note">My note</label>
         <textarea id="wv-note" class="wv-input wv-note"></textarea>
-        <div class="wv-mark"><button type="button" class="wv-btn wv-save-note" id="wv-save-note">Save note</button><span class="wv-small" id="wv-saved" hidden>Saved</span><span class="wv-small" id="wv-unsaved" hidden>Not saved. Saving needs edit access to this dashboard.</span></div>
+        <div class="wv-mark"><button type="button" class="wv-btn wv-save-note" id="wv-save-note">Save note</button><span class="wv-small" id="wv-saved" hidden>Saved</span><span class="wv-small" id="wv-unsaved" hidden>Not saved. The shortlist may still be loading, or saving needs edit access to this dashboard.</span></div>
       </div>
     </details>
   </section>
@@ -266,7 +266,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   const CATER = { in_house_only: 'Their caterer only', approved_list: 'Approved caterers', outside_allowed: 'Your own caterer allowed',
     none_provided: 'Bring your own', not_stated: 'Not listed' };
   const BAR = { venue_bar: 'Their bar', licensed_outside: 'Licensed outside bartender', byob: 'Bring your own', none: 'No alcohol', not_stated: 'Not listed' };
-  const STEPS = d3.range(25, 805, 25);
+  const stepsFor = (g) => d3.range(25, Math.max(800, Math.ceil(g / 100) * 100) + 5, 25);
   const fmtInt = d3.format(',');
   const fmtUsd = (v) => v == null ? '' : '$' + d3.format(',.0f')(v >= 10000 ? Math.round(v / 100) * 100 : v);
   const fmtPct = d3.format('.0%');
@@ -299,9 +299,9 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
 
   // Wedding-shaped prices: a dinner, buffet or package price rather than lunch or a snack, a Saturday or peak rental
   // where one is listed, the largest food minimum rather than a bar minimum, and a listed service charge on the food.
-  const NOT_DINNER = /lunch|breakfast|brunch|snack|appeti|hors|late.?night|kid|child|coffee|break\b|dessert|beverage|\bbar\b|drink|cake|tasting|add.?on|upgrade/i;
+  const NOT_DINNER = /lunch|breakfast|brunch|snack|appeti|hors|late.?night|kid|child|coffee|break\b|dessert|beverage|open bar|bar package|bartend|cash bar|hosted bar|drink|cake|tasting|add.?on|upgrade/i;
   const DINNER = /dinner|plated|buffet|package|wedding|entr[eé]e|family.style|duet|station|per guest/i;
-  const PEAK = /saturday|peak|prime|summer|may|june|july|august|september|october/i;
+  const PEAK = /\b(saturdays?|peak|prime|summer|june|july|august|september|october)\b|\bmay\s*(?:\d|[-–]|to\b|through\b)/i;
   const priceAt = (v, g) => {
     const items = asList(v.prices).filter((p) => p && p.low > 0);
     const text = (p) => `${p.quote || ''} ${p.when || ''}`;
@@ -321,7 +321,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   dash.calc('census', {
     title: 'Places in the census', description: 'Operating places found within 60 minutes, without likely duplicates.',
     inputs: ['venues'],
-    fn: (venues) => [{ places: venues.filter((v) => v.status === 'operating' && !v.dup_of).length }],
+    fn: (venues) => [{ places: venues.filter((v) => v.status === 'operating' && !v.dup_of && (v.drive_fastest == null || v.drive_fastest <= 60)).length }],
   });
 
   dash.calc('pool', {
@@ -355,11 +355,11 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   });
 
   dash.calc('curve', {
-    title: 'Share that can seat each guest count', description: 'For 25 to 800 guests, the share of places shown with a seated size that can seat them.',
+    title: 'Share that can seat each guest count', description: 'For 25 guests up to at least 800, the share of places shown with a seated size that can seat them.',
     inputs: ['pool'],
     fn: (pool) => {
       const seated = pool.filter((v) => v.seated != null);
-      return STEPS.map((g) => ({ guests: g, pct_seated: seated.length ? seated.filter((v) => v.seated >= g).length / seated.length : null }));
+      return stepsFor(params().guests).map((g) => ({ guests: g, pct_seated: seated.length ? seated.filter((v) => v.seated >= g).length / seated.length : null }));
     },
   });
 
@@ -395,7 +395,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   const num = (id, field, f) => (e) => {
     skeleton(e, id);
     const d = dash.data(id), r = d.status === 'ok' && d.data && d.data[0];
-    e.textContent = r && r[field] != null ? f(r[field]) : '—';
+    e.textContent = r && r[field] != null ? f(r[field]) : (d.status === 'loading' ? '—' : 'n/a');
   };
   dash.draw('n-census', num('census', 'places', fmtInt));
   dash.draw('t-seated', num('holds', 'seated_yes', fmtInt));
@@ -416,15 +416,16 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const rows = d.data.filter((r) => r.pct_seated != null), g = params().guests;
     if (!rows.length) { e.replaceChildren(); e.textContent = 'No place shown lists a seated size.'; return; }
     const w = Math.max(280, e.clientWidth), h = 230, m = { t: 10, r: 12, b: 30, l: 40 };
-    const x = d3.scaleLinear().domain([0, 800]).range([m.l, w - m.r]);
+    const top = rows[rows.length - 1].guests;
+    const x = d3.scaleLinear().domain([0, top]).range([m.l, w - m.r]);
     const y = d3.scaleLinear().domain([0, 1]).range([h - m.b, m.t]);
-    const svg = d3.create('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', 'Share of places that can seat each guest count from 25 to 800');
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${w} ${h}`).attr('role', 'img').attr('aria-label', `Share of places that can seat each guest count from 25 to ${top}`);
     svg.append('g').attr('transform', `translate(0,${h - m.b})`).call(d3.axisBottom(x).ticks(w < 420 ? 4 : 8).tickFormat((v) => v ? fmtInt(v) : '')).call((a) => a.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
     svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(4).tickFormat(fmtPct).tickSize(-(w - m.l - m.r))).call((a) => { a.select('.domain').remove(); a.selectAll('line').style('stroke', 'var(--cds-chart-grid)'); });
     svg.append('text').attr('x', w - m.r).attr('y', h - 2).attr('text-anchor', 'end').text('guests');
     svg.append('path').datum(rows).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2.5)
       .attr('d', d3.line().x((r) => x(r.guests)).y((r) => y(r.pct_seated)));
-    const gx = x(Math.min(g, 800));
+    const gx = x(Math.min(g, top));
     svg.append('line').attr('x1', gx).attr('x2', gx).attr('y1', m.t).attr('y2', h - m.b).style('stroke', 'var(--cds-chart-reference)').attr('stroke-dasharray', '3 3');
     const tip = el('div', 'wv-tip'); tip.hidden = true;
     const dot = svg.append('circle').attr('r', 4.5).style('fill', dash.colors[0]).attr('display', 'none');
@@ -530,6 +531,9 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       if (pd.status !== 'ok' || cd.status !== 'ok' || !cd.data || !cd.data.features) return;
       const w = Math.max(280, e.clientWidth);
       if (w !== s.w) {
+        // Remember the place at the middle of the view and the zoom, so a width change does not throw the view away.
+        let keep = null;
+        if (s.proj && s.k > 1.01) { const t = d3.zoomTransform(s.svg.node()); keep = { k: t.k, at: s.proj.invert(t.invert([s.w / 2, s.h / 2])) }; }
         s.w = w; s.h = Math.round(Math.min(620, Math.max(380, w * 0.7)));
         const fc = cd.data, inScope = { type: 'FeatureCollection', features: fc.features.filter((f) => f.properties.in_scope) };
         s.proj = d3.geoMercator().fitExtent([[12, 44], [w - 12, s.h - 12]], inScope);
@@ -542,7 +546,8 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
         s.origin.selectAll('*').remove();
         s.origin.append('circle').attr('cx', o[0]).attr('cy', o[1]).attr('class', 'wv-origin').style('fill', 'var(--color-fg)');
         s.origin.append('text').attr('x', o[0]).attr('y', o[1]).attr('class', 'wv-origin-label').style('fill', 'var(--color-fg)').text('72nd & Dodge');
-        s.svg.call(s.zoom.transform, d3.zoomIdentity);
+        if (keep) { const [x, y] = s.proj(keep.at); s.svg.call(s.zoom.transform, d3.zoomIdentity.translate(w / 2, s.h / 2).scale(keep.k).translate(-x, -y)); }
+        else s.svg.call(s.zoom.transform, d3.zoomIdentity);
       }
       s.pool = pd.data;
       drawDots(s);
@@ -600,7 +605,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
 
   dash.draw('table-note', (e) => {
     const d = dash.data('pool');
-    if (d.status !== 'ok') { e.textContent = st('venues') === 'error' ? 'The venue list did not load.' : '—'; return; }
+    if (d.status !== 'ok') { e.textContent = st('venues') === 'error' ? 'The venue list did not load.' : (d.status === 'loading' ? '—' : ''); return; }
     const n = d.data.filter((v) => matches(v, params().q)).length;
     e.textContent = n > 150 ? `${fmtInt(n)} places. Showing the first 150; search to narrow.` : `${fmtInt(n)} places.`;
   });
@@ -660,7 +665,8 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const facts = el('div', 'wv-facts');
     const fact = (label, value) => { const f = el('div', 'wv-fact'); f.append(el('span', null, label), el('span', 'wv-num', value)); facts.append(f); };
     fact('Dinner seats', v.seated != null ? fmtInt(v.seated) : 'Not listed');
-    fact('Most listed', otherMax(v) != null ? fmtInt(otherMax(v)) : 'Not listed');
+    const largest = Math.max(v.seated || 0, otherMax(v) || 0);
+    fact('Largest listed', largest ? fmtInt(largest) : 'Not listed');
     fact('Ceremony', v.ceremony != null ? fmtInt(v.ceremony) : 'Not listed');
     fact(`Price, ${fmtInt(p.guests)} guests`, pr ? fmtUsd(pr.total) + (pr.basis === 'food' ? '' : ' + food') : 'Not listed');
     fact('Catering', CATER[v.catering] || 'Not listed');
@@ -752,13 +758,22 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const inDetail = !!P().venue;
     for (const t of TABS) all('#' + t).forEach((s) => { s.hidden = !printing && (inDetail || t !== tab); });
     all('#detail').forEach((s) => { s.hidden = !inDetail; });
-    all('.wv-tab').forEach((b) => b.setAttribute('aria-selected', String(!inDetail && b.getAttribute('data-tab') === tab)));
+    all('.wv-tab').forEach((b) => { const on = b.getAttribute('data-tab') === tab; b.setAttribute('aria-selected', String(!inDetail && on)); b.setAttribute('tabindex', on ? '0' : '-1'); });
   }
   all('.wv-tab').forEach((b) => b.addEventListener('click', () => {
     tab = b.getAttribute('data-tab');
     if (P().venue) dash.setParams({ venue: null });
     dash.setLink(tab);
     layout();
+  }));
+  all('.wv-tabs').forEach((list) => list.addEventListener('keydown', (ev) => {
+    const i = TABS.indexOf(tab);
+    const next = ev.key === 'ArrowRight' ? (i + 1) % TABS.length : ev.key === 'ArrowLeft' ? (i + TABS.length - 1) % TABS.length
+      : ev.key === 'Home' ? 0 : ev.key === 'End' ? TABS.length - 1 : -1;
+    if (next < 0) return;
+    ev.preventDefault();
+    const b = document.querySelector(`.wv-tab[data-tab="${TABS[next]}"]`);
+    if (b) { b.focus(); b.click(); }
   }));
   all('.wv-back').forEach((b) => b.addEventListener('click', () => { dash.setParams({ venue: null }); }));
   all('.wv-more-toggle').forEach((b) => b.addEventListener('click', () => {
@@ -788,10 +803,11 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
 
   // Who is marking: a per-browser convenience, kept in local storage when it is available.
   let who = 'Trenton';
-  try { who = localStorage.getItem('wv-who') || who; } catch (e) { /* storage unavailable */ }
+  try { const saved = localStorage.getItem('wv-who'); if (saved === 'Trenton' || saved === 'Kim') who = saved; } catch (e) { /* storage unavailable */ }
   all('.wv-who').forEach((s) => { s.value = who; s.addEventListener('change', () => { who = s.value; try { localStorage.setItem('wv-who', who); } catch (e) { /* ignore */ } sync(); }); });
 
-  let noteFor = '';
+  let noteFor = '', filled = '', dirty = false;
+  const ready = () => dash.data('shortlist').status === 'ok';
   const marks = () => { const s = dash.data('shortlist'); return s.status === 'ok' && Array.isArray(s.data) ? s.data : []; };
   const mine = (venue) => marks().find((m) => m.venue === venue && m.who === who);
   const show = (sel, on) => all(sel).forEach((e) => { e.hidden = !on; });
@@ -801,11 +817,14 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const m = v ? mine(v) : null;
     layout();
     show('#wv-star', !(m && m.star)); show('#wv-unstar', !!(m && m.star));
-    // Refill the note only when the place or the person changes, so a save elsewhere never clears what is being typed.
-    if (noteFor !== v + '|' + who) {
-      all('.wv-note').forEach((t) => { if (document.activeElement !== t) t.value = m && m.note ? m.note : ''; });
-      show('#wv-saved', false); show('#wv-unsaved', false);
-      noteFor = v + '|' + who;
+    all('.wv-star, .wv-unstar, .wv-save-note').forEach((b) => { b.disabled = !ready(); });
+    // The note box shows the stored note for this place and person, and follows it when it arrives or changes,
+    // unless the person has started typing.
+    const stored = m && m.note ? m.note : '';
+    if (noteFor !== v + '|' + who) { dirty = false; noteFor = v + '|' + who; show('#wv-saved', false); show('#wv-unsaved', false); filled = null; }
+    if (!dirty && stored !== filled) {
+      all('.wv-note').forEach((t) => { if (document.activeElement !== t) t.value = stored; });
+      filled = stored;
     }
     const g = Math.round(+p.guests || 150);
     all('.wv-guests-num').forEach((e) => { if (document.activeElement !== e) e.value = String(g); });
@@ -818,7 +837,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   let writing = Promise.resolve();
   async function save(patch) {
     const venue = P().venue;
-    if (!venue) return;
+    if (!venue || !ready()) { show('#wv-unsaved', true); return; }
     const prev = mine(venue) || {};
     const row = { venue, who, star: !!prev.star, note: prev.note || '', ...patch };
     let ok = true;
@@ -830,11 +849,12 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       } catch (e) { ok = false; }
     });
     await writing;
+    if (ok && 'note' in patch) { dirty = false; filled = patch.note; }
     show('#wv-unsaved', !ok); show('#wv-saved', ok && 'note' in patch);
   }
   all('.wv-star').forEach((b) => b.addEventListener('click', () => save({ star: true })));
   all('.wv-unstar').forEach((b) => b.addEventListener('click', () => save({ star: false })));
   all('.wv-save-note').forEach((b) => b.addEventListener('click', () => { const t = document.querySelector('.wv-note'); save({ note: t ? t.value.slice(0, 2000) : '' }); }));
-  all('.wv-note').forEach((t) => t.addEventListener('input', () => show('#wv-saved', false)));
+  all('.wv-note').forEach((t) => t.addEventListener('input', () => { dirty = true; show('#wv-saved', false); }));
 })();
 </script>
