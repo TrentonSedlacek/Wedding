@@ -283,6 +283,9 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   const hostLabel = (u) => { const h = hostOf(u); const k = Object.keys(HOSTS).find((d) => h === d || h.endsWith('.' + d)); return k ? HOSTS[k] : h; };
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const linkEl = (url, label, cls) => { const u = safeUrl(url); if (!u) return null; const a = el('a', cls || 'wv-btn', label || hostLabel(u)); a.href = u; a.target = '_blank'; a.rel = 'noopener'; a.addEventListener('click', (e) => e.stopPropagation()); return a; };
+  // Google Maps' satellite view at the place, only where its own street address was located.
+  const satUrl = (v) => v.lat != null && v.lon != null && ['address', 'zola'].includes(v.geo_basis)
+    ? `https://www.google.com/maps/@?api=1&map_action=map&center=${(+v.lat).toFixed(6)},${(+v.lon).toFixed(6)}&zoom=18&basemap=satellite` : null;
   const openPlace = (id) => { dash.setParams({ venue: id }); document.getElementById('top')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); };
 
   const params = () => {
@@ -589,6 +592,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const more = el('button', 'wv-btn', 'Details'); more.type = 'button'; more.addEventListener('click', () => openPlace(v.id));
     row.append(more);
     const site = linkEl(v.website, 'Website') || linkEl(v.listing, 'Listing') || linkEl(v.found_at, 'Where found'); if (site) row.append(site);
+    const sat = linkEl(satUrl(v), 'Satellite'); if (sat) row.append(sat);
     c.replaceChildren(close, el('b', null, v.name), el('span', null, `${v.town}, ${v.state}${v.drive_median != null ? `, ${Math.round(v.drive_median)} min drive` : ''}`), el('span', null, sizeText(v)), row);
     c.hidden = false;
   }
@@ -661,6 +665,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const site = linkEl(v.website, 'Website'); if (site) links.append(site);
     for (const u of asList(v.listings)) { if (!site || hostOf(u) !== hostOf(v.website)) { const a = linkEl(u); if (a) links.append(a); } }
     if (!links.childNodes.length) { const a = linkEl(v.found_at, 'Where it was found'); if (a) links.append(a); }
+    const sat = linkEl(satUrl(v), 'Satellite view'); if (sat) links.append(sat);
     if (links.childNodes.length) kids.push(links);
     const pr = priceAt(v, p.guests);
     const facts = el('div', 'wv-facts');
