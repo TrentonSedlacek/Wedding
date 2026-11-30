@@ -1,0 +1,5 @@
+- v0221: Happy Hollow Club, Omaha, NE (found as country_golf_club; address 1701 S 105th St, Omaha; seen at https://eventective.com/omaha-ne/wedding-venues https://loverly.com/vendors/happy-hollow-club-15)
+- v0222: Haven150, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/bennington-ne/wedding-venues)
+- v0223: Hidden Valley Golf Club (Valley Oak Room), Omaha, NE (found as country_golf_club; seen at https://www.weddingwire.com/biz/the-valley-oak-room-at-hidden-valley-golf-club/45a79cf59d100107.html)
+- v0224: Hilton Garden Inn Omaha West, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha)
+- v0225: Hilton Omaha, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues https://www.hilton.com/en/hotels/omacvhh-hilton-omaha/events)

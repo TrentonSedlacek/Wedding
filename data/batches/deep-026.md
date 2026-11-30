@@ -1,0 +1,5 @@
+- v0272: Lyle's Pizzeria, Omaha, NE (found as restaurant_bar; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0273: Mainelli Center, St. Robert Bellarmine, Omaha, NE (found as church_chapel; address 11802 Pacific St, Omaha; seen at https://www.stroberts.com/images/stories/documents/2026%20Mainelli%20Rental%20and%20Use%20Agreement_VF.pdf)
+- v0274: Meadows Community Center, Omaha, NE (found as community_center_fairground_civic; address 13937 Meadow Ridge Rd, Omaha, NE 68138; seen at https://wedding-spot.com/venue/7430/meadows-community-center)
+- v0276: Metoyer's Event Center, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0279: Midtown/downtown entire-home rental allowing weddings up to 80 (listing name not captured), Omaha, NE (found as private_estate_rental; seen at https://www.vrbo.com/en-gb/p869384vb)

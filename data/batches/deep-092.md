@@ -1,0 +1,5 @@
+- v1002: Robber's Cave (Wahoo), Wahoo, NE (found as restaurant_bar; seen at https://zola.com/wedding-vendors/search/wahoo-ne--wedding-venues--restaurants-breweries)
+- v1005: Saunders County Historical Society Museum campus (church building), Wahoo, NE (found as museum_garden_zoo_historic; address 240 N. Walnut St, Wahoo NE; seen at https://www.saunderscomuseum.org/campus)
+- v1022: Red Barn Chapel, Blair, NE (found as barn_farm; website https://www.herecomestheguide.com/wedding-venues/nebraska/red-barn-chapel; address 16512 County Road 18, Blair, NE 68008; seen at https://www.herecomestheguide.com/wedding-venues/nebraska/red-barn-chapel)
+- v1024: South Creek Wedding and Events, Blair, NE (found as event_venue; address 715 Grant St., Blair, NE 68008; seen at https://omaha.com/places/business_4000119906.html)
+- v1026: The River Wilds Golf Club, Blair, NE (found as country_golf_club; address 14002 N. US Hwy 75, Blair, NE; seen at https://nebraskapassport.com/blair/river-wilds-golf-club)

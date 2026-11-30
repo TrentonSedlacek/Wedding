@@ -1,0 +1,5 @@
+- v0391: The Venue at Highlander, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/the-venue-at-highlander-omaha-ne-2008626 https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0393: The Vintage Ballroom, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/the-vintage-ballroom)
+- v0395: The Woolworth Event Center, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/the-woolworth-omaha-ne-2046335 https://www.zola.com/wedding-vendors/wedding-venues/the-woolworth-event-center)
+- v0396: Tiburon Golf Club & Banquet Facility, Omaha, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/tiburon-golf-club-banquet-facility)
+- v0397: Tiburon Golf Club and Banquet, Omaha, NE (found as country_golf_club; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)

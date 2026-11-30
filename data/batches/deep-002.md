@@ -1,0 +1,5 @@
+- v0021: Grandpa's Woods Golf Course, Elmwood, NE (found as country_golf_club; address 5505 310th Street, Elmwood, NE 68349; seen at https://visitcasscounty.com/directory-directory/categories/group-facilities/)
+- v0027: Lilac Hill Wedding and Event Center, Louisville, NE (found as event_venue; address 14704 156th Street, Louisville, NE 68037; seen at https://eventective.com/waverly-ne/wedding-venues https://www.eventective.com/ashland-ne/party-event-venues)
+- v0031: Sparks Barn, Louisville, NE (found as barn_farm; address 13817 108th Street, Louisville, NE; seen at https://www.zola.com/wedding-vendors/wedding-venues/sparks-barn)
+- v0032: SparksBarn, Louisville, NE (found as barn_farm; seen at https://www.eventective.com/ashland-ne/party-event-venues https://www.eventective.com/bellevue-ne/wedding-venues/?p=2)
+- v0040: Slattery Vintage Estates and Heritage Hall, Nehawka, NE (found as brewery_winery_distillery; website https://visitcasscounty.com/gtprofiles/entry/1159/; address 8925 Adams Street, Nehawka, NE 68413; seen at https://www.eventective.com/syracuse-ne/wedding-venues/ https://www.wedding-spot.com/venue/7463/Heritage-Hall-at-Slattery-Vintage-Estates/)

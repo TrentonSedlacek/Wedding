@@ -1,0 +1,5 @@
+- v0184: Elmwood Park Golf Course, Omaha, NE (found as country_golf_club; address 6232 Pacific Street, Omaha, NE; seen at https://www.cvent.com/venues/fi-FI/omaha/golf-course/elmwood-park-golf-course/venue-0b9b73a3-e04d-4e47-9b1d-575724e58b13)
+- v0185: Embassy Suites Omaha Downtown/Old Market, Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0186: Empire Room, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/empire-room-omaha-ne-2034933 https://zola.com/wedding-vendors/wedding-venues/empire-room)
+- v0188: EVEN Hotels Downtown Omaha, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0189: Fairfield Inn & Suites Omaha West, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)

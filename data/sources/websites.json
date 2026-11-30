@@ -1,0 +1,169 @@
+[
+ {
+  "id": "v0148",
+  "website": "https://www.facebook.com/p/Castle-Barrett-Activity-Centre-100066336836504/",
+  "kind": "social_page",
+  "evidence": "Search found a Facebook page 'Castle Barrett Activity Centre' and Nextdoor lists the same business at 4330 Leavenworth St, Omaha, phone (402) 558-5520. The Facebook page itself was not fetched. No own website found (castlebarrett.com fetch returned 503 and search did not surface it).",
+  "note": "Business status unclear: MapQuest labels it Closed."
+ },
+ {
+  "id": "v0169",
+  "website": "https://www.facebook.com/p/District-Loft-Benson-100063796132852/",
+  "kind": "social_page",
+  "evidence": "Search found the 'District Loft Benson' Facebook page. Other results place the venue at 6121 Maple St, Omaha (Benson), exclusive caterer Abraham Catering. The Facebook page was not fetched. The page reportedly lists districtloftbenson.com, but I did not verify that domain, and districtloft.com did not resolve.",
+  "note": "Possible own site districtloftbenson.com is unverified."
+ },
+ {
+  "id": "v0195",
+  "website": "https://www.firstchristian-omaha.org",
+  "kind": "own_site",
+  "evidence": "Fetched the site: First Christian Church of Omaha, 6630 Dodge Street, Omaha, NE 68132, phone (402) 558-1939, matching the address in the task."
+ },
+ {
+  "id": "v0282",
+  "website": "https://miraclehillgolf.com/",
+  "kind": "own_site",
+  "evidence": "Fetched the site: it gives the address 1401 N 120th St, Omaha, NE 68154, matching the task. The home page does not mention the Legacy Room or banquets; Visit Omaha and BBB listings tie the Legacy Room to this facility."
+ },
+ {
+  "id": "v0292",
+  "website": "https://www.omahacc.org",
+  "kind": "own_site",
+  "evidence": "Fetched the site: Omaha Country Club, 6900 Country Club Road, Omaha, NE 68152, matching the task address."
+ },
+ {
+  "id": "v0301",
+  "website": "https://www.omahapoa.com/hall-rental",
+  "kind": "own_site",
+  "evidence": "Fetched the Omaha Police Officers' Association hall rental page: 13445 Cryer Avenue, Omaha, NE 68144, with Cryer Hall and Buffalo Hall, matching the task."
+ },
+ {
+  "id": "v0305",
+  "website": "https://www.omahaweddingchapel.com/index.html",
+  "kind": "own_site",
+  "evidence": "Search result for omahaweddingchapel.com lists 4501 S. 96th Street, Omaha, NE 68127, matching the task address. I could not fetch the page because the host did not resolve in this session, so this is from the search snippet only.",
+  "note": "Yelp labels the business Closed and the site footer dates from 2015 to 2019, so it may be out of date."
+ },
+ {
+  "id": "v0326",
+  "website": "https://shadowridgecountryclub.com/",
+  "kind": "own_site",
+  "evidence": "Fetched: page names Shadow Ridge Country Club, 1501 South 188 Plaza, Omaha, NE 68130; nav has a Weddings, Banquets & Meetings page."
+ },
+ {
+  "id": "v0328",
+  "website": "https://www.simply-ballroom.com/",
+  "kind": "own_site",
+  "evidence": "Search shows simply-ballroom.com is the Omaha dance studio's official site (phone 402-933-6678, same name as 2679 Farnam listings). Not fetched. Note: its site says venue rental is paused and the ballroom is no longer rented for events, and it lists a West Omaha location, so the address may have changed."
+ },
+ {
+  "id": "v0354",
+  "website": "https://www.golfstonecreek.com/",
+  "kind": "own_site",
+  "evidence": "Fetched: Stone Creek Golf Course, 6220 N 160th Ave, Omaha, NE 68116, matches the address. Page did not mention weddings; it has Restaurant and Events pages."
+ },
+ {
+  "id": "v0372",
+  "website": "https://thehitchomaha.com/",
+  "kind": "own_site",
+  "evidence": "Domain and howdy@thehitchomaha.com come from a search summary of The Hitch at 7013 Dodge St, Omaha. Fetch returned HTTP 522 twice, so the page itself was not checked."
+ },
+ {
+  "id": "v0391",
+  "website": "https://seventyfivenorth.org/highlander/the-venue",
+  "kind": "parent_org_page",
+  "evidence": "Fetched: The Venue page on Seventy Five North (Highlander) says it hosts parties, weddings and conferences. The page has no street address; a search summary ties it to The Venue at Highlander, 2120 N 30th St, Omaha, and the 402 phone fits."
+ },
+ {
+  "id": "v0421",
+  "website": "https://www.libertyfirstcreditunionarena.com/banquet-room",
+  "kind": "parent_org_page",
+  "evidence": "Fetched: Banquet Room page at Liberty First Credit Union Arena (formerly Ralston Arena), 7300 Q Street, Ralston, NE 68127, names the Wiebe Ralston Banquet Hall. It is the arena's own site, not a separate site for the hall."
+ },
+ {
+  "id": "v0479",
+  "website": "https://www.billysrestaurant.com/",
+  "kind": "own_site",
+  "evidence": "Fetched: lists Billy's Restaurant at 1301 H St., Lincoln, NE 68508, phone 402.474.0084, in the Noble-Dawes House, open since 1986."
+ },
+ {
+  "id": "v0501",
+  "website": "https://visitnebraska.com/lincoln/crooked-creek-golf-club",
+  "kind": "parent_org_page",
+  "evidence": "Visit Nebraska (state tourism) page titled Crooked Creek Golf Club under Lincoln, seen in search results, not fetched. The club's own site, possibly crookedcreekgolfclub.co (named only by a GolfShake directory), returned 403 and is unverified; address 333 S 134th St matches several directories.",
+  "note": "Own site candidate unverified."
+ },
+ {
+  "id": "v0512",
+  "website": "https://www.firethorngolfclub.com/",
+  "kind": "own_site",
+  "evidence": "Fetched: lists Firethorn Clubhouse at 9301 Firethorn Lane, Lincoln, NE 68520, matching the given address. No weddings page; Special Events is at /Dining/Special_Events."
+ },
+ {
+  "id": "v0584",
+  "website": "https://premiercatering.net/venues/",
+  "kind": "parent_org_page",
+  "evidence": "Fetched: Premier Catering's Venues page names Lincoln Station Great Hall. Search results say Premier Catering owns and operates the venue, phone 402-323-8420. The page gives no street address and no page of its own for the hall.",
+  "note": "Operator's venues list, not a dedicated page."
+ },
+ {
+  "id": "v0628",
+  "website": "https://visitnebraska.com/lincoln/rogers-house-inn",
+  "kind": "parent_org_page",
+  "evidence": "Fetched: Visit Nebraska page gives address 2145 B St, Lincoln, NE 68502, matching. It links www.rogershouseinn.com, but that domain now 301-redirects to an unrelated site (lasranascafela.com), so it is not usable as the own site."
+ },
+ {
+  "id": "v0657",
+  "website": "http://saintpaulumc.org/",
+  "kind": "own_site",
+  "evidence": "Fetched: page lists 1144 M St, Lincoln, NE, matching the given address."
+ },
+ {
+  "id": "v0659",
+  "website": "https://www.huskercatholic.com/",
+  "kind": "own_site",
+  "evidence": "Fetched: page titled St. Thomas Aquinas Catholic Church of Lincoln, address 320 North 16th Street, Lincoln, NE 68508, phone 402.474.7914, matching the given address."
+ },
+ {
+  "id": "v0663",
+  "website": "https://www.facebook.com/SuiteEvents2021/",
+  "kind": "social_page",
+  "evidence": "Facebook page named Suite Events found by search; the same search linked the venue to 2200 Fletcher Ave Ste 102, Lincoln, NE 68521. Not opened (not fetched). It is not Suite One Eleven, a different Lincoln venue.",
+  "note": "Page says the venue is not taking new bookings pending building renovations the owner must complete. Status date unknown."
+ },
+ {
+  "id": "v0879",
+  "website": "https://cityoftreynor.com/communitycenter",
+  "kind": "parent_org_page",
+  "evidence": "Fetched. It is the City of Treynor's Community Center page and covers event rentals (contact: community center manager at City Hall, 712-487-3787). The city site lists 11 W Main St as its address, matching the venue.",
+  "note": "City page has a brochure and rental contract. Contact community.center@cityoftreynor.com."
+ },
+ {
+  "id": "v0893",
+  "website": "https://www.bodegavictoriana.com",
+  "kind": "own_site",
+  "evidence": "Search named bodegavictoriana.com as the official domain via Trails & Tales, D&B and Yelp listings, all at 60397 Kidd Rd, Glenwood, IA. A fetch of the domain returned HTTP 503, so the content was not read. The Facebook page is https://www.facebook.com/Bodegavictoriana/.",
+  "note": "The Facebook page notice and Yelp and Wanderlog say the owners closed the winery after about 20 years. Probably not bookable. Verify before relying on it."
+ },
+ {
+  "id": "v0978",
+  "website": "https://www.ashlandgolfclub.com",
+  "kind": "own_site",
+  "evidence": "Fetched. Site is for Ashland Golf Club, an 18-hole semi-private course at 16119 Highway 6, Ashland, NE 68003, and it promotes banquets and weddings. Address matches.",
+  "note": "Phone (402) 944-3388 per GolfLink."
+ },
+ {
+  "id": "v1000",
+  "website": "https://www.facebook.com/farmhousewahoo/",
+  "kind": "social_page",
+  "evidence": "Search surfaced this Facebook page for The FarmHouse Event Center listing 995 County Rd 20, Wahoo, NE. The Wahoo city venue map PDF shows the same address and phone 402-443-9447. No standalone website found. The page was not opened (not fetched).",
+  "note": "Phone (402) 443-9447."
+ },
+ {
+  "id": "v0455",
+  "website": "https://smallsfruitfarm.com",
+  "kind": "own_site",
+  "note": "Not fetched: host did not resolve in this session's network. Domain taken from search-result listings for the farm; no evidence found that it hosts weddings.",
+  "evidence": "Search results describing the 33-acre orchard 3 miles east of Mondamin, IA (Loess Hills) gave smallsfruitfarm.com and phone (712) 646-2723 as its website and phone. Could not open the page to confirm."
+ }
+]

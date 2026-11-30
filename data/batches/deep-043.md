@@ -1,0 +1,5 @@
+- v0399: Tip Top Ballroom, Omaha, NE (found as event_venue; address 1502 Cuming St, Omaha, NE 68102; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)
+- v0400: Trinity Episcopal Cathedral, Omaha, NE (found as church_chapel; address 113 N 18th St, Omaha, NE; seen at https://www.theknot.com/us/amber-taylor-and-andrew-taylor-jun-2025/things-to-do)
+- v0403: UNO Milo Bail Student Center, Omaha, NE (found as college; seen at https://www.unomaha.edu/milo-bail-student-center/about/mbsc-rental-information.php)
+- v0404: Upstream Brewing Company, Omaha, NE (found as brewery_winery_distillery; seen at https://www.theknot.com/marketplace/upstream-brewing-company-omaha-ne-992073)
+- v0405: Upstream Brewing Company (Old Market), Omaha, NE (found as brewery_winery_distillery; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/upstream-brewing-company-omaha-ne-992073)

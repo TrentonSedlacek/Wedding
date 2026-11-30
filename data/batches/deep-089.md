@@ -1,0 +1,5 @@
+- v0969: Mickey's Tavern and Event Center, Springfield, NE (found as restaurant_bar; address 166 S 2nd St, Springfield; seen at https://eventective.com/bellevue-ne/party-event-venues https://eventective.com/la-vista-ne/wedding-venues)
+- v0972: Soaring Wings Vineyard and Brewing, Springfield, NE (found as brewery_winery_distillery; address 17111 S 138th St, Springfield, NE; seen at https://zola.com/wedding-vendors/wedding-venues/soaring-wings-vineyard-and-brewing)
+- v0973: Soaring Wings Vineyards, Springfield, NE (found as brewery_winery_distillery; seen at https://eventective.com/waverly-ne/wedding-venues https://www.eventective.com/gretna-ne/party-event-venues/)
+- v0978: Ashland Golf Club, Ashland, NE (found as country_golf_club; address 16119 Hwy 6, Ashland NE; seen at https://www.theknot.com/marketplace/ashland-golf-club-ashland-ne-555316)
+- v0979: Camp Ashland pavilion, Bldg 50 banquet hall (Nebraska National Guard), Ashland, NE (found as other; seen at https://ne.ng.mil/MWR/)

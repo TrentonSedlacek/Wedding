@@ -1,0 +1,5424 @@
+{
+ "venues": [
+  {
+   "cid": "lanc-0169",
+   "status": "operating",
+   "official_name": "Good Shepherd Presbyterian Church",
+   "website": "",
+   "address": "8300 East Pointe Road, Lincoln, NE 68506",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": 300,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Sanctuary/Multi-Purpose Room",
+      "ceremony": null,
+      "seated": null,
+      "setting": "indoor",
+      "unlabeled_max": 300,
+      "quote": "It seats up to 300 and is equipped with a basic sound system and video projector.",
+      "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+     },
+     {
+      "name": "Parlor/Library",
+      "ceremony": null,
+      "seated": null,
+      "setting": "indoor",
+      "unlabeled_max": 70,
+      "quote": "The parlor/library can accommodate 50-70 people.",
+      "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 500,
+     "high": 500,
+     "unit": "flat",
+     "when": "Guidelines revised 12/2012, non-wedding events; weddings have a separate fee",
+     "quote": "Sanctuary/Multi-Purpose Room $ 500.00",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "item": "rental",
+     "low": 250,
+     "high": 250,
+     "unit": "flat",
+     "when": "Guidelines revised 12/2012, non-wedding events",
+     "quote": "Parlor/Library Rental $ 250.00",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "item": "rental",
+     "low": 200,
+     "high": 200,
+     "unit": "flat",
+     "when": "Guidelines revised 12/2012, lower level incl. kitchen and classrooms",
+     "quote": "Lower level to include kitchen & classrooms $ 200.00",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 100,
+     "high": 100,
+     "unit": "flat",
+     "when": "Guidelines revised 12/2012",
+     "quote": "Custodial Services (sanctuary and parlor only). $ 100.00",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "item": "deposit",
+     "low": 500,
+     "high": 500,
+     "unit": "flat",
+     "when": "Guidelines revised 12/2012, refundable",
+     "quote": "A refundable damage/cleaning deposit of $500.00 is required, in addition to the rental fees.",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Church members with special permission to utilize the kitchen are required to thoroughly clean all appliances",
+    "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+   },
+   "alcohol": {
+    "policy": "none",
+    "quote": "Smoking, alcohol, drugs, weapons, pets and fireworks are not allowed in the building or on the grounds of Good Shepherd Presbyterian Church.",
+    "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "goodshep@windstream.net",
+    "phone": "402-484-8844"
+   },
+   "other": [
+    {
+     "field": "ceremony_on_site",
+     "value": "Sanctuary seats up to 300; picnic shelter weddings must go through the pastor (per search summary, 2019 pavilion policy, not read)",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "field": "accessibility",
+     "value": "Building has an elevator and handicapped accessible restrooms",
+     "quote": "The building has an elevator and handicapped accessible restrooms.",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    },
+    {
+     "field": "booking_window",
+     "value": "Reservation form 60 days ahead; payment 30 days ahead",
+     "url": "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf"
+    }
+   ],
+   "notes": "The Jotform in the seen-at link is a Connection Point (1333 N 33rd St) building-use form, not this church. The 2012 guidelines say a separate weddings policy and fee exists, not seen. No official website found. Prices are old (2012).",
+   "pages_read": [
+    "https://static1.squarespace.com/static/5ac3bf3a96e76f15b1394f12/t/5b4dfe35758d461ad2dcf65c/1531838006167/buildingusepolicy.pdf",
+    "https://form.jotform.com/241625393360152"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0179",
+   "status": "operating",
+   "official_name": "Raymond United Methodist Church",
+   "website": "",
+   "address": "",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Only a map listing (coordinates 40.957, -96.783, Lancaster County) and directories found. No official site, address, capacity or wedding info. Status operating is unconfirmed beyond directory listing. UMC.org id 11394 is Raymond NH, not this church.",
+   "pages_read": [
+    "https://topoquest.com/place-detail.php?id=1899082"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0228",
+   "status": "no_private_events",
+   "official_name": "Lincoln Zen Center",
+   "website": "https://www.lincolnzencenter.org/",
+   "address": "3701 O St #204, Lincoln, NE",
+   "type": "church_chapel",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Small nonprofit Zen meditation group in a commercial suite, donation funded. No mention of weddings or rentals found; classified no_private_events on that basis, not confirmed by the center's own site (not fetched).",
+   "pages_read": [
+    "https://americanbuddhism.pages.wm.edu/?p=5509"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0233",
+   "status": "operating",
+   "official_name": "Waverly First United Methodist Church",
+   "website": "",
+   "address": "14410 Folkestone St, Waverly, NE",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "The umc.org listing returned 404 and no search was spent on it. No official site, capacity or wedding info found.",
+   "pages_read": [],
+   "pages_failed": [
+    "https://umc.org/find-a-church/church/71868",
+    "https://umc.org/en/find-a-church/church/?id=71868"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0238",
+   "status": "operating",
+   "official_name": "Shepherd of the Hills Lutheran Church (ELCA)",
+   "website": "",
+   "address": "6901 Panama Rd, Hickman, NE 68372",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Only directory listings found (unclaimed Devout listing, naicslist address). No official site, capacity or wedding info. theshepherdofthehills.com appeared in search but was not read and is not confirmed to be this church.",
+   "pages_read": [
+    "https://www.devout.org/churches/ne/hickman/shepherd-of-the-hills-church"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0011",
+   "status": "operating",
+   "official_name": "Country Pines",
+   "website": "https://countrypineslincoln.com",
+   "address": "6305 W Adams St, Lincoln, NE 68524",
+   "type": "barn_farm",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 500,
+    "standing_max": 500,
+    "ceremony_max": null,
+    "unlabeled_max": 550,
+    "min_guests": 20,
+    "spaces": [
+     {
+      "name": "Main event space (Zola listing)",
+      "setting": "not_stated",
+      "seated": 500,
+      "standing": 500,
+      "quote": "20-500 Seated / 20-500 Standing; venue overall \"Up to 550 seated guests\"",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/country-pines"
+     },
+     {
+      "name": "Covered patio / deck",
+      "setting": "covered",
+      "unlabeled_max": 275,
+      "quote": "The covered patio holds 275 guests, and extra indoor space can increase capacity (paraphrase from tool summary; barn page says covered outdoor deck 'up to 275 guests')",
+      "url": "https://countrypineslincoln.com/faq.html"
+     }
+    ],
+    "note": "Own FAQ: events have ranged 50 to 500 guests; average wedding 150-200 (summarized by fetch tool, not verbatim)."
+   },
+   "prices": [
+    {
+     "item": "package_per_person",
+     "low": 1500,
+     "unit": "flat",
+     "when": "Zola listing: full wedding (ceremony and reception) pricing starts at",
+     "quote": "Full wedding (ceremony and reception) pricing starts at $1,500 (summarized)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/country-pines"
+    },
+    {
+     "item": "deposit",
+     "low": null,
+     "unit": "percent",
+     "when": "to book",
+     "quote": "deposit of half the rental fee and sign a contract (summarized); own site says Contact us for pricing and availability",
+     "url": "https://countrypineslincoln.com/faq.html"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Country Pines is the exclusive caterer, so outside food isn't allowed (summarized)",
+    "url": "https://countrypineslincoln.com/faq.html"
+   },
+   "alcohol": {
+    "policy": "licensed_outside",
+    "quote": "No, all alcohol is required to go through Ken's Kegs as they hold the liquor license at our venue.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/country-pines"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": 5,
+     "count": 2,
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/country-pines"
+    }
+   ],
+   "contact": {
+    "phone": "402-470-3665"
+   },
+   "other": [
+    {
+     "field": "rain_plan",
+     "value": "Patio fully covered; gazebo backup ceremony site",
+     "url": "https://countrypineslincoln.com/faq.html"
+    },
+    {
+     "field": "end_time",
+     "value": "Reservation 9:00am to 1:00am next morning",
+     "url": "https://countrypineslincoln.com/faq.html"
+    },
+    {
+     "field": "booking_window",
+     "value": "Outdoor expansion possible April through November",
+     "url": "https://countrypineslincoln.com/faq.html"
+    }
+   ],
+   "notes": "Air conditioning not stated. The Knot page returned 403. Rating counts only from Zola.",
+   "pages_read": [
+    "https://www.zola.com/wedding-vendors/wedding-venues/country-pines",
+    "https://countrypineslincoln.com",
+    "https://countrypineslincoln.com/faq.html",
+    "https://countrypineslincoln.com/barn1.html",
+    "https://countrypineslincoln.com/rentals.html",
+    "https://countrypineslincoln.com/wedding.html"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/country-pines-lincoln-ne-417795"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0138",
+   "status": "operating",
+   "official_name": "Lazlo's Brewery & Grill (Haymarket)",
+   "website": "",
+   "address": "210 N 7th Street, Lincoln, NE 68508",
+   "type": "brewery_winery_distillery",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": 70,
+    "standing_max": 80,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Hickory Room",
+      "setting": "indoor",
+      "unlabeled_max": 80,
+      "quote": "Hickory Room 80 (banquet rounds 80)",
+      "url": "https://cvent.com/venues/lincoln/restaurant/lazlo-s-brewery-grill-historic-haymarket/venue-09938fc9-e11c-44a5-a28a-bc38e54882e7"
+     },
+     {
+      "name": "Empyrean Room",
+      "setting": "indoor",
+      "unlabeled_max": 20,
+      "quote": "Empyrean Room 20 (banquet rounds 20)",
+      "url": "https://cvent.com/venues/lincoln/restaurant/lazlo-s-brewery-grill-historic-haymarket/venue-09938fc9-e11c-44a5-a28a-bc38e54882e7"
+     }
+    ],
+    "note": "Cvent: \"Maximum standing capacity is 80 and maximum seating capacity is 70.\" Directory only; official site not found."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-434-5957"
+   },
+   "other": [],
+   "notes": "Event coordinator phone 402-434-5957 comes from a search snippet and may be the South Lincoln location; unconfirmed. No official events page found.",
+   "pages_read": [
+    "https://cvent.com/venues/lincoln/restaurant/lazlo-s-brewery-grill-historic-haymarket/venue-09938fc9-e11c-44a5-a28a-bc38e54882e7"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0196",
+   "status": "operating",
+   "official_name": "Kinkaider Brewing Co. (Lincoln)",
+   "website": "https://www.kinkaider.com/",
+   "address": "201 N 7th St, Ste 108, Lincoln, NE 68508",
+   "type": "brewery_winery_distillery",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 480-6488"
+   },
+   "other": [],
+   "notes": "MapQuest lists it as open. Home and contact pages show no private event, capacity or price info. Lincoln taproom page /lincoln returned 404.",
+   "pages_read": [
+    "https://phoenix.aws.mapquest.com/us/nebraska/kinkaider-brewing-388355178",
+    "https://www.kinkaider.com/",
+    "https://www.kinkaider.com/contact-us"
+   ],
+   "pages_failed": [
+    "https://www.kinkaider.com/lincoln"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0055",
+   "status": "operating",
+   "official_name": "Boiler Brewery Company / Boiler Grand Hall",
+   "website": "",
+   "address": "129 North 10th Street, Lincoln, NE 68508",
+   "type": "brewery_winery_distillery",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 130,
+    "standing_max": 225,
+    "ceremony_max": 200,
+    "unlabeled_max": 200,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Boiler Grand Hall",
+      "setting": "indoor",
+      "seated": 130,
+      "standing": 225,
+      "ceremony": 200,
+      "quote": "130 sit-down dinner; 225 cocktail reception; indoor ceremony max 200; \"Accommodates up to 200 guests\"; reception indoor max 120 (listing conflicts internally)",
+      "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+     }
+    ],
+    "note": "Wedding Spot figures conflict (reception max 120 vs 130 seated). Directory only."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1500,
+     "unit": "flat",
+     "when": "reception and/or ceremony, includes 12 hours of event time",
+     "quote": "$1,500 for a reception and/or ceremony, including 12 hours of event time (summarized)",
+     "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+    },
+    {
+     "item": "deposit",
+     "low": 500,
+     "unit": "flat",
+     "when": "refundable security deposit",
+     "quote": "Refundable security deposit: $500",
+     "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+    },
+    {
+     "item": "other",
+     "low": 4421,
+     "unit": "flat",
+     "when": "listed starting price for 50 guests",
+     "quote": "Listed starting price: $4,421 for 50 guests",
+     "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+    }
+   ],
+   "catering": {
+    "policy": "approved_list",
+    "quote": "The kitchen is for prep only. Approved outside caterers are allowed.",
+    "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Restrictions list conflicts: \"BYO alcohol\", \"Beer and wine only\" and \"Alcohol must be provided by venue\".",
+    "url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-261-8775"
+   },
+   "other": [],
+   "notes": "Official site boilerbrewery.com returned 503; I did not verify it is the real domain. No ratings seen.",
+   "pages_read": [
+    "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+   ],
+   "pages_failed": [
+    "https://www.boilerbrewery.com"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0115",
+   "status": "operating",
+   "official_name": "Cathedral of the Risen Christ",
+   "website": "https://www.cathedraloftherisenchrist.org",
+   "address": "Lincoln, NE (street address not verified)",
+   "type": "church_chapel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [
+    {
+     "item": "fee",
+     "low": 800,
+     "unit": "flat",
+     "when": "parishioners, church use $500 plus coordinator $300, June 2026 packet",
+     "quote": "$800 (Fee for Parishioners) ... use of the church ($500) and wedding coordinator services ($300).",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 1000,
+     "unit": "flat",
+     "when": "non-parishioners, church $700 plus coordinator $300",
+     "quote": "$1000 (Fee for Non-Parishioners) ... use of the church ($700) and wedding coordinator services ($300).",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 350,
+     "unit": "flat",
+     "when": "organist required",
+     "quote": "$350 Cathedral Organist (required)",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 100,
+     "unit": "flat",
+     "when": "officiant",
+     "quote": "$100 Officiant (make check out to the priest)",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 20,
+     "unit": "flat",
+     "when": "two altar servers at $10 each",
+     "quote": "$10 Altar Server (typically there are two servers)",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    }
+   ],
+   "catering": {
+    "policy": "none_provided"
+   },
+   "alcohol": {
+    "policy": "none"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-309-0888"
+   },
+   "other": [
+    {
+     "field": "ceremony_on_site",
+     "value": "Ceremony only, Catholic; no reception space stated",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "field": "other",
+     "value": "Pictures may begin 1:00pm for a 3:00pm Saturday wedding, 6:00pm for 7:00 or 7:30pm Friday; no flowers in the Cathedral per packet; no rice, petals or confetti",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    }
+   ],
+   "notes": "Sanctuary seating capacity not stated in packet text read. Phone is the packet's contact (Mary Jean Vogel, questions). Loverly page 403.",
+   "pages_read": [
+    "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+   ],
+   "pages_failed": [
+    "https://loverly.com/vendors/cathedral-of-the-risen-christ"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0244",
+   "status": "operating",
+   "official_name": "Northwest Community Church",
+   "website": "northwestcommunity.org (listed in a job posting only; not loaded)",
+   "address": "10200 Malcolm Rd, Malcolm, NE 68402 (directory-listed; one source says 10200 State Road)",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 796-2344"
+   },
+   "notes": "Church affiliated with Berean Fellowship, founded 1988. Own site not read. Source PDF from Malcolm village had no church details. No wedding rental info found.",
+   "pages_read": [
+    "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0249",
+   "status": "operating",
+   "official_name": "Firth Bible Church",
+   "website": "https://firthbible.org (listed by the village directory per search result; not loaded)",
+   "address": "101 E. 3rd St, Firth, NE 68358",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-791-5598"
+   },
+   "notes": "Describes itself as a small church. Same address is listed for Evangelical Free Church of Firth, possibly the same congregation, unconfirmed. No wedding or rental info found.",
+   "pages_read": [
+    "https://www.firth.nebraska.gov/resources/churches.html (page not found)"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0023",
+   "status": "operating",
+   "official_name": "First-Plymouth Congregational Church",
+   "website": "https://www.firstplymouth.org",
+   "address": "2000 D St, Lincoln, NE",
+   "type": "church_chapel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 600,
+    "min_guests": null,
+    "note": "Third-party figures disagree: Wedding Spot 600, The Knot 300+ (search summary). Outdoor 200 per Wedding Spot. Church's own page text not obtained.",
+    "spaces": [
+     {
+      "name": "Venue (Wedding Spot listing)",
+      "setting": "not_stated",
+      "unlabeled_max": 600,
+      "quote": "Accommodates up to 600 guests.",
+      "url": "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/"
+     },
+     {
+      "name": "Outdoor (Wedding Spot listing)",
+      "setting": "outdoor",
+      "unlabeled_max": 200,
+      "quote": "Outdoor capacity is listed separately as 200.",
+      "url": "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 150,
+     "high": 400,
+     "unit": "flat",
+     "when": "ceremony, covers one hour including setup and cleanup; third-party listing, undated",
+     "quote": "The rental fee ranges from $150 to $400 for a ceremony",
+     "url": "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/"
+    }
+   ],
+   "catering": {
+    "policy": "none_provided",
+    "quote": "No catering allowed; No kitchen",
+    "url": "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/"
+   },
+   "alcohol": {
+    "policy": "none",
+    "quote": "No alcohol allowed on premises",
+    "url": "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/"
+   },
+   "ratings": [],
+   "notes": "Church's wedding page loaded only as navigation; its wedding packet holds fees. Quotes are from Wedding Spot paraphrase via fetch tool. The Knot and WeddingWire pages not readable (403).",
+   "pages_read": [
+    "https://www.wedding-spot.com/venue/13748/first-plymouth-congregational-church/",
+    "https://www.firstplymouth.org/weddings (nav only)"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/first-plymouth-church-lincoln-ne-504767"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0160",
+   "status": "operating",
+   "official_name": "St. Thomas Aquinas Church and Newman Center",
+   "website": "https://www.uncnewman.org (guessed, returned 403; unverified)",
+   "address": "320 N 16th St, Lincoln, NE 68508",
+   "type": "church_chapel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 474-7914"
+   },
+   "notes": "Couples' wedding sites show ceremonies held here; Havelock Social Hall mentioned for a reception (2015 CNA article says it has a built-in dance floor). No capacity or fees found. Parish office controls booking.",
+   "pages_read": [],
+   "pages_failed": [
+    "https://www.uncnewman.org"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0163",
+   "status": "operating",
+   "official_name": "Christ United Methodist Church",
+   "website": "https://christunitedmethodistchurch.squarespace.com",
+   "address": "4530 A St, Lincoln, NE",
+   "type": "church_chapel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 489-9618"
+   },
+   "notes": "Building use form says it is not for weddings and to call the church office for those reservations, so weddings are handled by office. No capacity or fees found.",
+   "pages_read": [
+    "https://christunitedmethodistchurch.squarespace.com/what-to-expect (no relevant content)"
+   ],
+   "pages_failed": [
+    "https://www.cumclincoln.org"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0099",
+   "status": "operating",
+   "official_name": "Nebraska Wesleyan University",
+   "website": "https://www.nebrwesleyan.edu",
+   "address": "5000 St Paul Ave, Lincoln, NE 68504",
+   "type": "college",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Unique Venues page returned 403. Search result described only a meetings and events offering with no capacity or wedding details. No wedding-specific page found.",
+   "pages_read": [],
+   "pages_failed": [
+    "https://www.uniquevenues.com/venue/nebraska-wesleyan-university/",
+    "https://www.uniquevenues.com/?p=2050880",
+    "https://www.nebrwesleyan.edu/offices/conference-event-services"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0050",
+   "status": "operating",
+   "official_name": "Wick Alumni Center and Nebraska Champions Club (UNL)",
+   "website": "https://conferenceservices.unl.edu/unique-spaces",
+   "address": "1520 R Street, Lincoln, NE (Wick); Nebraska Champions Club listed at 707 Stadium Drive, Lincoln, NE 68501",
+   "type": "college",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": 275,
+    "unlabeled_max": 350,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Wick Alumni Center (indoor ceremony)",
+      "ceremony": 275,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 275,
+      "setting": "indoor",
+      "quote": "Max Indoor capacity: 275",
+      "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+     },
+     {
+      "name": "Wick Alumni Center (outdoor ceremony, Holling Garden)",
+      "ceremony": 200,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 200,
+      "setting": "outdoor",
+      "quote": "Max Outdoor capacity: 200",
+      "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+     },
+     {
+      "name": "Nebraska Champions Club",
+      "ceremony": null,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 350,
+      "setting": "indoor",
+      "quote": "Accommodates up to 350 guests.",
+      "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+     }
+    ],
+    "note": "Wick reception indoor max listed as 275 (Wedding Spot). Search snippet: Eventective lists Pascale Great Hall 300 and Holling Garden 200; not read directly."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1500,
+     "high": 2000,
+     "unit": "flat",
+     "when": "Wick reception, 5 hours event time excluding setup and cleanup (Wedding Spot listing, undated)",
+     "quote": "The rental fee ranges from $1,500 to $2,000 for a reception",
+     "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+    },
+    {
+     "item": "fee",
+     "low": 500,
+     "high": 750,
+     "unit": "flat",
+     "when": "Wick ceremony setup: $500 with reception rental, $750 ceremony only",
+     "quote": "$500 with reception rental or $750 for a ceremony only wedding",
+     "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+    },
+    {
+     "item": "other",
+     "low": 4102,
+     "high": null,
+     "unit": "flat",
+     "when": "Wick listed starting price for 50 guests (includes more than rental, unclear)",
+     "quote": "STARTING AT $4,102 FOR 50 GUESTS",
+     "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+    },
+    {
+     "item": "rental",
+     "low": 2500,
+     "high": 2800,
+     "unit": "flat",
+     "when": "Champions Club ceremony and reception, 6 hours excluding setup and cleanup (Wedding Spot, undated)",
+     "quote": "The rental fee ranges from $2,500 to $2,800 for a ceremony and reception",
+     "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+    },
+    {
+     "item": "other",
+     "low": 4902,
+     "high": null,
+     "unit": "flat",
+     "when": "Champions Club listed starting price for 50 guests",
+     "quote": "STARTING AT $4,902 FOR 50 GUESTS",
+     "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+    }
+   ],
+   "catering": {
+    "policy": "approved_list",
+    "quote": "The Wick Alumni Center works exclusively with five catering partners",
+    "url": "https://wedding-spot.com/venue/12455/wick-alumni-center"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Alcohol must be provided by venue.",
+    "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "end_time",
+     "value": "Music must end by midnight; amplified music indoors only",
+     "quote": "music must end by midnight",
+     "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+    },
+    {
+     "field": "other",
+     "value": "Champions Club has Great Hall and a lower-level open-air pavilion with six overhead doors",
+     "url": "https://wedding-spot.com/venue/12799/nebraska-champions-club"
+    }
+   ],
+   "notes": "Two buildings, same listing. Champions Club address 707 Stadium Drive per Wedding Spot; Wick at 1520 R Street per input. Knot page returned 403; official UNL pages not fetched. Knot/WeddingWire ratings seen in search only as 'generally positive', no numbers.",
+   "pages_read": [
+    "https://wedding-spot.com/venue/12799/nebraska-champions-club",
+    "https://wedding-spot.com/venue/12455/wick-alumni-center"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/nebraska-champions-club-and-wick-alumni-center-lincoln-ne-559286"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0088",
+   "status": "operating",
+   "official_name": "Air Park Community Center and Williams Branch Library",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center",
+   "address": "4900 Mike Scholl Street, Lincoln, NE 68524",
+   "type": "community_center_fairground_civic",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 773,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Entire building",
+      "ceremony": null,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 773,
+      "setting": "indoor",
+      "quote": "The entire building accommodates up to 773 people",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center"
+     },
+     {
+      "name": "Gymnasium",
+      "ceremony": null,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 380,
+      "setting": "indoor",
+      "quote": "Gymnasium: 380 people (no food or drink permitted)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center"
+     },
+     {
+      "name": "Multipurpose Rooms A & B (joined)",
+      "ceremony": null,
+      "seated": null,
+      "standing": null,
+      "unlabeled_max": 134,
+      "setting": "indoor",
+      "quote": "134 people; Room A 62, Room B 72; access to catering kitchen",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "other",
+     "value": "Rentals via city online catalog; contact Meg Johnson 402-441-7876, mejohnson@lincoln.ne.gov",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center"
+    }
+   ],
+   "contact": {
+    "email": "mejohnson@lincoln.ne.gov",
+    "phone": "402-441-7876"
+   },
+   "notes": "City rec center that invites party, reunion or meeting bookings; no wedding marketing seen. No rental prices on page.",
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0105",
+   "status": "operating",
+   "official_name": "Firth Community Center",
+   "website": "https://firth.nebraska.gov/community-center",
+   "address": "Firth, NE 68358 (village office 311 Nemaha, Firth)",
+   "type": "community_center_fairground_civic",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": 90,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Firth Community Center",
+      "ceremony": null,
+      "seated": 90,
+      "standing": null,
+      "unlabeled_max": null,
+      "setting": "indoor",
+      "quote": "the Center can accommodate up to 90 seated guests.",
+      "url": "https://firth.nebraska.gov/community-center"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "accessibility",
+     "value": "Whole building ADA accessible; kitchen with refrigerator, microwave, double oven, serving counter",
+     "url": "https://firth.nebraska.gov/community-center"
+    }
+   ],
+   "contact": {
+    "email": "villageoffirth@windstream.net",
+    "phone": "402-791-5544"
+   },
+   "notes": "Seated figure not specified as dinner or banquet; recorded as seated per the quote. No prices on page. Contact is Village Clerk.",
+   "pages_read": [
+    "https://firth.nebraska.gov/community-center"
+   ],
+   "pages_failed": [
+    "https://www.firth.nebraska.gov/file_download/inline/1e8fb09c-b509-4ef6-8d4c-81f4c736a71c (page not found)"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0177",
+   "status": "operating",
+   "official_name": "Davey Hall (village hall)",
+   "website": "https://en.wikipedia.org/wiki/Davey,_Nebraska",
+   "address": "Davey, NE",
+   "type": "community_center_fairground_civic",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Wikipedia says only: The Davey Hall, a WPA project, was built in the 1930s. No rental, capacity or current-use information found. Wikipedia points to lancaster.ne.gov/davey, not fetched. Operating status unverified.",
+   "pages_read": [
+    "https://en.wikipedia.org/wiki/Davey,_Nebraska"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0003",
+   "status": "operating",
+   "official_name": "The Talon Room",
+   "website": "http://www.talonroom.com/",
+   "address": "230 N 12th St Ste 1, Lincoln, NE 68508",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 250,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Talon Room",
+      "setting": "indoor",
+      "unlabeled_max": 250,
+      "quote": "The Talon Room has a maximum occupancy of 250 guests.",
+      "url": "http://www.talonroom.com/talon-room-faq"
+     }
+    ],
+    "note": "Preferred occupancy 150-200 guests per FAQ."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 250,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Mon-Thu, 2 hour minimum",
+     "quote": "$250/hour (2 hour minimum)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "rental",
+     "low": 1500,
+     "high": null,
+     "unit": "flat",
+     "when": "Mon-Thu, 12 hours",
+     "quote": "$1500/day (12 hours)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "rental",
+     "low": 2500,
+     "high": null,
+     "unit": "flat",
+     "when": "Fri & Sun, 12 hours",
+     "quote": "$2500/day (12 hours)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "hourly",
+     "low": 350,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Fri & Sun, 2 hour minimum",
+     "quote": "$350/hour (2 hour minimum)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "rental",
+     "low": 3500,
+     "high": null,
+     "unit": "flat",
+     "when": "Saturday, 12 hours",
+     "quote": "$3500/day (12 hours)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "hourly",
+     "low": 500,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Saturday, 2 hour minimum",
+     "quote": "$500/hour (2 hour minimum)",
+     "url": "http://www.talonroom.com/event-pricing"
+    },
+    {
+     "item": "fee",
+     "low": 500,
+     "high": null,
+     "unit": "flat",
+     "when": "outside catering fee",
+     "quote": "a $500 fee",
+     "url": "http://www.talonroom.com/talon-room-faq"
+    },
+    {
+     "item": "package_per_person",
+     "low": 9,
+     "high": null,
+     "unit": "per_person",
+     "when": "hosted domestic beer and house wine, first hour; $5/person each added hour",
+     "quote": "$9.00/person; each additional hour $5.00/person",
+     "url": "http://www.talonroom.com/bar"
+    },
+    {
+     "item": "package_per_person",
+     "low": 11,
+     "high": null,
+     "unit": "per_person",
+     "when": "hosted full bar, first hour; $6/person each added hour",
+     "quote": "$11.00/person; each additional hour $6.00/person",
+     "url": "http://www.talonroom.com/bar"
+    }
+   ],
+   "catering": {
+    "policy": "approved_list",
+    "quote": "We do allow for events to hire outside catering, provided by an approved licensed and insured caterer.",
+    "url": "http://www.talonroom.com/talon-room-faq"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Our food and beverage policy restricts the use of outside food and beverages.",
+    "url": "http://www.talonroom.com/talon-room-faq"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "matt@talonroom.com",
+    "phone": "402-256-1516"
+   },
+   "other": [
+    {
+     "field": "end_time",
+     "value": "8:00 am to 12:00 am Monday-Sunday",
+     "url": "http://www.talonroom.com/talon-room-faq",
+     "quote": "as early as 8:00 am and as late as 12:00 am Monday-Sunday"
+    },
+    {
+     "field": "ceremony_on_site",
+     "value": "Ceremony packages only with a reception package; no stand-alone ceremonies; room flip may be needed",
+     "url": "http://www.talonroom.com/talon-room-faq"
+    },
+    {
+     "field": "parking",
+     "value": "Across from Que Place Parking Garage; 2 other garages with first hour free; metered street parking",
+     "url": "http://www.talonroom.com/talon-room-faq"
+    }
+   ],
+   "notes": "Rental includes venue, tables, chairs, linens, setup/teardown, coordination, staffing and cleanup. Per-drink bar prices on bar page. Catering menu PDFs not read. Not stated whether outside alcohol is allowed beyond restriction.",
+   "pages_read": [
+    "http://www.talonroom.com/",
+    "http://www.talonroom.com/event-pricing",
+    "http://www.talonroom.com/talon-room-faq",
+    "http://www.talonroom.com/catering",
+    "http://www.talonroom.com/bar"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0014",
+   "status": "operating",
+   "official_name": "The Apothecary Lofts & Ridnour Room",
+   "website": "https://lincolnhaymarket.com",
+   "address": "140 N. 8th Street, Lincoln, NE",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 300,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 300,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Ridnour Room",
+      "setting": "indoor",
+      "seated": 300,
+      "quote": "Ridnour Room seats 2-300",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     },
+     {
+      "name": "North Apothecary Loft",
+      "setting": "indoor",
+      "seated": 150,
+      "quote": "North Apothecary Loft seats 2-150",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     },
+     {
+      "name": "South Apothecary Loft",
+      "setting": "indoor",
+      "seated": 100,
+      "quote": "South Apothecary Loft seats 2-100",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     }
+    ],
+    "note": "Zola says 'Up to 300 seated guests'. Eventective lists 300 capacity; a Cvent listing gave North Loft seated 150 and Eventective North Loft 300 (conflicting)."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 975,
+     "high": 3975,
+     "unit": "flat",
+     "when": "Ridnour Room, off-peak to peak",
+     "quote": "Room costs are $975-$3,975 (Ridnour)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 775,
+     "high": 3875,
+     "unit": "flat",
+     "when": "North Loft",
+     "quote": "$775-$3,875 (North Loft)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 575,
+     "high": 2875,
+     "unit": "flat",
+     "when": "South Loft",
+     "quote": "$575-$2,875 (South Loft)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "package_per_person",
+     "low": 1600,
+     "high": 2900,
+     "unit": "flat",
+     "when": "Weekend Wedding Package, 2-150 guests, peak",
+     "quote": "peak pricing of $1,600-2,900",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 475,
+     "high": 4575,
+     "unit": "flat",
+     "when": "per wedding, Eventective listing",
+     "quote": "$475 to $4,575 / Wedding",
+     "url": "https://eventective.com/waverly-ne/wedding-venues"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "the ONLY 1st Class facilities who provide you with the flexibility to select any caterer to fit your taste and budget.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+   },
+   "alcohol": {
+    "policy": "byob",
+    "quote": "We do not have any additional charges if you choose to bring in your own alcohol.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": 5,
+     "count": 2,
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    }
+   ],
+   "other": [
+    {
+     "field": "booking_window",
+     "value": "Peak April-October; off-peak Jan-Mar, Nov, Dec",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    }
+   ],
+   "notes": "Zola prices differ from Eventective and search snippets ($575-$2,875 vs $975-$3,575); Zola's per-room figures used. Official site lincolnhaymarket.com per Zola, not fetched. Knot listing 403.",
+   "pages_read": [
+    "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room",
+    "https://eventective.com/waverly-ne/wedding-venues"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/apothecary-lofts-and-ridnour-room-lincoln-ne-477862 (403)"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0007",
+   "status": "operating",
+   "official_name": "Hillcrest Country Club",
+   "website": "",
+   "address": "9401 East O Street, Lincoln, NE 68520",
+   "type": "country_golf_club",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": 250,
+    "ceremony_max": null,
+    "unlabeled_max": 250,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Grand Ballroom",
+      "setting": "indoor",
+      "unlabeled_max": 250,
+      "quote": "Grand Ballroom 3,586 sq. ft. (80 x 44.8 ft.) Max capacity 250",
+      "url": "https://www.cvent.com/venues/lincoln/golf-course/hillcrest-country-club-lincoln/venue-c6ff8202-04de-4eae-afb2-81b9595fae3f"
+     },
+     {
+      "name": "President's Room",
+      "setting": "indoor",
+      "unlabeled_max": 32,
+      "seated": 32,
+      "quote": "President's Room 527 sq. ft. Max 32, banquet rounds 32",
+      "url": "https://www.cvent.com/venues/lincoln/golf-course/hillcrest-country-club-lincoln/venue-c6ff8202-04de-4eae-afb2-81b9595fae3f"
+     }
+    ],
+    "note": "Cvent lists standing capacity 250; a search summary said seated 250 but the fetched page shows seating blank."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Onsite catering",
+    "url": "https://www.cvent.com/venues/lincoln/golf-course/hillcrest-country-club-lincoln/venue-c6ff8202-04de-4eae-afb2-81b9595fae3f"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Alcohol allowed",
+    "url": "https://www.cvent.com/venues/lincoln/golf-course/hillcrest-country-club-lincoln/venue-c6ff8202-04de-4eae-afb2-81b9595fae3f"
+   },
+   "ratings": [],
+   "notes": "Official site not found or given; no own-site pages read. Catering policy 'in_house_only' is inferred loosely from 'Onsite catering' only; outside catering not addressed. Private club, WeddingWire says established 1943.",
+   "pages_read": [
+    "https://www.cvent.com/venues/lincoln/golf-course/hillcrest-country-club-lincoln/venue-c6ff8202-04de-4eae-afb2-81b9595fae3f"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/hillcrest-country-club-lincoln-ne-520984 (403)"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0114",
+   "status": "operating",
+   "official_name": "Crooked Creek Golf Club",
+   "website": "",
+   "address": "333 S 134th Street, Lincoln, NE 68520",
+   "type": "country_golf_club",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": 220,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 270,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Party Room",
+      "setting": "indoor",
+      "seated": 220,
+      "unlabeled_max": 270,
+      "quote": "Party Room: max capacity 270, banquet rounds 220",
+      "url": "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3"
+     }
+    ],
+    "note": "Cvent venue level number 270 is labeled standing in the fetch but a search snippet called it seating; kept unlabeled."
+   },
+   "prices": [
+    {
+     "item": "other",
+     "low": 5.5,
+     "high": null,
+     "unit": "percent",
+     "when": "tax",
+     "quote": "Tax rate is 5.5%.",
+     "url": "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Onsite catering",
+    "url": "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Alcohol allowed",
+    "url": "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3"
+   },
+   "ratings": [],
+   "notes": "No official site found; Cvent lists no rental price. Outside catering not addressed. Golf Digest 4 stars 2008-2010 is not a qualifying rating. Dance floor, outdoor and private space listed as amenities per search snippet.",
+   "pages_read": [
+    "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0041",
+   "status": "operating",
+   "official_name": "Wellington Greens Home Association Clubhouse",
+   "website": "",
+   "address": "",
+   "type": "community_center_fairground_civic",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 40,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 150,
+     "high": 250,
+     "unit": "flat",
+     "when": "per wedding, Eventective listing",
+     "quote": "$150 to $250 / Wedding",
+     "url": "https://eventective.com/waverly-ne/wedding-venues"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Only the Eventective listing was read: '40 Capacity', 'A newly remodeled event space with an attractive open kitchen'. Listed as Lincoln, NE. No address or own site found; no search used. Likely a neighborhood association clubhouse.",
+   "pages_read": [
+    "https://eventective.com/waverly-ne/wedding-venues"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0019",
+   "status": "operating",
+   "official_name": "The Gala - Lincoln",
+   "website": "",
+   "address": "2602 Park Blvd, Lincoln, NE 68502",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 300,
+    "min_guests": null,
+    "note": "WeddingWire conflicts: listing 'Up to 300', description says 'will seat 400 guests' in 7,500 sq ft. No official site found.",
+    "spaces": [
+     {
+      "name": "Main space (7,500 sq ft)",
+      "setting": "not_stated",
+      "seated": 400,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 300,
+      "quote": "Up to 300 / will seat 400 guests",
+      "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1800,
+     "high": null,
+     "unit": "flat",
+     "when": "wedding reception site fee, peak season (Apr, May, Jun, Jul, Sep)",
+     "quote": "starting site fee for wedding receptions is $1,800 in peak season",
+     "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+    },
+    {
+     "item": "rental",
+     "low": 500,
+     "high": null,
+     "unit": "flat",
+     "when": "wedding reception site fee, off-peak months",
+     "quote": "$500 in off-peak months",
+     "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "bring your own food or hire your own caterer; kitchen available; can provide list of preferred caterers (WeddingWire summary)",
+    "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "venue provides bar service; packages include bartenders, open bar, premium liquor (WeddingWire summary)",
+    "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+   },
+   "ratings": [
+    {
+     "source": "WeddingWire",
+     "rating": 3.7,
+     "count": 7,
+     "url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+    }
+   ],
+   "contact": {
+    "phone": "402-817-4159"
+   },
+   "notes": "Only directory page read; no own website found. Mixed reviews with staffing complaints.",
+   "pages_read": [
+    "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0033",
+   "status": "operating",
+   "official_name": "The Urban Farmhouse Room",
+   "website": "https://theurbanfarmhouseroom.com/",
+   "address": "3900 Yankee Hill Road, Suite 127, Lincoln, NE",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 50,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "note": "Small room, 1,950 sq ft; seats 50.",
+    "spaces": [
+     {
+      "name": "Main room",
+      "setting": "indoor",
+      "seated": 50,
+      "standing": null,
+      "ceremony": null,
+      "quote": "comes furnished with tables and chairs to seat 50",
+      "url": "https://theurbanfarmhouseroom.com/"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "hourly",
+     "low": 110,
+     "high": 175,
+     "unit": "per_hour",
+     "when": "depends on day and time; weekend 3.5 hour minimum",
+     "quote": "Hourly rates run from $110 to $175 (page summary)",
+     "url": "https://theurbanfarmhouseroom.com/details"
+    },
+    {
+     "item": "rental",
+     "low": 1500,
+     "high": null,
+     "unit": "flat",
+     "when": "all-day wedding reception, 12 hours",
+     "quote": "All-day wedding receptions (12 hours) are a $1,500 flat fee (page summary)",
+     "url": "https://theurbanfarmhouseroom.com/details"
+    },
+    {
+     "item": "deposit",
+     "low": null,
+     "high": null,
+     "unit": "percent",
+     "when": "one-third of rental rate, nonrefundable",
+     "quote": "A reservation deposit is nonrefundable and required at the time of your booking in order to hold your date.",
+     "url": "https://theurbanfarmhouseroom.com/details"
+    },
+    {
+     "item": "fee",
+     "low": 25,
+     "high": null,
+     "unit": "flat",
+     "when": "tablecloth fee per event",
+     "quote": "$25 tablecloth fee applies per event (page summary)",
+     "url": "https://theurbanfarmhouseroom.com/details"
+    },
+    {
+     "item": "hourly",
+     "low": 21,
+     "high": null,
+     "unit": "per_hour",
+     "when": "required bartender for evening events with own alcohol",
+     "quote": "bartender ($21/hour) required (page summary)",
+     "url": "https://theurbanfarmhouseroom.com/details"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "Outside food: Allowed; prep kitchen available (page summary)",
+    "url": "https://theurbanfarmhouseroom.com/details"
+   },
+   "alcohol": {
+    "policy": "byob",
+    "quote": "You can bring your own alcohol; bartender required for evening events (page summary)",
+    "url": "https://theurbanfarmhouseroom.com/details"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "info@theurbanfarmhouseroom.com",
+    "phone": "(402) 413-5315",
+    "form_url": "https://theurbanfarmhouseroom.com/inquire"
+   },
+   "notes": "Eventective shows 7 reviews but no star rating, so none recorded. Home page lists bridal showers and rehearsal dinners; wedding reception option on pricing page. 3% credit card fee.",
+   "pages_read": [
+    "https://eventective.com/lincoln-ne/the-urban-farmhouse-room-709401.html",
+    "https://theurbanfarmhouseroom.com/",
+    "https://theurbanfarmhouseroom.com/inquire",
+    "https://theurbanfarmhouseroom.com/details"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0117",
+   "status": "operating",
+   "official_name": "Lincoln Station Great Hall",
+   "website": "https://premiercatering.net/venues/",
+   "address": "201 N. 7th Street, Lincoln, Nebraska",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 425,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 400,
+    "min_guests": null,
+    "note": "Premier Catering page says up to 425 seated; Allison Garrett blog says over 400.",
+    "spaces": [
+     {
+      "name": "Great Hall",
+      "setting": "indoor",
+      "seated": 425,
+      "standing": null,
+      "ceremony": null,
+      "quote": "hosts groups of up to 425 seated guests",
+      "url": "https://premiercatering.net/venues/"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "ratings": [],
+   "contact": {
+    "email": "service@premiercatering.net",
+    "phone": "(402) 323-8420"
+   },
+   "notes": "Venue info found via Premier Catering (contact for the venue); no prices or policies seen. Contact listed is Premier Catering's. Historic train station in Haymarket. Address from Loverly.",
+   "pages_read": [
+    "https://loverly.com/vendors/lincoln-station-great-hall",
+    "https://premiercatering.net/venues/"
+   ],
+   "pages_failed": [
+    "https://www.allisongarrett.com/nebraska-wedding-reception-venues/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0058",
+   "status": "operating",
+   "official_name": "Sesostris Shrine Center",
+   "website": "https://sesostrisshrine.org",
+   "address": "1050 Saltillo Road, Roca, NE 68430",
+   "type": "hall_fraternal",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 368,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 450,
+    "min_guests": null,
+    "note": "Great Hall 368 with 8-ft round tables (own site). Eventective lists 450 venue maximum, 100 general event space, 40 Oasis Bar; conference rooms combined 87.",
+    "spaces": [
+     {
+      "name": "Great Hall",
+      "setting": "indoor",
+      "seated": 368,
+      "standing": null,
+      "ceremony": null,
+      "quote": "capacity of 368 people using 8-foot round tables and chairs",
+      "url": "https://sesostrisshrine.socs.net/vnews/display.v/ART/60ff24137fc27"
+     },
+     {
+      "name": "Three conference rooms combined",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 87,
+      "quote": "combined into one space holding 87 people",
+      "url": "https://sesostrisshrine.socs.net/vnews/display.v/ART/60ff24137fc27"
+     },
+     {
+      "name": "Oasis Bar",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 40,
+      "quote": "Oasis Bar, Restaurant/Lounge, 40",
+      "url": "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 300,
+     "high": 3250,
+     "unit": "flat",
+     "when": "per event, undated Eventective listing",
+     "quote": "Venue rentals start at $300 to $3,250 per event (page summary)",
+     "url": "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+    },
+    {
+     "item": "rental",
+     "low": 500,
+     "high": null,
+     "unit": "flat",
+     "when": "conference rooms per event, Eventective",
+     "quote": "Conference rooms are $500 per event (page summary)",
+     "url": "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "Outside catering is allowed; on-site catering available; commercial kitchen at minimal cost (Eventective summary)",
+    "url": "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Fully stocked bar & bartenders included in most room rentals.",
+    "url": "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "eventscoordinator@sesostrisshrine.org",
+    "phone": "402-474-6890"
+   },
+   "notes": "Own site gives no prices; prices are from Eventective only. Reviewer there mentions a wedding of about 150.",
+   "pages_read": [
+    "https://sesostrisshrine.org",
+    "https://sesostrisshrine.socs.net/vnews/display.v/ART/60ff24137fc27",
+    "https://www.eventective.com/roca-ne/sesostris-shrine-center-803615.html"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0112",
+   "status": "not_found",
+   "official_name": "VFW Post 9875",
+   "website": "",
+   "address": "13820 Guildford St, Waverly, NE",
+   "type": "hall_fraternal",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Search found only a MapQuest VFW listing at 13820 Guildford St, Waverly NE 68462, with no post number or rental info. No official page found.",
+   "pages_read": [],
+   "pages_failed": [
+    "https://www.citywaverly.com/vimages/shared/vnews/stories/6266b1957f8e6/2026 4th"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0236",
+   "status": "no_private_events",
+   "official_name": "Hickman Rural Fire & Rescue",
+   "website": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CFire",
+   "address": "401 W. 7th St, Hickman, NE",
+   "type": "hall_fraternal",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "A volunteer fire station. The city page and a search found no hall or event rental listed. Contact on the city page: station 531-350-4530, chief@hickmanfirerescue.org. The rentable venue in town is the separate City of Hickman Community Center (115 Locust St), which per search snippets has event fee PDFs and a wedding reception package application; it was not fetched or recorded here.",
+   "contact": {
+    "phone": "531-350-4530",
+    "email": "chief@hickmanfirerescue.org"
+   },
+   "pages_read": [
+    "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CFire"
+   ],
+   "pages_failed": [],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0004",
+   "status": "operating",
+   "official_name": "The Scottish Rite Ballroom by Venue (Lincoln Scottish Rite Masonic Center)",
+   "website": "https://scottishritelincoln.org/tour",
+   "address": "332 Centennial Mall S, Lincoln, NE",
+   "type": "hall_fraternal",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": 700,
+    "ceremony_max": null,
+    "unlabeled_max": 525,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Main ballroom",
+      "setting": "indoor",
+      "seated": 400,
+      "standing": 700,
+      "quote": "Up to 400 Seated and Up to 700 Standing",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+     },
+     {
+      "name": "Ballroom and small dining room (official site)",
+      "setting": "indoor",
+      "unlabeled_max": 300,
+      "quote": "almost 5,000 (?) square feet, offering 300+ guests an enjoyable evening of fine dining, with dancing to follow",
+      "url": "https://scottishritelincoln.org/tour"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "fee",
+     "low": 2000,
+     "high": null,
+     "unit": "flat",
+     "when": "Zola, full ceremony and reception pricing starts at",
+     "quote": "Starting at $2,000",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+    },
+    {
+     "item": "rental",
+     "low": 900,
+     "high": null,
+     "unit": "flat",
+     "when": "Zola, Ceremony Room room cost",
+     "quote": "$900",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+    },
+    {
+     "item": "per_person_food",
+     "low": 25,
+     "high": 50,
+     "unit": "per_person",
+     "when": "Zola listing, catering",
+     "quote": "$25-50 per guest",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+    },
+    {
+     "item": "rental",
+     "low": 1250,
+     "high": 3000,
+     "unit": "flat",
+     "when": "Eventective per event (from search summary, page not fetched)",
+     "quote": "pricing from $1,250 to $3,000 per event",
+     "url": "https://eventective.com/lincoln-ne/the-scottish-rite-ballroom-by-venue-770380.html"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "The venue takes care of it all - food and beverage, rentals, the works!",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "outside alcohol is not permitted",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": null,
+     "count": 0,
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+    }
+   ],
+   "other": [
+    {
+     "field": "parking",
+     "value": "Off-street parking included with building rentals",
+     "quote": "off-street parking is included with building rentals",
+     "url": "https://scottishritelincoln.org/tour"
+    }
+   ],
+   "notes": "The Knot page returned 403. Search snippet says The Knot lists up to about 800 and 525 seated (not verified). The Zola figures are third-party and conflict with the official 300+. Contact per official site: 402-435-2144, bnemecek@lincolnscottishrite.org. Official site lists a full kitchen, which sits oddly with the Zola in-house-only claim.",
+   "contact": {
+    "phone": "402-435-2144",
+    "email": "bnemecek@lincolnscottishrite.org"
+   },
+   "pages_read": [
+    "https://scottishritelincoln.org/tour",
+    "https://www.zola.com/wedding-vendors/wedding-venues/the-scottish-rite-ballroom"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/the-scottish-rite-ballroom-by-venue-lincoln-ne-2086550"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0122",
+   "status": "operating",
+   "official_name": "Country Inn & Suites by Radisson, Lincoln North Hotel and Conference Center",
+   "website": "https://www.choicehotels.com/hotel/ne068",
+   "address": "5353 N 27th St, Lincoln, NE 68521",
+   "type": "hotel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": 378,
+    "ceremony_max": 358,
+    "unlabeled_max": 250,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Nebraska Ballroom",
+      "setting": "indoor",
+      "ceremony": 358,
+      "standing": 378,
+      "unlabeled_max": 250,
+      "quote": "3,400 square feet in the Nebraska Ballroom for up to 250 people (Engine); 358 theater, 378 reception (Travel Weekly summary via search)",
+      "url": "https://engine.com/hotels/lincoln-ne/wedding"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "fee",
+     "low": 500,
+     "high": null,
+     "unit": "flat",
+     "when": "WeddingWire, starting site fee for wedding receptions in peak season (May through August)",
+     "quote": "Starting site fee for wedding receptions during peak season: $500",
+     "url": "https://www.weddingwire.com/biz/country-inn-suites-by-carlson-lincoln-north/4f9fe73888e93bbf.html"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Listed catering styles include Buffet, Plated, Family Style, Stations, and Hors d'oeuvres; also lists Outside Vendors as a service (WeddingWire, ambiguous)",
+    "url": "https://www.weddingwire.com/biz/country-inn-suites-by-carlson-lincoln-north/4f9fe73888e93bbf.html"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [
+    {
+     "source": "WeddingWire",
+     "rating": null,
+     "count": 0,
+     "url": "https://www.weddingwire.com/biz/country-inn-suites-by-carlson-lincoln-north/4f9fe73888e93bbf.html"
+    }
+   ],
+   "other": [
+    {
+     "field": "getting_ready_rooms",
+     "value": "Bridal suite included with site fee per WeddingWire",
+     "url": "https://www.weddingwire.com/biz/country-inn-suites-by-carlson-lincoln-north/4f9fe73888e93bbf.html"
+    },
+    {
+     "field": "lodging",
+     "value": "95 guest rooms; free breakfast",
+     "url": "https://engine.com/hotels/lincoln-ne/wedding"
+    }
+   ],
+   "notes": "Choice Hotels page returned 403, so no official-site fetch. Capacity conflicts across third-party sources (250 vs 378). Phone from a search result: 402-403-1601. Engine lists a 4.0 guest rating with no review count, so it is not recorded.",
+   "contact": {
+    "phone": "402-403-1601"
+   },
+   "pages_read": [
+    "https://engine.com/hotels/lincoln-ne/wedding",
+    "https://www.weddingwire.com/biz/country-inn-suites-by-carlson-lincoln-north/4f9fe73888e93bbf.html"
+   ],
+   "pages_failed": [
+    "https://www.choicehotels.com/hotel/ne068"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0126",
+   "status": "operating",
+   "official_name": "Fairfield Inn & Suites Lincoln Southeast",
+   "website": "https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events",
+   "address": "",
+   "type": "hotel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 42,
+    "standing_max": 42,
+    "ceremony_max": 42,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Fairfield Boardroom",
+      "setting": "indoor",
+      "seated": 42,
+      "standing": 42,
+      "ceremony": 42,
+      "quote": "Capacity chart: Banquet 42, Reception 42, Theater 42 (622.17 sq ft). Text on the same page says 'a total capacity of 20 guests'",
+      "url": "https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "Allow us to help you with choosing a local Lincoln vendor to cater your meeting or business event.",
+    "url": "https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "notes": "Only one room, a boardroom. The page has a wedding section mentioning a '900 square-foot event venue'. No prices are listed; there is an inquiry form. Address was not on the page.",
+   "pages_read": [
+    "https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0001",
+   "status": "operating",
+   "official_name": "The Lincoln Marriott Cornhusker Hotel",
+   "website": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+   "address": "333 S 13th St, Lincoln, NE 68508",
+   "type": "hotel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 760,
+    "standing_max": 1000,
+    "ceremony_max": 1100,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Grand Ballroom (10,545 sq ft)",
+      "setting": "indoor",
+      "seated": 760,
+      "standing": 1000,
+      "ceremony": 1100,
+      "quote": "Capacity chart: Theater 1,100, Reception 1,000, Banquet 760",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     },
+     {
+      "name": "Lancaster Ballroom (5,964 sq ft)",
+      "setting": "indoor",
+      "seated": 480,
+      "standing": 600,
+      "ceremony": 553,
+      "quote": "Theater 553, Reception 600, Banquet 480",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     },
+     {
+      "name": "Yankee Hill 1, 2, 3",
+      "setting": "indoor",
+      "seated": 280,
+      "standing": 280,
+      "quote": "Reception 280, Banquet 280",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     },
+     {
+      "name": "Renaissance Room (3,024 sq ft)",
+      "setting": "indoor",
+      "seated": 80,
+      "standing": 100,
+      "quote": "Reception 100, Banquet 80",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     },
+     {
+      "name": "Cornhusker Outdoor Courtyard (2,360 sq ft)",
+      "setting": "outdoor",
+      "seated": 100,
+      "standing": 150,
+      "quote": "Reception 150, Banquet 100",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     },
+     {
+      "name": "Great Room (2,100 sq ft)",
+      "setting": "indoor",
+      "standing": 100,
+      "quote": "Reception 100",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "per_person_food",
+     "low": 40,
+     "unit": "per_person",
+     "when": "Event page catering list, Reception",
+     "quote": "Reception: $40.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+    },
+    {
+     "item": "per_person_food",
+     "low": 50,
+     "unit": "per_person",
+     "when": "Event page catering list, Dinner",
+     "quote": "Dinner: $50.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+    },
+    {
+     "item": "per_person_food",
+     "low": 31,
+     "unit": "per_person",
+     "when": "Event page catering list, Lunch",
+     "quote": "Lunch: $31.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Catering price list and e-menu on the page; no outside catering stated (inferred, not stated)",
+    "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "lodging",
+     "value": "On-site hotel; free shuttle to and from Lincoln Municipal Airport",
+     "quote": "free shuttle service to and from Lincoln Municipal Airport",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+    }
+   ],
+   "notes": "Page states all room sizes are approximate and mentions Marriott Certified Wedding Planners. The theater figure is used as the ceremony number. The e-menu link (mi.bookmarriott.com) loaded no content. Catering policy is not explicit, so treat in_house_only as an inference.",
+   "pages_read": [
+    "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+   ],
+   "pages_failed": [
+    "https://mi.bookmarriott.com/e-menus/76963/view"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0036",
+   "status": "operating",
+   "official_name": "Hilton Garden Inn Lincoln Downtown/Haymarket",
+   "website": "https://www.hilton.com/en/hotels/lnkdhgi-hilton-garden-inn-lincoln-downtown-haymarket/",
+   "address": "801 R St, Lincoln, NE 68508",
+   "type": "hotel",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 175,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Husker Meeting/Ballroom",
+      "setting": "indoor",
+      "unlabeled_max": 175,
+      "quote": "Husker Meeting/Ballroom at about 2,400 square feet that accommodates up to 175 people",
+      "url": "https://www.google.com/search?q=Hilton+Garden+Inn+Lincoln+Downtown+Haymarket+weddings+meeting+event+space+capacity"
+     }
+    ],
+    "note": "175 comes from search-result summary of Engine/conference-hotel.com listings, not the hotel's own page (hilton.com returned 403). 104 guest rooms. Phone 402-475-9000."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-475-9000"
+   },
+   "notes": "No wedding-specific information found. Hotel meeting space only (about 2,400 sq ft total). Address from the hotelplanner search result title (801 R St, 68508).",
+   "pages_read": [
+    "web search: Hilton Garden Inn Lincoln Downtown Haymarket meeting event space (results only)"
+   ],
+   "pages_failed": [
+    "https://www.hilton.com/en/hotels/lnkdhgi-hilton-garden-inn-lincoln-downtown-haymarket/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0044",
+   "status": "operating",
+   "official_name": "Martha's Bed and Breakfast",
+   "website": "",
+   "address": "2221 Sheridan Blvd, Lincoln, NE 68502",
+   "type": "private_estate_rental",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 75,
+    "min_guests": null,
+    "spaces": [],
+    "note": "Up to 75 guests per Zola listing as summarized in search results; not verified on a page I read. Listings differ on room count (8 vs 9 bedrooms). Official site not found."
+   },
+   "prices": [
+    {
+     "item": "other",
+     "low": 1500,
+     "unit": "flat",
+     "when": "Zola 'starting at' price, year not stated",
+     "quote": "up to 75 guests, indoor, with pricing starting at $1,500",
+     "url": "https://www.zola.com/wedding-vendors/search/beatrice-ne--wedding-venues"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": 4.4,
+     "count": 43,
+     "url": "https://www.zola.com/wedding-vendors/search/beatrice-ne--wedding-venues"
+    }
+   ],
+   "other": [
+    {
+     "field": "booking_window",
+     "value": "Room and whole-house pricing may change, or a two night minimum apply, within two weeks of UNL announcing a home football game date.",
+     "url": "https://hichee.com/listings/25352942"
+    }
+   ],
+   "notes": "Details come from search result summaries only. Tripadvisor and Wedding Spot fetches gave no data.",
+   "pages_read": [
+    "web search: Martha's Bed and Breakfast Lincoln Nebraska weddings events (results only)",
+    "https://www.wedding-spot.com/wedding-venues/bed-breakfast-inn-weddings/nebraska/lincoln/ (did not list this venue)"
+   ],
+   "pages_failed": [
+    "https://www.tripadvisor.com/Hotel_Review-d25175446"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0129",
+   "status": "operating",
+   "official_name": "Westview B&B",
+   "website": "https://www.westviewbb.com",
+   "address": "7000 N.W. 27th St, Lincoln, NE 68524",
+   "type": "private_estate_rental",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [],
+    "note": "No capacity stated on the Visit Nebraska page. About five acres of yard."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 470-6000"
+   },
+   "other": [
+    {
+     "field": "parking",
+     "value": "About five acres of yard for hosting and parking",
+     "url": "https://visitnebraska.com/lincoln/westview-bb"
+    }
+   ],
+   "notes": "Page says the property hosts many weddings and special events each year. Own site failed to load (DNS error).",
+   "pages_read": [
+    "https://visitnebraska.com/lincoln/westview-bb"
+   ],
+   "pages_failed": [
+    "https://www.westviewbb.com"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0029",
+   "status": "operating",
+   "official_name": "University of Nebraska State Museum - Morrill Hall",
+   "website": "https://museum.unl.edu/morrill/rent-museum",
+   "address": "645 N 14th St, Lincoln, NE 68588",
+   "type": "museum_garden_zoo_historic",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 96,
+    "standing_max": 150,
+    "ceremony_max": 150,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Elephant Hall",
+      "setting": "indoor",
+      "seated": 96,
+      "standing": 150,
+      "ceremony": 150,
+      "quote": "Seated 96 at 6' round tables; standing reception 150; theater-style 150 (as summarized from page)",
+      "url": "https://museum.unl.edu/morrill/rent-museum"
+     },
+     {
+      "name": "Rhino Gallery (spillover)",
+      "setting": "indoor",
+      "seated": 32,
+      "standing": 45,
+      "quote": "32 additional seated guests, or 45 standing (as summarized from page)",
+      "url": "https://museum.unl.edu/morrill/rent-museum"
+     },
+     {
+      "name": "Science Exploration Zone",
+      "setting": "indoor",
+      "seated": 24,
+      "standing": 40,
+      "ceremony": 50,
+      "quote": "dining 24; standing 40; theater 50 (as summarized)",
+      "url": "https://museum.unl.edu/morrill/rent-museum"
+     }
+    ],
+    "note": "Ceremony figure is theater-style; page gives no ceremony capacity. Address not on page; it is a well-known address but not verified here."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Need lunch catered in? No problem.",
+    "url": "https://museum.unl.edu/morrill/rent-museum"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-472-2637"
+   },
+   "other": [
+    {
+     "field": "end_time",
+     "value": "Elephant Hall typically only available for rental after 5:00 pm",
+     "url": "https://museum.unl.edu/morrill/rent-museum"
+    }
+   ],
+   "notes": "No prices listed; an additional custodial/security fee is mentioned without an amount. Elephant Hall described as offering a one-of-a-kind wedding reception.",
+   "pages_read": [
+    "https://museum.unl.edu/morrill/rent-museum"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0090",
+   "status": "operating",
+   "official_name": "Pioneers Park Nature Center",
+   "website": "https://lincoln.ne.gov/NatureCenter",
+   "address": "",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": 60,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 80,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Malinovskis Auditorium",
+      "setting": "indoor",
+      "seated": 60,
+      "unlabeled_max": 80,
+      "quote": "seats 80 auditorium-style or 60 with tables and chairs (as summarized from page)",
+      "url": "https://lincoln.ne.gov/NatureCenter"
+     },
+     {
+      "name": "Lynn Johnson Nature Education Building",
+      "setting": "mixed",
+      "seated": 24,
+      "quote": "Holds 24 people with tables and chairs (as summarized)",
+      "url": "https://lincoln.ne.gov/NatureCenter"
+     }
+    ],
+    "note": "Page's Venue Snapshot lists 250-499, inconsistent with room capacities."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-441-7895",
+    "email": "naturecenter@lincoln.ne.gov"
+   },
+   "other": [
+    {
+     "field": "other",
+     "value": "Wedding or special use permit questions: 402-441-7847 ext 0, parks@lincoln.ne.gov; page says weddings are at 'wedding designated sites', unclear if this center is one",
+     "url": "https://lincoln.ne.gov/NatureCenter"
+    }
+   ],
+   "notes": "Rentable for meetings and milestone celebrations; no prices listed.",
+   "pages_read": [
+    "https://lincoln.ne.gov/NatureCenter"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0043",
+   "status": "operating",
+   "official_name": "The Nook at Escape Lincoln",
+   "website": "https://www.thenooklincoln.com",
+   "address": "815 O St Ste 1, Lincoln, NE 68508",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 100,
+    "standing_max": 150,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "The Nook and Parlor",
+      "setting": "indoor",
+      "seated": 100,
+      "standing": 150,
+      "ceremony": null,
+      "quote": "The Nook and Parlor space lists 1-100 seated and 1-150 standing, with 3,000 sq ft.",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln"
+     }
+    ],
+    "note": "Eventective lists 150 and its description says up to 100, a conflict. The Zola seated/standing split reconciles them."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1400,
+     "high": null,
+     "unit": "flat",
+     "when": "full day (8 hours), full wedding ceremony and reception starting price, per Zola listing",
+     "quote": "Full wedding (ceremony and reception) starting at $1,400. Room cost is $1,400 for a full day (8 hours).",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln"
+    },
+    {
+     "item": "rental",
+     "low": 1400,
+     "high": 4200,
+     "unit": "flat",
+     "when": "per wedding, Eventective range",
+     "quote": "$1,400 to $4,200 per wedding",
+     "url": "https://eventective.com/waverly-ne/wedding-venues"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "The venue will provide just the space. You'll bring in your own caterer and vendors.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Zola: guests can \"bring in any food and drink you love.\" Venue site title says \"Mocktail Bar.\" No alcohol policy stated.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": null,
+     "count": 0,
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln"
+    }
+   ],
+   "pages_read": [
+    "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln",
+    "https://eventective.com/waverly-ne/wedding-venues",
+    "https://www.thenooklincoln.com"
+   ],
+   "pages_failed": [
+    "https://www.thenooklincoln.com/weddings"
+   ],
+   "searches_used": 0,
+   "notes": "Own site homepage returned only a title ('Gathering Space & Mocktail Bar'); details came from Zola and Eventective. Zola shows no reviews yet."
+  },
+  {
+   "cid": "lanc-0065",
+   "status": "operating",
+   "official_name": "Oak Lake Park Open Shelter",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter",
+   "address": "Sun Valley Blvd & Charleston, Lincoln, NE 68508",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 64,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Open Shelter",
+      "setting": "covered",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 64,
+      "quote": "64 people",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter"
+     }
+    ],
+    "note": "Setting inferred from 'open shelter' name; not stated explicitly."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 75,
+     "high": null,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$75 per 3 hour rental block",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 135,
+     "high": null,
+     "unit": "flat",
+     "when": "all-day block 10am-8pm",
+     "quote": "$135 for a full-day block from 10am-8pm",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 50,
+     "high": null,
+     "unit": "flat",
+     "when": "security deposit for restroom access and electrical key, cash or check, due at key pickup 2 business days prior",
+     "quote": "$50 security deposit ... at time of key pick up, 2 business days prior to event date",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "City park shelter with picnic tables, near playground. Not marketed for weddings."
+  },
+  {
+   "cid": "lanc-0079",
+   "status": "operating",
+   "official_name": "Antelope Enclosed Shelter",
+   "website": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter",
+   "address": "Antelope Park, Lincoln, NE",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 100,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Enclosed Shelter",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 100,
+      "quote": "100 people (venue listing shows 100 - 249)",
+      "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+     }
+    ],
+    "note": "Page states 100 people; listing range 100-249 is a category range. Furnished with 100 stacking chairs and 12 folding tables."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 135,
+     "high": null,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$135 per 3-hour block",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 270,
+     "high": null,
+     "unit": "flat",
+     "when": "full day 10am-8pm",
+     "quote": "$270 for the full day",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 100,
+     "high": null,
+     "unit": "flat",
+     "when": "key deposit, cash or check, due at key pickup 2 business days prior",
+     "quote": "A key deposit of $100 in cash or check is due at key pickup.",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "other": [
+    {
+     "field": "air_conditioning",
+     "value": "Air conditioning and heating listed; fully enclosed building with kitchenette, fireplace, indoor restrooms",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    },
+    {
+     "field": "booking_window",
+     "value": "Must be made at least 14 days prior to the event date but not more than 364 days in advance (so a summer 2028 date cannot be booked until about a year ahead)",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    },
+    {
+     "field": "accessibility",
+     "value": "Accessible parking spot listed",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter"
+    }
+   ],
+   "notes": "City-run enclosed shelter, not marketed for weddings. Street address not stated on the page."
+  },
+  {
+   "cid": "lanc-0083",
+   "status": "operating",
+   "official_name": "Roberts Park Open Shelter",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter",
+   "address": "1822 S 56th St, Lincoln, NE 68506",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 56,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Open Shelter",
+      "setting": "covered",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 56,
+      "quote": "space for 56 people (listing range 50-99)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter"
+     }
+    ],
+    "note": "Setting inferred from 'open shelter' name."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 75,
+     "high": null,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$75 per 3-hour rental block (10am-1pm or 5pm-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 135,
+     "high": null,
+     "unit": "flat",
+     "when": "all-day block 10am-8pm",
+     "quote": "$135 for an All Day rental block (10am-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 50,
+     "high": null,
+     "unit": "flat",
+     "when": "electrical key security deposit, cash or check, due 2 days before event",
+     "quote": "$50 cash or check security deposit",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "City park shelter with picnic tables and electrical key. Not marketed for weddings."
+  },
+  {
+   "cid": "lanc-0087",
+   "status": "operating",
+   "official_name": "Seng Park Open Shelter (University Place)",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter",
+   "address": "49th & Francis, Lincoln, NE",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 64,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Open Shelter",
+      "setting": "covered",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 64,
+      "quote": "64 people (listing range 50 - 99)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter"
+     }
+    ],
+    "note": "Setting inferred from 'open shelter' name."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 75,
+     "high": null,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$75 for a 3-hour block (10am-1pm or 5pm-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 135,
+     "high": null,
+     "unit": "flat",
+     "when": "all-day block 10am-8pm",
+     "quote": "$135 for the all-day block (10am-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 50,
+     "high": null,
+     "unit": "flat",
+     "when": "electrical key security deposit, cash/check, 2 days prior to event",
+     "quote": "Electrical keys can be checked out in exchange for a $50 cash/check security deposit, 2 days prior to event date.",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": ""
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "City park shelter with electrical outlet (key required) and picnic tables. Not marketed for weddings."
+  },
+  {
+   "cid": "lanc-0096",
+   "status": "operating",
+   "official_name": "Nebraska History Museum",
+   "website": "https://history.nebraska.gov/museum/plan-your-event",
+   "address": "Lincoln, NE (street address not confirmed)",
+   "type": "museum_garden_zoo_historic",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": 40,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [],
+    "note": "Only from a search-result summary of the official page: one room listed at 40 seated, lobby capacity 'Varies'. Room names were not confirmed because the direct page fetch returned 403."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "pages_read": [],
+   "pages_failed": [
+    "https://history.nebraska.gov/museum/plan-your-event (403)"
+   ],
+   "searches_used": 1,
+   "notes": "The official page could not be fetched. The search summary says the museum offers rental spaces for corporate events, celebrations or educational gatherings, does not allow fundraising events, and takes inquiries at 402-471-4782. No wedding package or large hall was found. The 40-seated figure is unverified because the room mapping was unclear.",
+   "contact": {
+    "phone": "402-471-4782"
+   }
+  },
+  {
+   "cid": "lanc-0069",
+   "status": "operating",
+   "official_name": "Hamann Rose Garden",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden",
+   "address": "1250 S 27th St, Lincoln, NE 68502",
+   "type": "museum_garden_zoo_historic",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 45,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Hamann Rose Garden",
+      "setting": "outdoor",
+      "unlabeled_max": 45,
+      "quote": "Capacity: 45 people (listed under general reservation information; does not say whether it applies to ceremonies)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 180,
+     "high": null,
+     "unit": "flat",
+     "when": "first 3 hours, current page (undated)",
+     "quote": "$180 for the first 3 hours",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+    },
+    {
+     "item": "hourly",
+     "low": 60,
+     "high": null,
+     "unit": "per_hour",
+     "when": "each additional hour after the first 3",
+     "quote": "$60 for each additional hour",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+    },
+    {
+     "item": "deposit",
+     "low": 100,
+     "high": null,
+     "unit": "flat",
+     "when": "security deposit due 2 weeks before reservation",
+     "quote": "Security Deposit: $100 due 2 weeks prior to reservation.",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+    },
+    {
+     "item": "fee",
+     "low": 25,
+     "high": null,
+     "unit": "flat",
+     "when": "cancellation administration fee for shelter reservations, request 14 working days ahead",
+     "quote": "Any refund on a shelter reservation is subject to a $25.00 administration fee",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "none",
+    "quote": "Absolutely no alcohol is allowed in any city park.",
+    "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application"
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "notes": "City public garden with a paid reservation but no exclusive use. The application page states 'Reservations does NOT provide exclusive use', no open flames or candles, and public access cannot be restricted. Garden hours are 6am to 11pm. Chairs: 'up to 10 are allowed' per the application page, and other items must be privately sourced.",
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "other": [
+    {
+     "field": "other",
+     "value": "No exclusive use; no candles or open flames; public access cannot be restricted",
+     "quote": "Reservations does NOT provide exclusive use.",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application"
+    },
+    {
+     "field": "end_time",
+     "value": "Garden hours 6am to 11pm daily",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden"
+    }
+   ]
+  },
+  {
+   "cid": "lanc-0140",
+   "status": "operating",
+   "official_name": "Tomahawks Axe Throwing Lincoln",
+   "website": "",
+   "address": "815 O St, Lincoln, NE 68508 (from a search-result summary only; not confirmed on an official page)",
+   "type": "other",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [],
+    "note": "No capacity found on a page I read. A search summary mentioned a whole-facility rental for up to 125 attendees, but that is unverified."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://eventective.com/lincoln-ne/tomahawks-axe-throwing-lincoln-746750.html",
+    "https://downtownlincoln.org/connect/post/everything-you-need-to-know-about-tomahawks-axe-throwing"
+   ],
+   "pages_failed": [],
+   "searches_used": 1,
+   "notes": "The Eventective URL was fetched but returned only a generic Lincoln category index with no venue details; it is listed under pages_read below. No official site was found. Search results said the venue books parties and corporate events, mention a full bar, and show conflicting third-party prices: a whole-facility 2-hour rental of $1,650 for up to 125 people and per-lane group prices. None of these were seen on a page I could cite, so none are recorded as prices. It is an axe-throwing entertainment venue, not a wedding venue."
+  },
+  {
+   "cid": "lanc-0145",
+   "status": "operating",
+   "official_name": "Round1 Bowling & Arcade",
+   "website": "",
+   "address": "6100 O St #190A, Lincoln, NE 68505 (inside Gateway Mall)",
+   "type": "other",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Food and drink service on site.",
+    "url": "https://classcub.com/provider/round1-bowling-arcade-lincoln-ne"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://classcub.com/provider/round1-bowling-arcade-lincoln-ne"
+   ],
+   "pages_failed": [
+    "https://www.round1usa.com/locations/lincoln/ (404)"
+   ],
+   "searches_used": 0,
+   "notes": "Chain bowling and arcade. The directory page mentions two private party and karaoke rooms but gives no capacity or price. In-house catering is inferred only from the on-site food service line, so treat that as low confidence. Not a wedding venue.",
+   "contact": {
+    "phone": "(402) 480-6336"
+   }
+  },
+  {
+   "cid": "lanc-0148",
+   "status": "operating",
+   "official_name": "Parkway Lanes",
+   "website": "https://www.parkwaylanes.com",
+   "address": "2555 S 48th St, Lincoln, NE 68506",
+   "type": "other",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": 70,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [],
+    "note": "Standing capacity 70 from the Cvent listing; seating not listed. The Cvent page shows one meeting room."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "wonderful catering and beverage service",
+    "url": "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Alcohol is allowed (policy details not listed)",
+    "url": "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec"
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec"
+   ],
+   "pages_failed": [
+    "https://www.parkwaylanes.com (503)"
+   ],
+   "searches_used": 0,
+   "notes": "Bowling center open since 1959 with onsite catering and an onsite restaurant. The Cvent listing marks rental rates, deposits and minimums as 'No Information Available'. The website URL is a guess from the venue name and returned 503, so it is unconfirmed. The in-house-only catering label is inferred from the listing and is low confidence. Not a wedding venue."
+  },
+  {
+   "cid": "lanc-0030",
+   "status": "operating",
+   "official_name": "Lincoln White House B&B",
+   "website": "",
+   "address": "2110 A Street, Lincoln, NE 68502",
+   "type": "private_estate_rental",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 100,
+    "min_guests": null,
+    "note": "Indoor up to 35, outdoor ceremony and reception sites up to 100; no seated/standing split.",
+    "spaces": [
+     {
+      "name": "Indoor",
+      "setting": "indoor",
+      "unlabeled_max": 35,
+      "quote": "Up to 35 guests indoors",
+      "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+     },
+     {
+      "name": "Outdoor ceremony/reception sites",
+      "setting": "outdoor",
+      "unlabeled_max": 100,
+      "quote": "Outdoor ceremony and reception sites hold up to 100",
+      "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 675,
+     "unit": "flat",
+     "when": "ceremonies and receptions, peak and off-peak; starting site fee includes bridal suite, cleanup, parking",
+     "quote": "starting site fee is $675",
+     "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+    },
+    {
+     "item": "per_person_bar",
+     "low": 15,
+     "unit": "per_person",
+     "when": "bar service starts at, includes bartenders",
+     "quote": "Bar service starts at $15 per person",
+     "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "On-site kitchen buffet catering; outside vendors welcome (listing)",
+    "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+   },
+   "alcohol": {
+    "policy": "licensed_outside",
+    "quote": "Listing shows open bar, cash bar, champagne toast, and outside alcohol options",
+    "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "getting_ready_rooms",
+     "value": "Bridal suite included in site fee",
+     "url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+    }
+   ],
+   "contact": {
+    "phone": "402-202-9231"
+   },
+   "notes": "Own website not found (no search used). Operating status inferred from active listing only. The Knot page returned 403. WeddingWire shows no reviews.",
+   "pages_read": [
+    "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/lincoln-white-house-bandb-lincoln-ne-2040117"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0035",
+   "status": "operating",
+   "official_name": "Granite City Food & Brewery - Lincoln",
+   "website": "https://www.gcfb.com/",
+   "address": "6150 O Street, Lincoln, NE",
+   "type": "restaurant_bar",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 60,
+    "min_guests": null,
+    "note": "Eventective: overall max 60; Dining Room 55, Smaller Dining Room 35.",
+    "spaces": [
+     {
+      "name": "Dining Room",
+      "setting": "indoor",
+      "unlabeled_max": 55,
+      "quote": "Dining Room: 55",
+      "url": "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+     },
+     {
+      "name": "Smaller Dining Room",
+      "setting": "indoor",
+      "unlabeled_max": 35,
+      "quote": "Smaller Dining Room: 35",
+      "url": "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "per_person_food",
+     "low": 21.95,
+     "high": 27.95,
+     "unit": "per_person",
+     "when": "Buffet menu, 20 person minimum, Eventective listing",
+     "quote": "Buffet Menu: $21.95-$27.95 per person (20 people min)",
+     "url": "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+    },
+    {
+     "item": "per_person_food",
+     "low": 22.95,
+     "high": 26.95,
+     "unit": "per_person",
+     "when": "Plated meal, Eventective listing",
+     "quote": "Plated Meal: $22.95-$26.95 per person",
+     "url": "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+    },
+    {
+     "item": "other",
+     "low": 498,
+     "high": 1398,
+     "unit": "flat",
+     "when": "listed range for 50 guests",
+     "quote": "$498 to $1,398 for 50 guests",
+     "url": "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [],
+   "contact": {
+    "phone": "(402) 466-1900"
+   },
+   "notes": "Chain restaurant; gcfb.com not fetched (host unreachable on a different domain). Search found no closure evidence but only 2025 listings, so operating is unconfirmed for late 2026. Not a wedding-marketed venue.",
+   "pages_read": [
+    "https://eventective.com/waverly-ne/wedding-venues",
+    "https://www.eventective.com/lincoln-ne/granite-city-food-brewery-lincoln-54789.html"
+   ],
+   "pages_failed": [
+    "https://www.granitecityfoodandbrewery.com/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0048",
+   "status": "operating",
+   "official_name": "The Original Misty's Restaurant & Lounge",
+   "website": "https://www.mistyslincoln.com/",
+   "address": "6235 Havelock Ave, Lincoln, NE",
+   "type": "restaurant_bar",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 320,
+    "min_guests": null,
+    "note": "Eventective lists 320 overall, largest room 150. Cvent says rooms up to 50 (conflicting). Unlabeled.",
+    "spaces": [
+     {
+      "name": "Banquet Room",
+      "setting": "indoor",
+      "unlabeled_max": 150,
+      "quote": "Banquet Room: 150",
+      "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+     },
+     {
+      "name": "Banquet Rooms 1, 2, 3",
+      "setting": "indoor",
+      "unlabeled_max": 50,
+      "quote": "Banquet Room 1: 50 / Room 2: 50 / Room 3: 50",
+      "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+     },
+     {
+      "name": "Small Private Room",
+      "setting": "indoor",
+      "unlabeled_max": 20,
+      "quote": "Small Private Room: 20",
+      "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "other",
+     "low": 700,
+     "high": 2450,
+     "unit": "flat",
+     "when": "listed range for 50 guests, Eventective",
+     "quote": "$700 to $2,450 for 50 guests",
+     "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+    },
+    {
+     "item": "per_person_food",
+     "low": 14,
+     "high": 49,
+     "unit": "per_person",
+     "when": "menu options, Eventective",
+     "quote": "menu options run $14 to $49 per person",
+     "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "On-site catering service; Executive Chef can tailor a custom menu (policy on outside caterers not stated)",
+    "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [],
+   "contact": {
+    "phone": "402-466-8424"
+   },
+   "notes": "Official site returned 403. Operating status not confirmed; directory pages only. Same venue as lanc-0136 (duplicate).",
+   "pages_read": [
+    "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html",
+    "https://eventective.com/waverly-ne/wedding-venues"
+   ],
+   "pages_failed": [
+    "https://www.mistyslincoln.com/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0054",
+   "status": "operating",
+   "official_name": "Legends Patio Grill and Bar - Haymarket",
+   "website": "https://legendspatiogrill.com",
+   "address": "801 R Street, Lincoln, NE",
+   "type": "restaurant_bar",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 80,
+    "min_guests": 8,
+    "note": "Eventective: parties of 8 to 80.",
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [],
+   "contact": {
+    "phone": "402-261-1022"
+   },
+   "notes": "Official site lists only Cherry Hills and Aksarben locations (Omaha); no mention of the Lincoln Haymarket location or private events, so operating status in Lincoln is unconfirmed and may be closed or a different brand. Eventective gives 80 unlabeled.",
+   "pages_read": [
+    "https://eventective.com/lincoln-ne/legends-patio-grill-and-bar-haymarket-665615.html",
+    "https://legendspatiogrill.com"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0136",
+   "status": "operating",
+   "official_name": "Misty's Steakhouse (Original, Havelock Ave)",
+   "website": "https://www.mistyslincoln.com/",
+   "address": "6235 Havelock Ave, Lincoln, NE",
+   "type": "restaurant_bar",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 320,
+    "min_guests": null,
+    "note": "Duplicate of lanc-0048 (The Original Misty's, 6235 Havelock Ave, phone 402-466-8424). Eventective: 320 overall, largest room 150.",
+    "spaces": [
+     {
+      "name": "Banquet Room",
+      "setting": "indoor",
+      "unlabeled_max": 150,
+      "quote": "Banquet Room: 150",
+      "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "other",
+     "low": 700,
+     "high": 2450,
+     "unit": "flat",
+     "when": "listed range for 50 guests, Eventective",
+     "quote": "$700 to $2,450 for 50 guests",
+     "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "On-site catering service",
+    "url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "other": [],
+   "contact": {
+    "phone": "402-466-8424"
+   },
+   "notes": "Duplicate of lanc-0048. Search also showed a Cvent listing with rooms up to 50 and a separate downtown Misty's (200 N 11th St).",
+   "pages_read": [
+    "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html"
+   ],
+   "pages_failed": [
+    "https://www.mistyslincoln.com/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0181",
+   "status": "operating",
+   "official_name": "Bethany Park Open Shelter",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter",
+   "address": "N 65th St & Vine St, Lincoln, NE 68505",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 50,
+    "min_guests": null,
+    "note": "Page header says 50 people; Venue Snapshot says 50 - 99. Conflict not explained.",
+    "spaces": [
+     {
+      "name": "Open shelter",
+      "setting": "covered",
+      "unlabeled_max": 50,
+      "quote": "50 people (Venue Snapshot lists 50 - 99)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 75,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$75 per 3-hour rental block (10am-1pm or 5pm-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 135,
+     "unit": "flat",
+     "when": "all day block, 10am-8pm",
+     "quote": "$135 for the All Day rental block (10am-8pm)",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 50,
+     "unit": "flat",
+     "when": "electrical key, due at key pick up",
+     "quote": "Electrical Key, $50 due at time of key pick up",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "Plain city open shelter, parking only listed amenity, pages say good for spring through fall. Not a wedding product. Alcohol not on this page; the city's Hazel Abel wedding page says no alcohol in any city park. A search snippet cited a $60/$120 city-wide rate on the general page, but the Bethany page itself says $75/$135.",
+   "other": [
+    {
+     "field": "booking_window",
+     "value": "Open shelters reservable year-round; booked via CivicRec portal",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations"
+    }
+   ],
+   "pages_read": [
+    "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations",
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0185",
+   "status": "operating",
+   "official_name": "Tierra Open Shelter (Tierra/Briarhurst Park)",
+   "website": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter",
+   "address": "27th & Tierra to 37th & Carnelian, Lincoln, NE 68502",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 50,
+    "min_guests": null,
+    "note": "Page says 50 people; Venue Snapshot says 50 - 99.",
+    "spaces": [
+     {
+      "name": "Open shelter",
+      "setting": "covered",
+      "unlabeled_max": 50,
+      "quote": "50 people (Venue Snapshot lists 50 - 99)",
+      "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 75,
+     "unit": "flat",
+     "when": "3-hour block, 10am-1pm or 5pm-8pm",
+     "quote": "$75 per 3-hour rental block (10am-1pm or 5pm-8pm)",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter"
+    },
+    {
+     "item": "rental",
+     "low": 135,
+     "unit": "flat",
+     "when": "all day block, 10am-8pm",
+     "quote": "$135 for the All Day rental block (10am-8pm)",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter"
+    },
+    {
+     "item": "deposit",
+     "low": 50,
+     "unit": "flat",
+     "when": "cash/check key deposit, due 2 days before event",
+     "quote": "$50 cash or check deposit required to check out electrical keys, due 2 days before the event",
+     "url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "Plain city open shelter with picnic tables and parking. A second Tierra page version (www.lincoln.ne.gov .../Tierra-Park/Tierra-Open-Shelter) surfaced in search with $60/$120 fees and a $20 key deposit; I did not fetch it, so prices are the fetched $75/$135 page. Alcohol not on this page; Hazel Abel page says no alcohol in any city park.",
+   "other": [],
+   "pages_read": [
+    "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations",
+    "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/TierraBriarhurst-Park/Tierra-Open-Shelter"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0190",
+   "status": "operating",
+   "official_name": "Pawnee State Recreation Area",
+   "website": "https://outdoornebraska.gov/location/pawnee/",
+   "address": "Near Exit 388 off I-80, northwest of Emerald, NE (about 12 miles west of downtown Lincoln); street address not found",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "ngpc.pawnee@nebraska.gov",
+    "phone": "(402) 796-2362"
+   },
+   "notes": "Official Outdoor Nebraska page returned 403 both times, so no shelter capacity, fee or policy was read. A search snippet mentioned a Corps Lakes page listing a group picnic shelter at Pawnee Lake, unconfirmed as the state shelter. Park entry needs a State Park Permit per search result. Contact numbers came from a third-party listing, not read directly.",
+   "other": [],
+   "pages_read": [],
+   "pages_failed": [
+    "https://outdoornebraska.gov/location/pawnee/"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0063",
+   "status": "operating",
+   "official_name": "Hazel Abel Park (wedding site)",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park",
+   "address": "1716 E St, Lincoln, NE 68508",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 45,
+    "min_guests": null,
+    "note": "Header says 45 people; Venue Snapshot says 1 - 49. Park stays public during the reservation, no exclusive use.",
+    "spaces": [
+     {
+      "name": "Hazel Abel Park ceremony site",
+      "setting": "outdoor",
+      "unlabeled_max": 45,
+      "quote": "45 people (Venue Snapshot lists 1 - 49)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 200,
+     "unit": "flat",
+     "when": "3 hour rental block",
+     "quote": "$200 for 3 hour rental block",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+    },
+    {
+     "item": "deposit",
+     "low": 100,
+     "unit": "flat",
+     "when": "cash/check, due 2 weeks prior to reservation",
+     "quote": "$100 cash/check security deposit due 2 weeks prior to reservation",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+    },
+    {
+     "item": "fee",
+     "low": 25,
+     "unit": "flat",
+     "when": "refund administration fee",
+     "quote": "$25 administration fee applies to refunds",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Chairs, tables, and decorations must be provided privately (page says); catering not mentioned",
+    "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+   },
+   "alcohol": {
+    "policy": "none",
+    "quote": "Absolutely no alcohol is allowed in any city park.",
+    "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847 (option 0)"
+   },
+   "notes": "Public park ceremony site with fountain, historic building, public art. Fountains may not work. No open flames. Park hours 5am to 11pm. Reservable up to one year ahead. Page conflicts on in-person-only vs online reservation. The city-wide no-alcohol rule applies to all city parks, which also bears on Bethany, Tierra and Bowling Lake.",
+   "other": [
+    {
+     "field": "booking_window",
+     "value": "Dates reservable up to one year ahead; not held without full payment and application",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+    },
+    {
+     "field": "ceremony_on_site",
+     "value": "Listed as suitable for wedding ceremonies",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+    }
+   ],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0068",
+   "status": "operating",
+   "official_name": "Bowling Lake Park (wedding site)",
+   "website": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake",
+   "address": "NW 48th Street and W. Cuming Street, Lincoln, NE 68524",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 112,
+    "min_guests": null,
+    "note": "Header says 112 people; Venue Snapshot says 100 - 249.",
+    "spaces": [
+     {
+      "name": "Bowling Lake Park ceremony site",
+      "setting": "outdoor",
+      "unlabeled_max": 112,
+      "quote": "112 people (Venue Snapshot lists 100 to 249)",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 180,
+     "unit": "flat",
+     "when": "3-hour block",
+     "quote": "$180 for a 3-hour block",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    },
+    {
+     "item": "deposit",
+     "low": 100,
+     "unit": "flat",
+     "when": "due two weeks before reservation date",
+     "quote": "$100 security deposit, due two weeks before the reservation date",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    },
+    {
+     "item": "hourly",
+     "low": null,
+     "unit": "per_hour",
+     "when": "time beyond the 3-hour block; amount not given",
+     "quote": "additional fee per hour subsequent",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Not on this page; the city's Hazel Abel wedding page says 'Absolutely no alcohol is allowed in any city park.'",
+    "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "parks@lincoln.ne.gov",
+    "phone": "402-441-7847"
+   },
+   "notes": "Public park ceremony site with picnic tables, parking, accessible parking spot, pollinator habitat. Wedding page is thin; rules not on the page.",
+   "other": [
+    {
+     "field": "ceremony_on_site",
+     "value": "Listed as suitable for wedding ceremonies",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    },
+    {
+     "field": "parking",
+     "value": "Parking and an accessible parking spot listed",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    }
+   ],
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0154",
+   "status": "operating",
+   "official_name": "Sideshow Speakeasy (Sideshow Spirits)",
+   "website": "https://www.sideshowspirits.com/speakeasy",
+   "address": "151 N 8th St, Lincoln, NE 68508",
+   "type": "restaurant_bar",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "531-500-3036",
+    "form_url": "sideshowspirits.com/eventcontacttest"
+   },
+   "notes": "Speakeasy page lists only hours (Wed-Thu 4-11pm, Fri-Sat 4pm-12am) and password entry via app. No private event or capacity info. Page mentions an 'Event Space & Lounge' under the Distillery menu, which is a separate space and was not read.",
+   "pages_read": [
+    "https://downtownlincoln.org/go/sideshow-speakeasy",
+    "https://www.sideshowspirits.com/speakeasy"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0200",
+   "status": "operating",
+   "official_name": "JTK Cuisine & Cocktails (Vintage Room)",
+   "website": "",
+   "address": "201 N 7th St, Lincoln, NE 68508",
+   "type": "restaurant_bar",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 30,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Vintage Room",
+      "setting": "indoor",
+      "unlabeled_max": 30,
+      "quote": "The Vintage Room hold a maximum of 30 people.",
+      "url": "https://www.opentable.com/jtk-cuisine-and-cocktails"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Eventective: restaurant offers an isolated private room, sectioned tables, or the entire restaurant to rent (paraphrase from search result)",
+    "url": "https://eventective.com/lincoln-ne/jtk-cuisine-cocktails-660667.html"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 435-0161"
+   },
+   "notes": "No official site found. OpenTable fetch returned 503; the 30 figure came from a search snippet of the OpenTable listing, which also says larger groups should inquire about the back room or entire restaurant. Catering policy inferred only loosely from a restaurant listing; treat as not confirmed. Current open status not verified from an official source.",
+   "pages_read": [],
+   "pages_failed": [
+    "https://www.opentable.com/jtk-cuisine-and-cocktails"
+   ],
+   "searches_used": 1
+  },
+  {
+   "cid": "lanc-0006",
+   "status": "operating",
+   "official_name": "Venue Restaurant & Lounge",
+   "website": "",
+   "address": "4111 Pioneer Woods Drive Suite 100, Lincoln, NE 68506",
+   "type": "restaurant_bar",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 90,
+    "standing_max": 150,
+    "ceremony_max": 80,
+    "unlabeled_max": 80,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Cornhusker Room",
+      "setting": "indoor",
+      "seated": 90,
+      "standing": 150,
+      "quote": "90 for a seated dinner, or 150 for a cocktail reception.",
+      "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+     },
+     {
+      "name": "Lancaster and Nebraska Rooms combined",
+      "setting": "indoor",
+      "standing": 100,
+      "quote": "host 100 people",
+      "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+     },
+     {
+      "name": "Venue overall",
+      "setting": "indoor",
+      "unlabeled_max": 80,
+      "ceremony": 80,
+      "quote": "Accommodates up to 80 guests.",
+      "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 100,
+     "high": 150,
+     "unit": "flat",
+     "when": "reception and ceremony, includes 6 hours of event time excluding setup and cleanup (Wedding Spot listing)",
+     "quote": "ranges from $100 to $150 for a reception and ceremony",
+     "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+    },
+    {
+     "item": "package_per_person",
+     "low": 1461,
+     "high": null,
+     "unit": "flat",
+     "when": "listed starting price for 50 guests (Wedding Spot)",
+     "quote": "$1,461 for 50 guests",
+     "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "catering is provided by the venue",
+    "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Alcohol must be provided by the venue.",
+    "url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-488-8368 ext. 203"
+   },
+   "notes": "Only the Wedding Spot listing was read. No official website found or fetched. Listing figures conflict (150 cocktail in one room vs 80 venue max); confirm with the venue. Not available Sundays; music ends 11pm.",
+   "pages_read": [
+    "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0056",
+   "status": "operating",
+   "official_name": "Roca Ridge Events",
+   "website": "https://www.rocaridgeevents.com/",
+   "address": "5265 Prairie Sage Drive, Roca, NE 68430",
+   "type": "barn_farm",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 192,
+    "standing_max": 192,
+    "ceremony_max": 192,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Barn",
+      "setting": "indoor",
+      "seated": 192,
+      "quote": "maximum seated capacity in the barn is 192",
+      "url": "https://www.rocaridgeevents.com/information"
+     },
+     {
+      "name": "Barn deck",
+      "setting": "outdoor",
+      "unlabeled_max": 75,
+      "quote": "The deck fits about 75 more.",
+      "url": "https://www.rocaridgeevents.com/information"
+     },
+     {
+      "name": "Log home hall",
+      "setting": "indoor",
+      "ceremony": 45,
+      "quote": "about 45 for ceremonies and rehearsal dinners",
+      "url": "https://www.rocaridgeevents.com/information"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 4950,
+     "high": null,
+     "unit": "flat",
+     "when": "Single Day package, private access 7am to midnight; Here Comes the Guide says varies by duration",
+     "quote": "Single Day package: $4,950",
+     "url": "https://www.rocaridgeevents.com/information"
+    },
+    {
+     "item": "other",
+     "low": 600,
+     "high": 1200,
+     "unit": "flat",
+     "when": "day-of coordination",
+     "quote": "$600 to $1,200, depending on how much help you want",
+     "url": "https://www.rocaridgeevents.com/information"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "any vendor you like, including your caterer, with no extra fees or requirements",
+    "url": "https://www.rocaridgeevents.com/"
+   },
+   "alcohol": {
+    "policy": "byob",
+    "quote": "You can stock the on-site bar yourself or run a cash bar. A host bar requires Roca Ridge bartenders for an additional fee.",
+    "url": "https://www.rocaridgeevents.com/information"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "rocaridgeevents@gmail.com",
+    "phone": "402 405 9212"
+   },
+   "notes": "Security required when serving alcohol: one officer per 100 guests, fee not listed. Overnight packages sleep up to 13; overnight and destination weekend prices not listed. Midnight curfew. Deposits and rain plan not stated.",
+   "other": [
+    {
+     "field": "lodging",
+     "value": "Overnight packages for up to 13 guests in log home; Wunderosa B&B, Holiday Inn, Residence Inn nearby",
+     "url": "https://www.rocaridgeevents.com/information"
+    },
+    {
+     "field": "end_time",
+     "value": "Midnight curfew",
+     "url": "https://www.rocaridgeevents.com/information"
+    },
+    {
+     "field": "ceremony_on_site",
+     "value": "Ceremony chairs and arch with drapery included",
+     "url": "https://www.rocaridgeevents.com/information"
+    }
+   ],
+   "pages_read": [
+    "https://www.herecomestheguide.com/wedding-venues/nebraska/roca-ridge-events",
+    "https://www.rocaridgeevents.com/",
+    "https://www.rocaridgeevents.com/information"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0057",
+   "status": "operating",
+   "official_name": "Roca Berry Farm (The Barns at Roca: Creekside Barn and Pioneer Barn)",
+   "website": "https://rocaberryfarm.com/pages/weddings",
+   "address": "Roca, NE",
+   "type": "barn_farm",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Creekside Barn",
+      "setting": "indoor",
+      "seated": 400,
+      "quote": "seating for up to 400 guests",
+      "url": "https://rocaberryfarm.com/pages/weddings"
+     },
+     {
+      "name": "Creekside Barn (FAQ, with rental tables)",
+      "setting": "mixed",
+      "unlabeled_max": 300,
+      "quote": "Creekside can add rented rectangle tables for up to 300 guests inside plus 100 on the outdoor deck.",
+      "url": "https://thebarnsatroca.com/faq"
+     },
+     {
+      "name": "Pioneer Barn",
+      "setting": "indoor",
+      "seated": 250,
+      "quote": "ample space to hold 250 of your guests in complete comfort.",
+      "url": "https://rocaberryfarm.com/pages/weddings"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "other",
+     "low": 150,
+     "high": null,
+     "unit": "per_hour",
+     "when": "extra hours beyond 10am-11pm window, ending by 1am; also early decorating access",
+     "quote": "Extra hours beyond the standard window cost $150/hr",
+     "url": "https://thebarnsatroca.com/faq"
+    },
+    {
+     "item": "fee",
+     "low": 1250,
+     "high": null,
+     "unit": "flat",
+     "when": "outside caterer service charge, waived for in-house caterer",
+     "quote": "Outside caterers carry a $1,250 service charge",
+     "url": "https://thebarnsatroca.com/faq"
+    },
+    {
+     "item": "fee",
+     "low": 18,
+     "high": null,
+     "unit": "percent",
+     "when": "service fee on hosted food and alcohol, excludes gratuity",
+     "quote": "18% service fee on hosted food and alcohol",
+     "url": "https://thebarnsatroca.com/faq"
+    },
+    {
+     "item": "per_person_food",
+     "low": 12,
+     "high": 21,
+     "unit": "per_person",
+     "when": "in-house plates per FAQ",
+     "quote": "Plates from the in-house caterer range from $12 to $21 each.",
+     "url": "https://thebarnsatroca.com/faq"
+    },
+    {
+     "item": "per_person_food",
+     "low": 12.6,
+     "high": 21.6,
+     "unit": "per_person",
+     "when": "catering page entrees (pulled pork/taco bar $12.60 to burnt ends $21.60)",
+     "quote": "Pulled Pork $12.60 ... Burnt Ends $21.60",
+     "url": "https://thebarnsatroca.com/catering"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "You may bring an outside caterer for a $1,250 charge.",
+    "url": "https://thebarnsatroca.com/faq"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "All alcohol must be purchased through us.",
+    "url": "https://rocaberryfarm.com/pages/weddings"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "Jordan@rocaberryfarm.com",
+    "phone": "402-525-1999"
+   },
+   "notes": "Base rental fee and deposit not listed; pricing by inquiry. Other FAQ: Pioneer and Creekside together seat 240 to 375; barn yours 10am-11pm; final payment due one month before; bar prices not listed (staff@creeksideeventbarn.com). Address street not found; WeddingWire listing not read. Lodging in tiny home cabins.",
+   "other": [
+    {
+     "field": "rain_plan",
+     "value": "Staff rearrange Creekside room for an indoor ceremony",
+     "url": "https://thebarnsatroca.com/faq"
+    },
+    {
+     "field": "air_conditioning",
+     "value": "Yes in both barns",
+     "url": "https://rocaberryfarm.com/pages/weddings"
+    },
+    {
+     "field": "lodging",
+     "value": "Overnight stays available in tiny home cabins",
+     "url": "https://rocaberryfarm.com/pages/weddings"
+    },
+    {
+     "field": "getting_ready_rooms",
+     "value": "Bridal suite",
+     "url": "https://rocaberryfarm.com/pages/weddings"
+    },
+    {
+     "field": "ceremony_on_site",
+     "value": "Two outdoor ceremony locations with benches and arbor",
+     "url": "https://rocaberryfarm.com/pages/weddings"
+    },
+    {
+     "field": "end_time",
+     "value": "11pm, extendable to 1am",
+     "url": "https://thebarnsatroca.com/faq"
+    }
+   ],
+   "pages_read": [
+    "https://rocaberryfarm.com/pages/weddings",
+    "https://thebarnsatroca.com",
+    "https://thebarnsatroca.com/faq",
+    "https://thebarnsatroca.com/catering",
+    "https://thebarnsatroca.com/the-bar"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0059",
+   "status": "operating",
+   "official_name": "Seven Willows",
+   "website": "https://sevenwillowsvenue.com/",
+   "address": "7600 Panama Rd, Hickman, NE 68372",
+   "type": "barn_farm",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": null,
+    "ceremony_max": 400,
+    "unlabeled_max": 400,
+    "min_guests": null,
+    "note": "Own site: rental includes tables and chairs for up to 400. Here Comes the Guide: up to 400 for ceremonies (indoor or outdoor), cocktail hours, seated or standing indoor receptions (paraphrase of directory).",
+    "spaces": [
+     {
+      "name": "Venue (indoor reception and ceremony)",
+      "setting": "mixed",
+      "seated": 400,
+      "ceremony": 400,
+      "standing": null,
+      "unlabeled_max": 400,
+      "quote": "tables and chairs for up to 400 (own site, as summarized); guest tables are 60\" rounds seating 8-10",
+      "url": "https://sevenwillowsvenue.com/"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 5500,
+     "high": 6000,
+     "unit": "flat",
+     "when": "per event, varies by day of week (Here Comes the Guide; not confirmed on own site)",
+     "quote": "$5,500-6,000 per event, varying by day of the week (directory summary)",
+     "url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+    },
+    {
+     "item": "per_person_food",
+     "low": 13,
+     "high": null,
+     "unit": "per_person",
+     "when": "starting price, buffet or plated dinner (directory)",
+     "quote": "From $13 per person (directory summary)",
+     "url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+    },
+    {
+     "item": "fee",
+     "low": 20,
+     "high": 20,
+     "unit": "percent",
+     "when": "gratuity/service charge (directory)",
+     "quote": "20% gratuity (directory summary)",
+     "url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+    },
+    {
+     "item": "fee",
+     "low": 500,
+     "high": 500,
+     "unit": "flat",
+     "when": "outside caterer fee (directory)",
+     "quote": "Outside caterers carry a $500 fee (directory summary)",
+     "url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+    },
+    {
+     "item": "fee",
+     "low": 600,
+     "high": 600,
+     "unit": "flat",
+     "when": "optional day-of coordinator, 10 hours",
+     "quote": "Day-of Coordinator: $600 for 10 hours",
+     "url": "https://sevenwillowsvenue.com/"
+    },
+    {
+     "item": "fee",
+     "low": 200,
+     "high": 200,
+     "unit": "flat",
+     "when": "optional end-of-night cleanup",
+     "quote": "End-of-night cleanup add-on: $200",
+     "url": "https://sevenwillowsvenue.com/"
+    },
+    {
+     "item": "fee",
+     "low": 300,
+     "high": 300,
+     "unit": "flat",
+     "when": "excessive cleaning for confetti, poppers, fake petals, loud fireworks",
+     "quote": "Excessive cleaning fee ... $300",
+     "url": "https://sevenwillowsvenue.com/"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "In-house catering included in rental, described as affordable; directory: in-house, preferred vendor list, or BYO, outside caterers must be licensed, insured, full-service",
+    "url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Venue holds a liquor license and all alcohol must be purchased through it; outside alcohol prohibited, including in the parking lot",
+    "url": "https://sevenwillowsvenue.com/"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "ceremony_on_site",
+     "value": "Outdoor ceremony space, no extra charge",
+     "url": "https://sevenwillowsvenue.com/"
+    },
+    {
+     "field": "getting_ready_rooms",
+     "value": "Bride and groom rooms",
+     "url": "https://sevenwillowsvenue.com/"
+    },
+    {
+     "field": "other",
+     "value": "Named 2025 Lincoln's Choice award winner; contact Heidi (402) 610-3121",
+     "url": "https://sevenwillowsvenue.com/"
+    }
+   ],
+   "notes": "Own-site figures came through a summarizer, so quotes are paraphrased. Facebook URL given is just a login wall. Directory rental range not confirmed on own site (own site lists no base price). Directory says outdoor seated receptions listed at 0.",
+   "contact": {
+    "phone": "(402) 610-3121"
+   },
+   "pages_read": [
+    "https://sevenwillowsvenue.com/",
+    "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+   ],
+   "pages_failed": [
+    "https://www.facebook.com/sevenwillowsvenue/"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0060",
+   "status": "operating",
+   "official_name": "Hickman Community Center",
+   "website": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+   "address": "115 Locust Street, Hickman, NE 68372",
+   "type": "community_center_fairground_civic",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 680,
+    "min_guests": null,
+    "note": "Multipurpose room/gym: tables and chairs for 400 included; max occupancy 680. Patio max occupancy 150, seating for 48.",
+    "spaces": [
+     {
+      "name": "Multipurpose Room/Gym",
+      "setting": "indoor",
+      "seated": 400,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": 680,
+      "quote": "Maximum Room Occupancy 680; Tables and chairs for 400 included",
+      "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+     },
+     {
+      "name": "Outdoor Patio",
+      "setting": "outdoor",
+      "seated": 48,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": 150,
+      "quote": "6 tables, seating for 48; Maximum Occupancy 150",
+      "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+     },
+     {
+      "name": "Meeting Rooms 128A & 128B",
+      "setting": "indoor",
+      "seated": 40,
+      "ceremony": 80,
+      "standing": null,
+      "unlabeled_max": 80,
+      "quote": "80-theatre style; 40-classroom style",
+      "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1000,
+     "high": 1000,
+     "unit": "flat",
+     "when": "Wedding Reception Event Package, 8am day of to 1pm next day; draft fee sheet; includes multipurpose room, catering kitchen, beverage bar, patio",
+     "quote": "Wedding Reception Event Package $1,000.00 Rental Fee",
+     "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+    },
+    {
+     "item": "deposit",
+     "low": 600,
+     "high": 600,
+     "unit": "flat",
+     "when": "wedding package damage deposit, by check 7 days before",
+     "quote": "$600.00 Rental Damage Deposit",
+     "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+    },
+    {
+     "item": "deposit",
+     "low": 500,
+     "high": 500,
+     "unit": "flat",
+     "when": "50% of rental fee to reserve date, rest due 7 days before",
+     "quote": "50% of Rental Fee is required to reserve the date",
+     "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 200,
+     "high": 200,
+     "unit": "flat",
+     "when": "optional day-before setup/rehearsal from 1pm",
+     "quote": "$200.00 additional rental fee if facility is requested for set-up, decorating, rehearsal dinner",
+     "url": "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "Catering kitchen available (rental application for catering kitchen); no in-house catering stated",
+    "url": "https://hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center"
+   },
+   "alcohol": {
+    "policy": "licensed_outside",
+    "quote": "Alcohol requires a separate Rental Application for Alcohol, filed at least 21 days before the event",
+    "url": "https://hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "booking_window",
+     "value": "Dates not reserved until application approved and fee received",
+     "url": "https://hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center"
+    },
+    {
+     "field": "other",
+     "value": "Fee sheet is marked DRAFT; contact 402-792-2212, activities@hickman.ne.gov",
+     "url": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center"
+    }
+   ],
+   "notes": "City gym-style hall with a wedding package. Fee sheet is a draft. Summer 2028 prices may differ.",
+   "contact": {
+    "email": "activities@hickman.ne.gov",
+    "phone": "402-792-2212"
+   },
+   "pages_read": [
+    "https://hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+    "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+    "https://www.hickman.ne.gov/vimages/shared/vnews/stories/658ee9e6be4d9/DRAFT%20-%20Hickman%20-%20Community%20Center%20EVENT%20FEE%20SUMMARY-SPACES%20AVAILABLE.pdf"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0061",
+   "status": "operating",
+   "official_name": "Hillside Events",
+   "website": "https://www.hillsideevents.com/",
+   "address": "12400 W Denton Road, Denton, NE",
+   "type": "brewery_winery_distillery",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 250,
+    "min_guests": null,
+    "note": "Eventective says the barn seats 150 indoors with more seating on the patio (directory, unverified quote).",
+    "spaces": [
+     {
+      "name": "Venue overall",
+      "setting": "mixed",
+      "seated": null,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": 250,
+      "quote": "Events are limited to 250 people.",
+      "url": "https://www.hillsideevents.com/"
+     },
+     {
+      "name": "Barn (indoor)",
+      "setting": "indoor",
+      "seated": 150,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": null,
+      "quote": "barn seats 150 indoors (Eventective summary)",
+      "url": "https://eventective.com/denton-ne/hillside-events-698416.html"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 3500,
+     "high": 3500,
+     "unit": "flat",
+     "when": "One Day Package, 9am to midnight",
+     "quote": "access to the entire venue on your day from 9 A.M. to Midnight for $3500",
+     "url": "https://www.hillsideevents.com/"
+    },
+    {
+     "item": "rental",
+     "low": 4000,
+     "high": 4000,
+     "unit": "flat",
+     "when": "Weekend Package, Fri 9am to Sun 2pm",
+     "quote": "Weekend Package: $4,000",
+     "url": "https://www.hillsideevents.com/"
+    },
+    {
+     "item": "fee",
+     "low": 18,
+     "high": 18,
+     "unit": "percent",
+     "when": "service fee on both packages; covers security, bartenders, day-of coordinator",
+     "quote": "18% service fee applies",
+     "url": "https://www.hillsideevents.com/"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "Outside catering is allowed (Eventective); own site lists a catering and bar area, add-ons, formal dinnerware extra",
+    "url": "https://eventective.com/denton-ne/hillside-events-698416.html"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Fully stocked bar available; bartenders included in service fee; outside alcohol policy not stated",
+    "url": "https://www.hillsideevents.com/"
+   },
+   "ratings": [],
+   "other": [
+    {
+     "field": "other",
+     "value": "22 acres with vineyard; covered patio 1,500 sq ft, uncovered 1,300 sq ft",
+     "url": "https://www.hillsideevents.com/"
+    }
+   ],
+   "notes": "No review counts seen. Own-site content via summarizer.",
+   "contact": {},
+   "pages_read": [
+    "https://www.hillsideevents.com/",
+    "https://eventective.com/denton-ne/hillside-events-698416.html"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/hillside-events-denton-ne-1088586"
+   ],
+   "searches_used": 0
+  },
+  {
+   "cid": "lanc-0062",
+   "status": "operating",
+   "official_name": "Bosona Events",
+   "website": "https://www.bosona.com/",
+   "address": "772 Evergreen Rd, Bennet, NE",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 500,
+    "min_guests": null,
+    "note": "Grace Trexel says up to 400 guests; Zola listing says up to 500. Own site gives no number.",
+    "spaces": [
+     {
+      "name": "Ballroom",
+      "setting": "indoor",
+      "seated": null,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": 400,
+      "quote": "Accommodates up to 400 guests (Grace Trexel)",
+      "url": "https://gracetrexel.com/5-new-wedding-venues-near-lincoln-nebraska/"
+     },
+     {
+      "name": "Venue (Zola)",
+      "setting": "not_stated",
+      "seated": null,
+      "ceremony": null,
+      "standing": null,
+      "unlabeled_max": 500,
+      "quote": "Up to 500 guests (Zola summary)",
+      "url": "https://www.zola.com/wedding-vendors/search/bennet-ne--wedding-venues"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 5500,
+     "high": null,
+     "unit": "flat",
+     "when": "starting price per Zola listing, undated",
+     "quote": "Starts at $5,500 (Zola summary)",
+     "url": "https://www.zola.com/wedding-vendors/search/bennet-ne--wedding-venues"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": "https://www.bosona.com/"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Venue has a bar across the end of the ballroom with custom cocktails; outside alcohol policy not stated",
+    "url": "https://gracetrexel.com/5-new-wedding-venues-near-lincoln-nebraska/"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": 4.7,
+     "count": 26,
+     "url": "https://www.zola.com/wedding-vendors/search/bennet-ne--wedding-venues"
+    }
+   ],
+   "other": [
+    {
+     "field": "getting_ready_rooms",
+     "value": "Getting ready suites for bride and groom",
+     "url": "https://gracetrexel.com/5-new-wedding-venues-near-lincoln-nebraska/"
+    },
+    {
+     "field": "other",
+     "value": "Large outdoor patio; contact info@bosonaevents.com, 402.782.2185",
+     "url": "https://www.bosona.com/"
+    }
+   ],
+   "notes": "Zola count of 26 reviews includes Zola and Google reviews, per summary. Capacity conflict 400 vs 500.",
+   "contact": {
+    "email": "info@bosonaevents.com",
+    "phone": "402.782.2185"
+   },
+   "pages_read": [
+    "https://www.bosona.com/",
+    "https://gracetrexel.com/5-new-wedding-venues-near-lincoln-nebraska/",
+    "https://www.zola.com/wedding-vendors/search/bennet-ne--wedding-venues"
+   ],
+   "pages_failed": [],
+   "searches_used": 0
+  }
+ ],
+ "checks": [
+  {
+   "cid": "lanc-0115",
+   "status": "operating",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "note": "No guest capacity found on the cathedral's own pages, its wedding packet text, or search results. Ceremony-only church (3500 Sheridan Blvd); no reception space described. Couples must be Catholic-practicing per the Holy Matrimony page; contact 402-488-0948.",
+    "spaces": []
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 800,
+     "high": null,
+     "unit": "flat",
+     "when": "Parishioners, June 2026 wedding packet (church $500 plus coordinator $300)",
+     "quote": "$800 (Fee for Parishioners) Please include a check made out to Cathedral or cash for use of the church ($500) and wedding coordinator services ($300).",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "rental",
+     "low": 1000,
+     "high": null,
+     "unit": "flat",
+     "when": "Non-parishioners, June 2026 wedding packet (church $700 plus coordinator $300)",
+     "quote": "$1000 (Fee for Non-Parishioners) Please include a check made out to Cathedral or cash for use of the church ($700) and wedding coordinator services ($300).",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 350,
+     "high": null,
+     "unit": "flat",
+     "when": "Required organist, June 2026 packet; may differ if another organist is assigned",
+     "quote": "$350 Cathedral Organist (required) \u2013 Justan Foster or Amy Flamminio (please note: the fee may differ if another organist is used/assigned by the Director of Music).",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 100,
+     "high": null,
+     "unit": "flat",
+     "when": "Officiant, June 2026 packet",
+     "quote": "$100 Officiant (make check out to the priest)",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    },
+    {
+     "item": "fee",
+     "low": 10,
+     "high": null,
+     "unit": "flat",
+     "when": "Per altar server, typically two servers, June 2026 packet",
+     "quote": "$10 Altar Server (typically there are two servers \u2013 please bring two $10 bills to the rehearsal)",
+     "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+    }
+   ],
+   "catering": {
+    "policy": "none_provided",
+    "quote": "No catering or reception facilities described; the packet covers the ceremony only (stipends, decorations, photographs, rice/confetti rules).",
+    "url": "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+   },
+   "pages_read": [
+    "https://www.cathedraloftherisenchrist.org",
+    "https://www.cathedraloftherisenchrist.org/sacraments/holy-matrimony",
+    "https://www.cathedraloftherisenchrist.org/images/stories/documents/Online Wedding Packet Revised 06-2026.pdf"
+   ]
+  },
+  {
+   "cid": "lanc-0163",
+   "status": "operating",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 150,
+     "unit": "flat",
+     "when": "Sanctuary daily rental, Category 2 non-church events; form says NOT for weddings, so wedding fees may differ",
+     "quote": "Sanctuary: $150 / $75 (daily rental / refundable deposit)",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "deposit",
+     "low": 75,
+     "unit": "flat",
+     "when": "Sanctuary refundable deposit, building use form (not weddings)",
+     "quote": "Sanctuary: $150 / $75 (daily rental / refundable deposit)",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "rental",
+     "low": 250,
+     "unit": "flat",
+     "when": "Family Life Center daily rental, building use form (not weddings)",
+     "quote": "Family Life Center: $250 / $250",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "deposit",
+     "low": 250,
+     "unit": "flat",
+     "when": "Family Life Center refundable deposit, building use form (not weddings)",
+     "quote": "Family Life Center: $250 / $250",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "rental",
+     "low": 35,
+     "unit": "flat",
+     "when": "Great Hall daily rental, building use form (not weddings)",
+     "quote": "Great Hall: $35",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "rental",
+     "low": 125,
+     "unit": "flat",
+     "when": "Kitchen daily rental, building use form (not weddings)",
+     "quote": "Kitchen: $125 / $65",
+     "url": "https://form.jotform.com/221956410697160"
+    },
+    {
+     "item": "deposit",
+     "low": 65,
+     "unit": "flat",
+     "when": "Kitchen refundable deposit, building use form (not weddings)",
+     "quote": "Kitchen: $125 / $65",
+     "url": "https://form.jotform.com/221956410697160"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "pages_read": [
+    "https://form.jotform.com/221956410697160",
+    "https://christunitedmethodistchurch.squarespace.com/what-to-expect"
+   ],
+   "pages_failed": [
+    "https://www.cumclincoln.org (host not resolvable in sandbox)"
+   ]
+  },
+  {
+   "cid": "lanc-0001",
+   "status": "operating",
+   "capacity": {
+    "seated_max": 760,
+    "standing_max": 1000,
+    "ceremony_max": 1100,
+    "unlabeled_max": 1100,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Grand Ballroom",
+      "setting": "indoor",
+      "quote": "Grand Ballroom 10,545 sq ft: theater 1,100, reception 1,000, banquet 760",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 760,
+      "standing": 1000,
+      "ceremony": 1100
+     },
+     {
+      "name": "Lancaster Ballroom",
+      "setting": "indoor",
+      "quote": "Lancaster Ballroom 5,964 sq ft: theater 553, reception 600, banquet 480",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 480,
+      "standing": 600,
+      "ceremony": 553
+     },
+     {
+      "name": "Grand Ballroom DEF",
+      "setting": "indoor",
+      "quote": "Grand Ballroom DEF 3,800 sq ft: theater 350, reception 300, banquet 240",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 240,
+      "standing": 300,
+      "ceremony": 350
+     },
+     {
+      "name": "Grand Ballroom ABC",
+      "setting": "indoor",
+      "quote": "Grand Ballroom ABC 3,325 sq ft: theater 280, reception 200, banquet 160",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 160,
+      "standing": 200,
+      "ceremony": 280
+     },
+     {
+      "name": "Atrium 1, 2, 3",
+      "setting": "indoor",
+      "quote": "Atrium 1, 2, 3 6,760 sq ft: reception 1,000",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": null,
+      "standing": 1000,
+      "ceremony": null
+     },
+     {
+      "name": "Cornhusker Outdoor Courtyard",
+      "setting": "outdoor",
+      "quote": "Cornhusker Outdoor Courtyard 2,360 sq ft: reception 150, banquet 100",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 100,
+      "standing": 150,
+      "ceremony": null
+     },
+     {
+      "name": "Yankee Hill 1, 2, 3",
+      "setting": "indoor",
+      "quote": "Yankee Hill 1, 2, 3 4,402 sq ft: reception 280, banquet 280",
+      "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+      "seated": 280,
+      "standing": 280,
+      "ceremony": null
+     }
+    ],
+    "note": "Figures from Marriott event page table (sq ft, theater/reception/banquet); page says all room sizes are approximate. Page also states 30 event rooms, 50,895 sq ft total and 1,100 capacity for largest space; wedding blurb says 46,000 sq ft."
+   },
+   "prices": [
+    {
+     "item": "per_person_food",
+     "low": 15,
+     "unit": "per_person",
+     "when": "Marriott events page catering list, no date stated",
+     "quote": "Afternoon Break: $15.00; Coffee Break: $15.00; Continental Breakfast: $15.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+     "high": null
+    },
+    {
+     "item": "per_person_food",
+     "low": 21,
+     "unit": "per_person",
+     "when": "Marriott events page catering list, no date stated",
+     "quote": "Full Breakfast: $21.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+     "high": null
+    },
+    {
+     "item": "per_person_food",
+     "low": 31,
+     "unit": "per_person",
+     "when": "Marriott events page catering list, no date stated",
+     "quote": "Lunch: $31.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+     "high": null
+    },
+    {
+     "item": "per_person_food",
+     "low": 40,
+     "unit": "per_person",
+     "when": "Marriott events page catering list, no date stated",
+     "quote": "Reception: $40.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+     "high": null
+    },
+    {
+     "item": "per_person_food",
+     "low": 50,
+     "unit": "per_person",
+     "when": "Marriott events page catering list, no date stated",
+     "quote": "Dinner: $50.00",
+     "url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/",
+     "high": null
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "pages_read": [
+    "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+   ]
+  },
+  {
+   "cid": "lanc-0014",
+   "status": "operating",
+   "capacity": {
+    "seated_max": 300,
+    "standing_max": 299,
+    "ceremony_max": null,
+    "unlabeled_max": 300,
+    "min_guests": 2,
+    "spaces": [
+     {
+      "name": "Ridnour Room",
+      "setting": "indoor",
+      "seated": 300,
+      "standing": 300,
+      "unlabeled_max": 300,
+      "quote": "Ridnour Room: 2\u2013300 seated, 2\u2013300 standing (7,000 sq ft); WeddingWire: \"providing 7,000-square-feet of space for up to 300 guests\"",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     },
+     {
+      "name": "North Apothecary Loft",
+      "setting": "indoor",
+      "seated": 150,
+      "standing": 299,
+      "unlabeled_max": 150,
+      "quote": "North Apothecary Loft: 2\u2013150 seated, 2\u2013299 standing (3,300 sq ft); WeddingWire: \"can accommodate up to 150 people\"",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     },
+     {
+      "name": "South Apothecary Loft",
+      "setting": "indoor",
+      "seated": 100,
+      "standing": 214,
+      "unlabeled_max": 100,
+      "quote": "South Apothecary Loft: 2\u2013100 seated, 2\u2013214 standing (2,700 sq ft); WeddingWire: \"accommodates up to 100 guests\"",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 975,
+     "high": 3975,
+     "unit": "flat",
+     "when": "Ridnour Room range per Zola, not explained; off-peak (Jan-Mar, Nov-Dec) vs peak (Apr-Oct)",
+     "quote": "Ridnour Room $975\u2013$3,975",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 775,
+     "high": 3875,
+     "unit": "flat",
+     "when": "North Loft range per Zola",
+     "quote": "North Loft $775\u2013$3,875",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 575,
+     "high": 2875,
+     "unit": "flat",
+     "when": "South Loft range per Zola",
+     "quote": "South Loft $575\u2013$2,875",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 975,
+     "high": 1500,
+     "unit": "flat",
+     "when": "Full wedding (ceremony and reception) starting price, off-peak $975, peak $1,500 (Zola)",
+     "quote": "Starting at $975 for off-peak dates, and $1,500 for peak dates",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "package_per_person",
+     "low": 1600,
+     "high": 2900,
+     "unit": "flat",
+     "when": "Weekend Wedding Package, 2-150 guests, peak pricing, custom quote (flat package price, not per person)",
+     "quote": "Weekend Wedding Package (2\u2013150 guests) lists peak pricing of $1,600\u2013$2,900",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    },
+    {
+     "item": "rental",
+     "low": 1975,
+     "high": 3675,
+     "unit": "flat",
+     "when": "Wedding Spot listing; may include up to 48 hours of event time including setup and cleanup",
+     "quote": "Rental fee: $1,975 to $3,675 ... can include up to 48 hours of event time including set up and clean up time",
+     "url": "https://www.wedding-spot.com/venue/13489/Apothecary-Lofts-and-Ridnour-Room/"
+    },
+    {
+     "item": "other",
+     "low": 2631,
+     "high": null,
+     "unit": "flat",
+     "when": "Wedding Spot starting price for 50 guests",
+     "quote": "STARTING AT $2,631 FOR 50 GUESTS",
+     "url": "https://www.wedding-spot.com/venue/13489/Apothecary-Lofts-and-Ridnour-Room/"
+    },
+    {
+     "item": "deposit",
+     "low": 500,
+     "high": 500,
+     "unit": "flat",
+     "when": "Refundable damage retainer when reserving a date",
+     "quote": "$500 refundable damage retainer is required when reserving a date",
+     "url": "https://www.wedding-spot.com/venue/13489/Apothecary-Lofts-and-Ridnour-Room/"
+    },
+    {
+     "item": "fee",
+     "low": 5,
+     "high": 5,
+     "unit": "flat",
+     "when": "Optional public parking at Charter Oak lot, per vehicle when open",
+     "quote": "Public parking at the Charter Oak lot costs $5.00 per vehicle when open",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+    }
+   ],
+   "catering": {
+    "policy": "outside_allowed",
+    "quote": "select any caterer to fit your taste and budget; Self-catering is available at no additional cost; \"We do not have any additional charges if you choose to bring in your own alcohol.\"",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room"
+   },
+   "pages_read": [
+    "https://www.zola.com/wedding-vendors/wedding-venues/apothecary-lofts-ridnour-room",
+    "https://www.wedding-spot.com/venue/13489/Apothecary-Lofts-and-Ridnour-Room/",
+    "https://www.weddingwire.com/biz/the-apothecary-lofts-ridnour-room-lincoln/20b41bffa1760bad.html"
+   ]
+  },
+  {
+   "cid": "lanc-0148",
+   "status": "operating",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": 70,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Meeting room (largest event space)",
+      "setting": "indoor",
+      "quote": "Standing capacity is 70; largest event space listed at 70 people (Cvent summary of listing)",
+      "url": "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec",
+      "standing": 70,
+      "seated": null,
+      "ceremony": null,
+      "unlabeled_max": null
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Cvent lists onsite catering, an onsite restaurant, and alcohol allowed; outside catering not addressed",
+    "url": "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec"
+   },
+   "pages_read": [
+    "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec"
+   ]
+  },
+  {
+   "cid": "lanc-0068",
+   "status": "operating",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 112,
+    "min_guests": null,
+    "note": "Page states 'Capacity: 112 people' but its Venue Snapshot lists a '100 - 249' range; the two conflict. 112 used as the stated figure.",
+    "spaces": [
+     {
+      "name": "Bowling Lake Park wedding site",
+      "setting": "outdoor",
+      "quote": "Capacity:  112 people",
+      "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake",
+      "unlabeled_max": 112
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 180,
+     "high": 180,
+     "unit": "flat",
+     "when": "3 hour rental time block; additional per-hour fee after that, amount not stated",
+     "quote": "$180 for 3 hour rental time block, additional fee per hour subsequent.",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    },
+    {
+     "item": "deposit",
+     "low": 100,
+     "high": 100,
+     "unit": "flat",
+     "when": "security deposit, due 2 weeks prior to reservation",
+     "quote": "$100 due 2 weeks prior to reservation.",
+     "url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "pages_read": [
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake",
+    "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park"
+   ]
+  },
+  {
+   "cid": "lanc-0057",
+   "status": "operating",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 400,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Creekside Barn",
+      "setting": "indoor",
+      "quote": "Indoor seating capacity: 250-400; accommodates up to 400 guests; 31 round tables inside the barn; we provide 250 white folding chairs in Creekside; Complete with seating for up to 400 guests",
+      "seated": 400,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "url": "https://www.thebarnsatroca.com/creekside-barn"
+     },
+     {
+      "name": "Pioneer Barn",
+      "setting": "indoor",
+      "quote": "Seats 250 guests with 25 rectangle tables inside.",
+      "seated": 250,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "url": "https://www.thebarnsatroca.com/pioneer-barn"
+     }
+    ],
+    "note": "FAQ states: 'Our facility can seat the maximum of 240-375 people' and 'contact us for further details if your event will exceed 400 people.' Outdoor ceremony space with benches and arbor at both barns (no number stated). Pricing is on sister site thebarnsatroca.com."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 5000,
+     "high": null,
+     "unit": "flat",
+     "when": "Creekside Barn, Friday wedding package",
+     "quote": "Friday wedding package: $5,000",
+     "url": "https://www.thebarnsatroca.com/creekside-barn"
+    },
+    {
+     "item": "rental",
+     "low": 5750,
+     "high": null,
+     "unit": "flat",
+     "when": "Creekside Barn, Saturday wedding package",
+     "quote": "Saturday wedding package: $5,750",
+     "url": "https://www.thebarnsatroca.com/creekside-barn"
+    },
+    {
+     "item": "rental",
+     "low": 4750,
+     "high": null,
+     "unit": "flat",
+     "when": "Creekside Barn, Sunday special events rate",
+     "quote": "Sunday special events rate: $4,750",
+     "url": "https://www.thebarnsatroca.com/creekside-barn"
+    },
+    {
+     "item": "rental",
+     "low": 4000,
+     "high": null,
+     "unit": "flat",
+     "when": "Pioneer Barn, Friday",
+     "quote": "Friday = $4,000",
+     "url": "https://www.thebarnsatroca.com/pioneer-barn"
+    },
+    {
+     "item": "rental",
+     "low": 4750,
+     "high": null,
+     "unit": "flat",
+     "when": "Pioneer Barn, Saturday",
+     "quote": "Saturday= $4,750",
+     "url": "https://www.thebarnsatroca.com/pioneer-barn"
+    },
+    {
+     "item": "rental",
+     "low": 3750,
+     "high": null,
+     "unit": "flat",
+     "when": "Pioneer Barn, Sunday; Sunday equals Friday price on holiday weekends",
+     "quote": "Sunday= $3,750",
+     "url": "https://www.thebarnsatroca.com/pioneer-barn"
+    },
+    {
+     "item": "fee",
+     "low": 18,
+     "high": null,
+     "unit": "percent",
+     "when": "Service fee on hosted alcohol and food, not the venue",
+     "quote": "An 18% service fee is assessed to hosted alcohol and food, but NOT the venue.",
+     "url": "https://www.thebarnsatroca.com/creekside-barn"
+    },
+    {
+     "item": "per_person_food",
+     "low": 12,
+     "high": 21,
+     "unit": "per_person",
+     "when": "FAQ general plate range from in-house caterer",
+     "quote": "Plates range from $12-$21/plate.",
+     "url": "https://www.thebarnsatroca.com/faq"
+    },
+    {
+     "item": "per_person_food",
+     "low": 12.6,
+     "high": 21.6,
+     "unit": "per_person",
+     "when": "Catering menu entrees include two sides and garden salad; pulled pork $12.60 to burnt ends $21.60; brisket $20.40",
+     "quote": "Entr\u00e9es (include two sides and garden salad): chicken $16.75 to $17.25; pulled pork and vegan jackfruit $12.60; beef brisket $20.40; burnt ends $21.60",
+     "url": "https://www.thebarnsatroca.com/catering"
+    },
+    {
+     "item": "fee",
+     "low": 1250,
+     "high": null,
+     "unit": "flat",
+     "when": "If bringing an outside caterer",
+     "quote": "it is a $1,250 outside catering service charge.",
+     "url": "https://www.thebarnsatroca.com/faq"
+    },
+    {
+     "item": "hourly",
+     "low": 150,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Extra hours, ending at 1 a.m.",
+     "quote": "Extra hours can be purchased for $150/hr, ending at 1 a.m.",
+     "url": "https://www.thebarnsatroca.com/faq"
+    },
+    {
+     "item": "hourly",
+     "low": 150,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Early decorating access on wedding day",
+     "quote": "Earlier access on wedding day for decorating is $150/hour.",
+     "url": "https://www.thebarnsatroca.com/faq"
+    },
+    {
+     "item": "other",
+     "low": 25,
+     "high": null,
+     "unit": "per_person",
+     "when": "Extra tasting attendees or additional tastings; one tasting free for bridal party",
+     "quote": "Extra tasting attendees or additional tastings cost $25 per person.",
+     "url": "https://www.thebarnsatroca.com/catering"
+    },
+    {
+     "item": "other",
+     "low": null,
+     "high": null,
+     "unit": "flat",
+     "when": "Final payment due one month before event; no deposit amount stated on pages read",
+     "quote": "Final payment is due one month before your event.",
+     "url": "https://www.thebarnsatroca.com/faq"
+    }
+   ],
+   "catering": {
+    "policy": "approved_list",
+    "quote": "We do have our own exclusive caterer that makes all of the food onsite; Yes, you can bring in your own caterer ... it is a $1,250 outside catering service charge. All alcohol must be purchased from Creekside Weddings and Events, LLC. No other alcohol is allowed on the premises.",
+    "url": "https://www.thebarnsatroca.com/faq"
+   },
+   "pages_read": [
+    "https://rocaberryfarm.com/pages/weddings",
+    "https://rocaberryfarm.com/",
+    "https://www.thebarnsatroca.com/",
+    "https://www.thebarnsatroca.com/faq",
+    "https://www.thebarnsatroca.com/catering",
+    "https://www.thebarnsatroca.com/creekside-barn",
+    "https://www.thebarnsatroca.com/pioneer-barn",
+    "https://www.thebarnsatroca.com/the-bar"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+- v0723: The Fountains Ballroom & Vineyard, Glenwood, IA (found as brewery_winery_distillery; address 51496 230th Street, Glenwood, IA 51534; seen at https://eventective.com/council-bluffs-ia/party-event-venues/?p=2 https://www.eventective.com/council-bluffs-ia/wedding-venues/?p=2)
+- v0728: Art Church Iowa, Malvern, IA (found as church_chapel; seen at https://zola.com/wedding-vendors/wedding-venues/art-church-weddings)
+- v0730: Liberty Memorial Community Building, Malvern, IA (found as community_center_fairground_civic; seen at https://malvernia.com/wp-content/uploads/2016/12/Rental-Agreement.pdf)
+- v0733: Castle Unicorn, Pacific Junction, IA (found as private_estate_rental; address 57034 Deacon Rd, Pacific Junction, IA 51561; seen at https://eventective.com/pacific-junction-ia/wedding-venues https://www.eventective.com/bellevue-ne/wedding-venues/)
+- v0735: Fox Creek Landing, Dunbar, NE (found as barn_farm; address 5101 I Rd, Dunbar, NE 68346; seen at https://www.theknot.com/marketplace/fox-creek-landing-dunbar-ne-2086254)

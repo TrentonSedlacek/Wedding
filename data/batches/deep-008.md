@@ -1,0 +1,5 @@
+- v0117: A View in Fontenelle Hills, Omaha, NE (found as country_golf_club; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/country-club-weddings/502-vendors.html)
+- v0118: A View on State, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/a-view-on-state)
+- v0119: A View Venues, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/biz/a-view-venues-omaha/b13f03eae891a788.html)
+- v0122: Aloft Omaha West, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0123: Arbor Hall (The Arbor), Omaha, NE (found as event_venue; address 14040 Arbor St, Omaha, NE 68144; seen at https://www.theknot.com/marketplace/arbor-hall-omaha-ne-215282 https://www.theknot.com/marketplace/the-arbor-event-venue-omaha-ne-215282)

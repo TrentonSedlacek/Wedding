@@ -1,0 +1,5 @@
+- v0124: Arcade33, Omaha, NE (found as other; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0125: Aspen Room, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0126: Baela Rose, Omaha, NE (found as restaurant_bar; address 4919 Underwood Ave; seen at https://www.opentable.com/r/baela-rose-omaha)
+- v0127: Barchen Beer Garden, Omaha, NE (found as restaurant_bar; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0129: Bel Air Banquet Room, Omaha, NE (found as event_venue; address 12100 W Center Rd Ste 520, Omaha, NE 68144; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)

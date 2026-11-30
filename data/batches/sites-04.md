@@ -1,0 +1,8 @@
+- v0663: Suite Events, Lincoln, NE; address 2200 Fletcher Ave, Lincoln, NE 68521; listed at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html
+- v0695: Venue Restaurant & Lounge, Lincoln, NE; address 4111 Pioneer Woods Drive, Suite 100, Lincoln, NE 68506; listed at https://eventective.com/waverly-ne/wedding-venues https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/
+- v0699: Wellington Greens Home Association Clubhouse, Lincoln, NE; address Wellington Greens neighborhood, Lincoln, NE 68506 (street address not found); listed at https://eventective.com/waverly-ne/wedding-venues
+- v0879: Treynor Community Center, Treynor, IA; address 11 West Main, Treynor, IA 51575; listed at https://wedding-spot.com/venue/14845/treynor-community-center https://ws-render-wspr.us-west-2.lb.cvent.com/venue/14845/treynor-community-center/
+- v0893: Bodega Victoriana Winery and Wedding Barn, Bellevue, NE; address 60397 Kidd Rd, Glenwood, IA 51534; listed at https://eventective.com/bellevue-ne/wedding-venues/?p=2
+- v0963: Tara Hills Golf Course, Papillion, NE; address 1410 Western Hills Drive, Papillion, NE 68046; listed at https://www.cvent.com/venues/papillion/golf-course/tara-hills-golf-course/venue-2d14d3cf-db67-4ccd-ae5d-062ce160c042
+- v0978: Ashland Golf Club, Ashland, NE; address 16119 Hwy 6, Ashland, NE; listed at https://www.theknot.com/marketplace/ashland-golf-club-ashland-ne-555316
+- v1000: FarmHouse Event Center, Wahoo, NE; address 995 County Road 20, Wahoo, NE; listed at https://eventective.com/wahoo-ne/farmhouse-event-center-702084.html

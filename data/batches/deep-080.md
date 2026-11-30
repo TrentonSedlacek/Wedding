@@ -1,0 +1,5 @@
+- v0876: Art Church Iowa, Treynor, IA (found as church_chapel; seen at https://www.zola.com/wedding-vendors/search/treynor-ia--wedding-venues--parks-gardens)
+- v0877: Palace Events Center, Treynor, IA (found as event_venue; website https://www.palacebarn.com/; address 33153 Highway 92, Treynor, IA 51575; seen at https://www.eventective.com/council-bluffs-ia/wedding-venues/ https://www.herecomestheguide.com/wedding-venues/iowa/palace-event-center)
+- v0878: Prairie Crossing Vineyard and Winery, Treynor, IA (found as brewery_winery_distillery; seen at https://m.weddingwire.com/biz/prairie-crossing-vineyard-and-winery-treynor/02b37a4158a7df80)
+- v0879: Treynor Community Center, Treynor, IA (found as community_center_fairground_civic; address 11 West Main, Treynor, IA 51575; seen at https://wedding-spot.com/venue/14845/treynor-community-center https://ws-render-wspr.us-west-2.lb.cvent.com/venue/14845/treynor-community-center/)
+- v0880: Northern Lights Venue, Underwood, IA (found as barn_farm; seen at https://zola.com/wedding-vendors/search/underwood-ia--wedding-venues)

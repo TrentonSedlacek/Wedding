@@ -1,0 +1,5 @@
+- v0406: Venues at The Granary, Omaha, NE (found as event_venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/venues-at-the-granary)
+- v0407: Venues by Abraham Catering (Old Market Wedding Venues), Omaha, NE (found as event_venue; seen at https://theknot.com/marketplace/old-market-wedding-venues-omaha-ne-740864 https://www.theknot.com/marketplace/venues-by-abraham-catering-omaha-ne-740864)
+- v0408: VFW Post 2503 (Benson), Omaha, NE (found as hall_fraternal; address 8904 Military Rd, Omaha, NE; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/omaha-ne/vfw-post-2503-546737.html)
+- v0409: Villa Aletta, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa)
+- v0412: Wyndham Omaha West Dodge, Omaha, NE (found as hotel; seen at https://www.wyndhamhotels.com/wyndham/omaha-nebraska/wyndham-omaha-west-dodge/meetings-and-events/weddings)

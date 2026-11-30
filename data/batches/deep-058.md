@@ -1,0 +1,5 @@
+- v0579: Lincoln Commercial Club, Lincoln, NE (found as hotel; seen at https://www.zola.com/wedding-vendors/wedding-venues/lincoln-commercial-club https://zola.com/wedding-vendors/search/lincoln-ne--wedding-venues--golf-country-clubs)
+- v0581: Lincoln Firefighters' Reception Hall, Lincoln, NE (found as hall_fraternal; address 241 Victory Lane, Lincoln, NE; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html https://www.zola.com/wedding-vendors/wedding-venues/lincoln-firefighter-s-reception-hall)
+- v0584: Lincoln Station Great Hall, Lincoln, NE (found as event_venue; seen at https://www.allisongarrett.com/nebraska-wedding-reception-venues/)
+- v0585: Lincoln White House B&B, Lincoln, NE (found as private_estate_rental; seen at https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html https://www.theknot.com/marketplace/lincoln-white-house-bandb-lincoln-ne-2040117)
+- v0588: Lucid Event Space, Lincoln, NE (found as event_venue; address 1600 Normandy Court #102, Lincoln NE; seen at https://eventective.com/lincoln-ne/party-event-venues)

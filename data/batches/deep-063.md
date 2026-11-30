@@ -1,0 +1,5 @@
+- v0641: Seven Willows, Lincoln, NE (found as barn_farm; seen at https://www.zola.com/wedding-vendors/search/lincoln-ne--wedding-venues--farms-barns-ranches)
+- v0642: Sheldon Museum of Art rentals, Lincoln, NE (found as museum_garden_zoo_historic; seen at https://sheldonartmuseum.org/rentals/)
+- v0645: Show Stoppers Dining & Entertainment, Lincoln, NE (found as restaurant_bar; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0651: Southwood Lutheran Church, Lincoln, NE (found as church_chapel; seen at https://account-media.s3.amazonaws.com/25361/uploaded/w/0e18628777_1729626266_wedding-planning-guide-oct-2024.pdf https://account-media.s3.amazonaws.com/25361/uploaded/w/0e19762048_1748374996_wedding-planning-guide-may-2025.pdf)
+- v0653: St. Luke's Lutheran Church family life center, Lincoln, NE (found as church_chapel; seen at https://weddingwire.com/biz/st-lukes-lutheran-church/22c088bcfd1d9cf6.html)

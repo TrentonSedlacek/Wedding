@@ -1,0 +1,4 @@
+- v0242: It's An Event! Social Hall, Omaha, NE; address 8061 Blondo St, Omaha, NE 68134
+- v0455: Small's Fruit Farm, Mondamin, IA; address 1844 194th Street, Mondamin, IA 51557
+- v0498: Country Sliced Ham & Cafe, Lincoln, NE; address 6900 O Street, Suite 120, Lincoln, NE 68510
+- v0699: Wellington Greens Home Association Clubhouse, Lincoln, NE; address Wellington Greens neighborhood, Lincoln, NE 68506 (street address not found)

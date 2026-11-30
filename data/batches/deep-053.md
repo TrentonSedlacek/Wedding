@@ -1,0 +1,5 @@
+- v0527: Graduate Lincoln rooftop / penthouse, Lincoln, NE (found as hotel; address 141 North 9th Street, Lincoln, NE; seen at https://www.herecomestheguide.com/wedding-venues/nebraska/graduate-lincoln)
+- v0530: Hamann Rose Garden, Lincoln, NE (found as museum_garden_zoo_historic; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application)
+- v0533: Havelock Social Hall, Lincoln, NE (found as hall_fraternal; address 4538 N 62nd St, Lincoln, NE 68507; seen at https://eventective.com/lincoln-ne/havelock-social-hall-466383.html https://eventective.com/waverly-ne/wedding-venues)
+- v0534: Hazel Abel Park (wedding site), Lincoln, NE (found as park_shelter_lodge; address 1716 E St, Lincoln NE; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park)
+- v0536: Highlands Golf Course (city-run clubhouse), Lincoln, NE (found as country_golf_club; seen at https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Highlands-Golf-Course)

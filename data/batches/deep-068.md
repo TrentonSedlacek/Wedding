@@ -1,0 +1,5 @@
+- v0682: The Talon Room, Lincoln, NE (found as event_venue; website http://www.talonroom.com/; seen at http://www.talonroom.com/ https://eventective.com/waverly-ne/wedding-venues)
+- v0683: The Urban Farmhouse Room, Lincoln, NE (found as event_venue; address 3900 Yankee Hill Road, Lincoln, NE; seen at https://eventective.com/lincoln-ne/the-urban-farmhouse-room-709401.html https://eventective.com/waverly-ne/wedding-venues)
+- v0684: The Valley Oak Room at Hidden Valley Golf Club, Lincoln, NE (found as country_golf_club; seen at https://eventective.com/waverly-ne/wedding-venues https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0690: Union Plaza Amphitheater, Lincoln, NE (found as park_shelter_lodge; address 250 N 21st St, Lincoln, NE 68503; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Union-Plaza/Union-Plaza-Amphitheater https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Special-Use-Venue-Reservations)
+- v0693: Vega, Lincoln, NE (found as restaurant_bar; seen at https://eventective.com/waverly-ne/wedding-venues)

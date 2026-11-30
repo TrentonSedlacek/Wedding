@@ -1,0 +1,5 @@
+- v0161: Crescent Moon Ale House, Omaha, NE (found as restaurant_bar; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0163: Danish Vennelyst Park (pavilion), Omaha, NE (found as park_shelter_lodge; address 9100 N 31st St, Omaha, NE 68112; seen at https://wedding-spot.com/venue/13060/danish-vennelyst-park https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0166: DC Centre, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0167: DC Centre Banquet Facility, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/dc-centre-banquet-facility-omaha-ne-278232 https://www.zola.com/wedding-vendors/wedding-venues/dc-centre-banquet-facility)
+- v0168: Diamond Room Omaha, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.wedding-spot.com/wedding-venues/nebraska/omaha/)

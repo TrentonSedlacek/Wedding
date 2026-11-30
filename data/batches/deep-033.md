@@ -1,0 +1,5 @@
+- v0328: Simply Ballroom, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0329: Site-1 Brewing / Site 1 Brewery, Omaha, NE (found as brewery_winery_distillery; seen at https://www.theknot.com/marketplace/site1-brewing-venue-omaha-ne-2073598 https://www.zola.com/wedding-vendors/wedding-venues/site-1-brewery)
+- v0330: Slowdown, Omaha, NE (found as event_venue; address 729 North 14th Street; seen at https://eventective.com/omaha-ne/wedding-venues https://ws-render-wspr.us-west-2.lb.cvent.com/venue/12249/slowdown)
+- v0333: Sozo Coffeehouse, Omaha, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/sozo-coffeehouse)
+- v0334: Spare Time Entertainment Omaha, Omaha, NE (found as other; seen at https://eventective.com/omaha-ne/wedding-venues https://www.sparetimeentertainment.com/omaha/lanes/)

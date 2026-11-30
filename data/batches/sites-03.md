@@ -1,0 +1,8 @@
+- v0498: Country Sliced Ham & Cafe, Lincoln, NE; address 6900 O Street, Suite 120, Lincoln, NE 68510; listed at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html
+- v0501: Crooked Creek Golf Club, Lincoln, NE; address 333 S 134th Street, Lincoln, NE 68520; listed at https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3
+- v0512: Firethorn Golf Club, Lincoln, NE; address 9301 Firethorn Lane, Lincoln, NE 68520; listed at https://www.cvent.com/venues/en-US/lincoln/special-event-venue/firethorn-golf-club/venue-e55d55ec-281c-40e2-84e8-2cf5cc15e455?p=4
+- v0584: Lincoln Station Great Hall, Lincoln, NE; address 201 N 7th St, Lincoln, NE 68508; listed at https://www.allisongarrett.com/nebraska-wedding-reception-venues/
+- v0585: Lincoln White House B&B, Lincoln, NE; address 2110 A Street, Lincoln, NE; listed at https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html https://www.theknot.com/marketplace/lincoln-white-house-bandb-lincoln-ne-2040117
+- v0628: The Rogers House Inn Bed & Breakfast, Lincoln, NE; address 2145 B St, Lincoln, NE 68502; listed at https://eventective.com/lincoln-ne/rogers-house-inn-bed-breakfast-721918.html
+- v0657: St. Paul United Methodist Church, Lincoln, NE; address 1144 M St, Lincoln, NE 68508; listed at https://www.weddingwire.com/biz/st-pauls-united-methodist-church-lincoln/1b979a5d41f6b9f3.html
+- v0659: St. Thomas Aquinas Church (Newman Center), Lincoln, NE; address 320 N 16th St, Lincoln, NE 68508; listed at https://www.theknot.com/us/charlotte-reilly-and-lucas-luke-jul-2025/things-to-do https://www.zola.com/wedding/connorandcaitlin2024/event

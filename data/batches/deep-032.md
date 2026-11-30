@@ -1,0 +1,5 @@
+- v0319: Saint Wenceslaus Catholic Church, Omaha, NE (found as church_chapel; address 15353 Pacific St, Omaha, NE 68154; seen at https://www.weddingwire.com/biz/saint-wenceslaus-catholic-church-omaha/21676366d5afee89.html)
+- v0321: Saro Event Lounge, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/party-event-venues)
+- v0324: Scott Conference Center, Omaha, NE (found as college; seen at https://eventective.com/omaha-ne/wedding-venues https://www.zola.com/wedding-vendors/search/bennington-ne--wedding-venues)
+- v0326: Shadow Ridge Country Club, Omaha, NE (found as country_golf_club; address 1501 South 188 Plaza, Omaha, NE 68130; seen at https://www.cvent.com/venues/omaha/special-event-venue/shadow-ridge-country-club/venue-7d6cc5e8-8b1c-4a7b-bc42-eb0ba86369a9)
+- v0327: Sheelytown Market, Omaha, NE (found as event_venue; seen at https://www.peerspace.com/pages/listings/6ada2fdc5fef278c83e8bd33)

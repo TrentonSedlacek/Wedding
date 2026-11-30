@@ -1,0 +1,5 @@
+- v0369: The Field Club of Omaha, Omaha, NE (found as country_golf_club; seen at https://theknot.com/marketplace/the-field-club-of-omaha-omaha-ne-624652 https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0370: The Gallery at The Capitol District, Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://www.theknot.com/marketplace/the-gallery-at-the-capitol-district-omaha-ne-2030578)
+- v0371: The Garden Room, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/the-garden-room-omaha-ne-1084965)
+- v0372: The Hitch, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0374: The Living Room, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/the-living-room-omaha-ne-611514)

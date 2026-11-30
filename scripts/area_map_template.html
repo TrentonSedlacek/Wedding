@@ -1,0 +1,161 @@
+<title>Venue Search Area</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Public+Sans:wght@400;600&display=swap">
+<style>
+/* Layout: one column, the map is the page; a short count strip above, the county table below. */
+:root {
+  --bg: #f3f5f2; --panel: #ffffff; --ink: #1d2620; --muted: #5d6a61; --line: #c9d1ca;
+  --land: #e9ede7; --county: #b9c3bb; --state: #56625a;
+  --b1: #1f4a35; --b2: #3f7a57; --b3: #6f9f7c; --b4: #b5602f; --origin: #7a1f2b;
+  --a1: #b7cdbd; --a2: #cddcd0; --a3: #dfe8e0; --a4: #f0e0d3;
+  --halo: #f3f5f2;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "Public Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121714; --panel: #1a211c; --ink: #e6ebe6; --muted: #9aa79e; --line: #2f3a33;
+  --land: #18201b; --county: #34413a; --state: #8a988f;
+  --b1: #8fd3a8; --b2: #5fae80; --b3: #3f8a61; --b4: #e09060; --origin: #f08a97; --halo: #121714;
+  --a1: #2c4a37; --a2: #24392b; --a3: #1d2b22; --a4: #33261d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121714; --panel: #1a211c; --ink: #e6ebe6; --muted: #9aa79e; --line: #2f3a33;
+  --land: #18201b; --county: #34413a; --state: #8a988f;
+  --b1: #8fd3a8; --b2: #5fae80; --b3: #3f8a61; --b4: #e09060; --origin: #f08a97; --halo: #121714;
+  --a1: #2c4a37; --a2: #24392b; --a3: #1d2b22; --a4: #33261d; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); line-height: 1.5; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-block: 24px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 18px; }
+h1 { font-family: var(--display); font-weight: 600; font-size: 2.1rem; line-height: 1.1; margin: 0; letter-spacing: .01em; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 600; font-size: 1.4rem; margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.sub { color: var(--muted); }
+.strip { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-variant-numeric: tabular-nums; }
+.chip { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 14px; height: 14px; border-radius: 3px; flex: none; }
+.chip b { font-family: var(--display); font-size: 1.35rem; font-weight: 600; }
+.mapbox { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+svg { display: block; width: 100%; height: auto; background: var(--land); }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+  padding: 6px 9px; font-size: 13px; line-height: 1.35; box-shadow: 0 2px 10px rgb(0 0 0 / .15); max-width: 220px; }
+.tip strong { display: block; }
+.find { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.find input { font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); width: 16rem; max-width: 100%; }
+.find input:focus-visible { outline: 2px solid var(--b2); outline-offset: 1px; }
+.tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 6px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+td.n { text-align: right; } th.n { text-align: right; }
+tr:last-child td { border-bottom: 0; }
+.note { font-size: 13px; color: var(--muted); }
+.town-label { font-family: var(--body); font-size: 11.5px; fill: var(--ink); paint-order: stroke; stroke: var(--halo); stroke-width: 3px; stroke-linejoin: round; }
+.state-label { font-family: var(--display); font-size: 17px; letter-spacing: .25em; fill: var(--muted); opacity: .7; }
+circle.t { cursor: pointer; }
+circle.hit { stroke: var(--origin); stroke-width: 2.5px; }
+</style>
+
+<div class="wrap">
+  <header style="display:grid;gap:6px">
+    <h1>Venue Search Area</h1>
+    <p class="sub">The venue search covers every place within 60 minutes of 72nd and Dodge by at least one of three routing engines (bright dots). The 60 to 90 minute ring (faded dots) is kept for later. Each dot's color is the median of the three engines; a dashed ring marks a town where they disagree about the 90 minute line.</p>
+  </header>
+
+  <div class="strip" id="strip"></div>
+
+  <div class="find">
+    <label for="q">Find a town</label>
+    <input id="q" type="search" placeholder="e.g. Ashland" autocomplete="off">
+    <span id="qres" class="note"></span>
+  </div>
+
+  <div class="mapbox" id="mapbox">
+    <svg id="map" role="img" aria-label="Map of eastern Nebraska and western Iowa shaded by drive time from 72nd and Dodge in Omaha, with towns as dots"></svg>
+    <div class="tip" id="tip" hidden></div>
+  </div>
+
+  <section style="display:grid;gap:10px">
+    <h2>Counties with a town inside 90 minutes</h2>
+    <p class="sub">Nearest and farthest are the drive times to that county's towns, not its borders. These are the units the search will be split by.</p>
+    <div class="tablebox"><table id="ctab"><thead><tr><th>County</th><th>State</th><th class="n">Towns</th><th class="n">Nearest</th><th class="n">Farthest</th><th class="n">Disputed</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <p class="note">Drive times: three routing engines on OpenStreetMap roads, no traffic, read Nov 29, 2026: Valhalla (FOSSGIS server), OSRM (project-osrm.org) and BRouter (car-fast). They share road data but assume different speeds. Against published Omaha drive times for 16 towns (mostly calculator sites, read from search results), Valhalla ran a median 6 minutes fast, OSRM 3.5 minutes slow, and BRouter about even, so no single engine is used: the dot color is the median of the three. Grey dots are over 100 minutes by the median. Towns are the Census 2024 Gazetteer places (cities, villages and unincorporated places), placed at each one's center. County lines: Census 2023 cartographic boundaries.</p>
+</div>
+
+<script>
+const D = /*DATA*/null;
+const NS = "http://www.w3.org/2000/svg";
+const svg = document.getElementById("map");
+svg.setAttribute("viewBox", `0 0 ${D.W} ${D.H}`);
+const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); (parent || svg).appendChild(e); return e; };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const BANDS = [["b1", "Within 30 min"], ["b2", "30 to 60 min"], ["b3", "60 to 90 min"], ["b4", "90 to 100 min (boundary)"]];
+
+el("rect", { x: 0, y: 0, width: D.W, height: D.H, fill: "var(--land)" });
+el("path", { d: D.countyPath, fill: "none", stroke: "var(--county)", "stroke-width": .8 });
+el("path", { d: D.statePath, fill: "none", stroke: "var(--state)", "stroke-width": 1.8 });
+for (const s of D.stateLabels) { const t = el("text", { x: s.x, y: s.y, class: "state-label", "text-anchor": "middle" }); t.textContent = s.t; }
+
+const dots = [];
+const g = el("g", {});
+for (const [i, t] of D.towns.entries()) {
+  const split = t.v === "split";
+  const c = el("circle", { cx: t.x, cy: t.y, r: !t.b ? 2.2 : t.cdp ? 2.8 : 3.8, class: "t", fill: t.b ? `var(--${t.b})` : "var(--county)",
+    "fill-opacity": t.s60 ? 1 : .35,
+    stroke: split ? "var(--ink)" : "var(--panel)", "stroke-width": split ? 1.6 : 1, "stroke-dasharray": split ? "2 1.4" : "none", tabindex: 0, "data-i": i }, g);
+  c.setAttribute("aria-label", `${t.n}, ${t.s}: ${t.m} minutes`);
+  dots[i] = c;
+}
+for (const t of D.towns) {
+  if (!t.l || !t.b) continue;
+  const lab = el("text", { x: t.x + 6, y: t.y + 4, class: "town-label" }); lab.textContent = t.n;
+}
+el("circle", { cx: D.ox, cy: D.oy, r: 7, fill: "var(--origin)", stroke: "var(--panel)", "stroke-width": 2 });
+const ol = el("text", { x: D.ox + 10, y: D.oy - 9, class: "town-label", "font-weight": 600 }); ol.textContent = "72nd and Dodge";
+
+const tip = document.getElementById("tip"), box = document.getElementById("mapbox");
+function show(i) {
+  const t = D.towns[i], c = dots[i]; if (!c) return;
+  tip.innerHTML = `<strong>${t.n}, ${t.s}</strong>${t.c || "County not found"}<br>${Math.round(t.m)} min (median)<br>${["Valhalla", "OSRM", "BRouter"].map((n, k) => `${n} ${t.e[k] == null ? "no route" : Math.round(t.e[k])}`).join(", ")}` + (t.v === "split" ? "<br>The three disagree about 90 min" : "");
+  tip.hidden = false;
+  const r = c.getBoundingClientRect(), br = box.getBoundingClientRect();
+  let x = r.left - br.left + 10, y = r.top - br.top - 10 - tip.offsetHeight;
+  if (x + tip.offsetWidth > br.width - 6) x = r.left - br.left - tip.offsetWidth - 10;
+  if (y < 4) y = r.bottom - br.top + 8;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+g.addEventListener("pointerover", e => { if (e.target.dataset.i) show(+e.target.dataset.i); });
+g.addEventListener("pointerout", () => { tip.hidden = true; });
+g.addEventListener("click", e => { if (e.target.dataset.i) show(+e.target.dataset.i); });
+g.addEventListener("focusin", e => { if (e.target.dataset.i) show(+e.target.dataset.i); });
+g.addEventListener("focusout", () => { tip.hidden = true; });
+
+const counts = { b1: 0, b2: 0, b3: 0, b4: 0 };
+for (const t of D.towns) if (t.b) counts[t.b]++;
+const in90 = counts.b1 + counts.b2 + counts.b3;
+const nsplit = D.towns.filter(t => t.v === "split").length, nall = D.towns.filter(t => t.v === "in").length;
+const states = {}; for (const t of D.towns) if (t.m <= 90) states[t.s] = (states[t.s] || 0) + 1;
+const n60 = D.towns.filter(t => t.s60).length;
+const strip = document.getElementById("strip");
+strip.innerHTML = `<span class="chip"><b>${n60}</b> places in the search now (within 60 min by at least one engine)</span><span class="chip"><b>${in90}</b> within 90 min (${Object.entries(states).sort((a, b) => b[1] - a[1]).map(([s, n]) => `${n} ${s}`).join(", ")})</span>` +
+  BANDS.map(([b, label]) => `<span class="chip"><span class="sw" style="background:var(--${b})"></span>${label}: ${counts[b]}</span>`).join("") +
+  `<span class="chip"><span class="sw" style="border:1.6px dashed var(--ink)"></span>${nsplit} where the three disagree about 90 min</span>` +
+  `<span class="chip note">All three agree within 90 min: ${nall}</span>`;
+
+const tb = document.querySelector("#ctab tbody");
+tb.innerHTML = D.counties.map(r => `<tr><td>${r.c || "Not matched"}</td><td>${r.s}</td><td class="n">${r.n}</td><td class="n">${Math.round(r.lo)} min</td><td class="n">${Math.round(r.hi)} min</td><td class="n">${r.split || ""}</td></tr>`).join("");
+
+const q = document.getElementById("q"), qres = document.getElementById("qres");
+let lastHit = null;
+q.addEventListener("input", () => {
+  if (lastHit != null && dots[lastHit]) dots[lastHit].classList.remove("hit");
+  const v = q.value.trim().toLowerCase(); if (!v) { qres.textContent = ""; tip.hidden = true; return; }
+  const i = D.towns.findIndex(t => t.n.toLowerCase().startsWith(v));
+  if (i < 0) { qres.textContent = "No Census place by that name within 100 minutes."; tip.hidden = true; return; }
+  const t = D.towns[i];
+  if (!t.b) { qres.textContent = `${t.n}, ${t.s}: ${Math.round(t.m)} min (median), outside the area.`; dots[i].classList.add("hit"); lastHit = i; show(i); return; }
+  qres.textContent = `${t.n}, ${t.s}: ${Math.round(t.m)} min (median of three)`;
+  dots[i].classList.add("hit"); lastHit = i; show(i);
+});
+</script>

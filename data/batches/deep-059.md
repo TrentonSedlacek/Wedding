@@ -1,0 +1,5 @@
+- v0591: Mahoney Golf Course, Lincoln, NE (found as country_golf_club; seen at https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Mahoney-Golf-Course)
+- v0594: Martha's Bed and Breakfast, Lincoln, NE (found as hotel; seen at https://eventective.com/waverly-ne/wedding-venues https://hichee.com/listings/25352942)
+- v0595: Memorial Stadium club lounges (Husker Special Events), Lincoln, NE (found as other; seen at https://www.si.com/college/nebraska/football/nebraska-athletics-wants-to-rent-sports-facilities-to-public)
+- v0596: Mighty Fortress Lutheran Church, Lincoln, NE (found as church_chapel; seen at https://www.mightyfortress.us/weddings-mighty-fortress)
+- v0599: Nebraska Champions Club, Lincoln, NE (found as country_golf_club; seen at https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/lincoln/)

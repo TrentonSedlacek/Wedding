@@ -1,0 +1,5 @@
+- v0335: Spare Time Omaha (Lakeside Hills Plaza), Omaha, NE (found as other; seen at https://www.sparetimeentertainment.com/omaha/events/)
+- v0337: St. Cecilia Cathedral, Omaha, NE (found as church_chapel; website https://stceciliacathedral.org/; address 701 N 40th St, Omaha, NE 68131; seen at https://archomaha.org/event/marriage-celebration-omaha/)
+- v0338: St. Frances Cabrini Catholic Church, Omaha, NE (found as church_chapel; website https://stcabriniomaha.org; address 1248 S 10th St, Omaha, NE; seen at https://stcabriniomaha.org/sacraments-and-worship/marriage/)
+- v0341: St. John Vianney Social Hall, Omaha, NE (found as church_chapel; website https://sjvomaha.org/rental/; seen at https://sjvomaha.org/rental/)
+- v0342: St. Margaret Mary Catholic Church, Omaha, NE (found as church_chapel; website https://www.smmomaha.org; address 6116 Dodge St, Omaha, NE 68132; seen at https://www.smmomaha.org/worship-and-sacraments/weddings)

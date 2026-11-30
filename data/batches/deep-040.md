@@ -1,0 +1,5 @@
+- v0381: The Pella at Blackstone, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/1316-jones-street-omaha-ne-798477)
+- v0382: The Players Club Golf and Country Club, Omaha, NE (found as country_golf_club; seen at https://theknot.com/marketplace/the-players-club-golf-and-country-club-omaha-ne-228026 https://www.zola.com/wedding-vendors/wedding-venues/the-players-club)
+- v0383: The Players Club Golf and Country Club (Deer Creek), Omaha, NE (found as country_golf_club; seen at https://eventective.com/omaha-ne/wedding-venues https://theknot.com/marketplace/the-players-club-golf-and-country-club-omaha-ne-228026)
+- v0384: The Post Event Center, Omaha, NE (found as event_venue; seen at https://weddingwire.com/biz/the-post-event-center/c7f787fab144d4f8.html https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0385: The RiverFront: Gene Leahy Mall, Heartland of America Park, Lewis and Clark Landing, Omaha, NE (found as park_shelter_lodge; website https://theriverfrontomaha.com/; address 800 Douglas St, Omaha; seen at https://concerts.consequence.net/venues/heartland-of-america-park-tickets https://theriverfrontomaha.com/events/)

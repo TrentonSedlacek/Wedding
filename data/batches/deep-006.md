@@ -1,0 +1,5 @@
+- v0097: Woodcliff Community Center, Fremont, NE (found as event_venue; website https://woodcliffcommunitycenter.squarespace.com; address 980 County Road W, Fremont, NE 68025; seen at https://woodcliffcommunitycenter.squarespace.com https://www.theknot.com/marketplace/woodcliff-community-center-fremont-ne-1056870)
+- v0101: Mohr Auditorium, Scribner, NE (found as community_center_fairground_civic; website https://www.scribner-ne.gov/venues/; address 650 County Road 13 Boulevard, Scribner, NE 68057; seen at https://www.scribner-ne.gov/venues/)
+- v0103: The Barn at the Ackerhurst Dairy Farm, Bennington, NE (found as barn_farm; address 15220 Military Road, Bennington, NE 68007; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://www.herecomestheguide.com/wedding-venues/nebraska/the-barn-at-the-ackerhurst-dairy-farm)
+- v0104: VFW Post 2503, Bennington, NE (found as hall_fraternal; seen at https://www.eventective.com/bennington-ne/wedding-venues)
+- v0111: Scott Conference Center (Boys Town area listing), Boys Town, NE (found as event_venue; seen at https://zola.com/wedding-vendors/search/boys-town-ne--wedding-venues)

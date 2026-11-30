@@ -1,0 +1,5 @@
+- v0537: Hillcrest Country Club, Lincoln, NE (found as country_golf_club; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html https://www.theknot.com/marketplace/hillcrest-country-club-lincoln-ne-520984)
+- v0538: Hilton Garden Inn Lincoln Downtown/Haymarket, Lincoln, NE (found as hotel; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0539: HiMark Golf Course, Lincoln, NE (found as country_golf_club; address 4944 South 89th Street, Lincoln, NE 68526; seen at https://www.cvent.com/venues/lincoln/golf-course/himark-golf-course/venue-78ef3b83-5214-46e2-9619-d4366b1cdd53)
+- v0543: Holiday Inn Lincoln Southwest, Lincoln, NE (found as hotel; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0545: Holmes Golf Course (city-run, banquet room), Lincoln, NE (found as country_golf_club; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Holmes-Golf-Course)

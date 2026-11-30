@@ -1,0 +1,5 @@
+- v0676: The Nook at Escape Lincoln, Lincoln, NE (found as other; seen at https://eventective.com/waverly-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln)
+- v0678: The Rococo Theatre, Lincoln, NE (found as event_venue; address 140 N 13th St, Lincoln, NE; seen at https://eventective.com/waverly-ne/wedding-venues https://wedding-spot.com/venue/7035/Rococo-Theatre)
+- v0679: The Royal Grove, Lincoln, NE (found as event_venue; seen at https://eventective.com/waverly-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/the-royal-grove)
+- v0680: The Scarlet, Lincoln (Tribute Portfolio), Lincoln, NE (found as hotel; seen at https://www.marriott.com/en-us/hotels/lnktx-the-scarlet-lincoln-a-tribute-portfolio-hotel/events)
+- v0681: The Social Room, Lincoln, NE (found as event_venue; address near 56th and Cornhusker Hwy, Lincoln, NE; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)

@@ -1,0 +1,4428 @@
+{
+ "run": "wf_fcdd28ed-6e5",
+ "date": "2026-11-29",
+ "county": "Lancaster County",
+ "agents": [
+  {
+   "key": "directories",
+   "candidates": [
+    {
+     "name": "Lincoln Marriott Cornhusker Hotel",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Graduate by Hilton Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Haymarket"
+    },
+    {
+     "name": "Talon Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Zola describes it as a downtown ballroom"
+    },
+    {
+     "name": "The Scottish Rite Ballroom by Venue",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-scottish-rite-ballroom-by-venue-lincoln-ne-2086550"
+    },
+    {
+     "name": "The Jasmine Room by Venue",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Venue Restaurant & Lounge",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues",
+     "note": "Also on Wedding Spot Lincoln list"
+    },
+    {
+     "name": "Hillcrest Country Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "The Valley Oak Room at Hidden Valley Golf Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Wilderness Ridge Club & Resort",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/wilderness-ridge-lincoln-ne-350020"
+    },
+    {
+     "name": "Nebraska Champions Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/lincoln/"
+    },
+    {
+     "name": "Country Pines",
+     "town": "Lincoln",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/country-pines-lincoln-ne-417795",
+     "note": "Barn venue; Knot page title says vineyard venue; exact location unconfirmed"
+    },
+    {
+     "name": "Delray 817",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/delray-817-lincoln-ne-2054750",
+     "note": "1903 warehouse, Haymarket"
+    },
+    {
+     "name": "Yes Chef at Robber's Cave",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Haymarket"
+    },
+    {
+     "name": "The Apothecary Lofts & Ridnour Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "address": "140 N. 8th Street, Lincoln, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Suite One Eleven Event Venue",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "address": "6891 A Street, Lincoln, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Venue 5 Twenty-Two",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Lincoln Firefighters Reception Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Rococo Theatre",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "The Gala - Lincoln",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Country Sliced Ham & Cafe",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Suite Events",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Ironhorse Event Room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Haymarket private event room"
+    },
+    {
+     "name": "First Plymouth Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Courtside Banquet Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Country Inn & Suites By Carlson Lincoln North",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Residence Inn Lincoln South",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "WSI Banquet Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html"
+    },
+    {
+     "name": "Pla Mor Ballroom",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Named in a review on WeddingWire"
+    },
+    {
+     "name": "University of Nebraska State Museum - Morrill Hall",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html",
+     "note": "Named in a WeddingWire review"
+    },
+    {
+     "name": "Lincoln White House B&B",
+     "town": "Lincoln",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/lincoln-white-house-bb/3c636ac3c6310671.html"
+    },
+    {
+     "name": "The Social Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "address": "near 56th and Cornhusker Hwy, Lincoln, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Park Centers Banquet Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "The Urban Farmhouse Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Havelock Social Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Granite City Food & Brewery - Lincoln",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Hilton Garden Inn Lincoln Downtown/Haymarket",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Embassy Suites Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Hyatt Place Lincoln/Downtown Haymarket",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Holiday Inn Lincoln Southwest",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "The Royal Grove",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Wellington Greens Home Association Clubhouse",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Show Stoppers Dining & Entertainment",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "The Nook at Escape Lincoln",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Martha's Bed & Breakfast",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Billy's Restaurant",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Vega",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "The Confetti Corner",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "address": "8211 Yankee Woods Dr, Lincoln, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "The Original Misty's Restaurant & Lounge",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Casa Bovina",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Wick Alumni Center",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/lincoln/"
+    },
+    {
+     "name": "Rodizio Grill - Lincoln",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "1st Avenue Lounge & Social Hall",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Lied Center For Performing Arts",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Legends Patio Grill and Bar - Haymarket",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues"
+    },
+    {
+     "name": "Boiler Brewery Company / Boiler Grand Hall",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/lincoln/"
+    },
+    {
+     "name": "Roca Ridge Events",
+     "town": "Roca",
+     "category": "barn_farm",
+     "address": "5265 Prairie Sage Drive, Roca, NE 68430",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/roca-ridge-events"
+    },
+    {
+     "name": "Roca Berry Farm",
+     "town": "Roca",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/roca-berry-farm-roca/02c36f7576cf8aaf.html",
+     "note": "Several barns/rooms (Pioneer Barn, Creekside Barn, Corbel and Crown rooms)"
+    },
+    {
+     "name": "Sesostris Shrine Center",
+     "town": "Roca",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waverly-ne/wedding-venues",
+     "note": "Only seen on Eventective list; could not confirm independently"
+    },
+    {
+     "name": "Seven Willows",
+     "town": "Hickman",
+     "category": "barn_farm",
+     "address": "7600 Panama Rd, Hickman, NE 68372",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows"
+    },
+    {
+     "name": "Hickman Community Center",
+     "town": "Hickman",
+     "category": "community_center_fairground_civic",
+     "address": "115 Locust Street, Hickman, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+     "note": "City publishes a wedding reception rental package"
+    },
+    {
+     "name": "Hillside Events",
+     "town": "Denton",
+     "category": "brewery_winery_distillery",
+     "address": "12400 W Denton Road, Denton, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/hillside-events-denton-ne-1088586",
+     "note": "Described as vineyard/winery setting"
+    },
+    {
+     "name": "Bosona Events",
+     "town": "Bennet",
+     "category": "event_venue",
+     "address": "772 Evergreen Rd, Bennet, NE",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/bosona-events"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "WeddingWire Lincoln list (fetched, 26 names), Knot/Zola/Wedding Spot/Eventective/Here Comes the Guide pages and search snippets; Visit Lincoln page 404",
+     "found": 52
+    },
+    {
+     "town": "Waverly",
+     "how": "Searched Zola/Eventective/general; no Waverly NE venue found (results were Iowa or Lincoln)",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched individually beyond the county-wide barn/venue queries",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Seen only in a Zola barn search result title for Walton; no venue named",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched by name; The Confetti Corner (8211 Yankee Woods Dr) filed under Lincoln",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Searched with other towns; no result",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Searched with other towns; results were Connecticut",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Searched Zola/Eventective/barn query; no venue in Raymond itself",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Eventective list and dedicated search",
+     "found": 1
+    },
+    {
+     "town": "Bennet",
+     "how": "Eventective list and dedicated search",
+     "found": 1
+    },
+    {
+     "town": "Roca",
+     "how": "Eventective, Here Comes the Guide, WeddingWire and Knot results",
+     "found": 3
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Dedicated search; Here Comes the Guide and city site",
+     "found": 2
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Searched with other towns; results were Panama City FL",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Searched with other towns; no relevant results",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot (403 on content page; listings read from search results only)",
+    "Visit Lincoln (visitlincoln.com/weddings returned 404)"
+   ],
+   "notes": "Directory-only slice. Small-town coverage is thin: several towns were not searched individually and show zero. Addresses are given only where a page showed them. Prairie Creek Barn (Cairo), The Elm (Ceresco), Lilac Hill (Louisville), Quarry Oaks (Ashland) and similar are outside the county and were left out. Omaha Design Center is misfiled under Lincoln on Eventective and was left out. Venues with unknown markets_weddings came only from Eventective's wedding venue list."
+  },
+  {
+   "key": "public",
+   "candidates": [
+    {
+     "name": "Hazel Abel Park (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park",
+     "note": "City-run wedding site; reserve through Lincoln Parks and Recreation"
+    },
+    {
+     "name": "Oak Lake Island (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Weddings-at-Oak-Lake-Island",
+     "note": "City-run wedding site in Oak Lake Park"
+    },
+    {
+     "name": "Oak Lake Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Oak-Lake-Park-Open-Shelter",
+     "note": "Reservable open shelter, not a designated wedding site"
+    },
+    {
+     "name": "Holmes Lake Park (wedding location)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Park/Holmes-Wedding-Location",
+     "note": "City wedding site"
+    },
+    {
+     "name": "Frank Shoemaker Marsh (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Appeared in city wedding listings in search results; individual page not opened"
+    },
+    {
+     "name": "Bowling Lake Park (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake",
+     "note": "City wedding site"
+    },
+    {
+     "name": "Hamann Rose Garden",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Public garden near 27th and C streets, listed as city wedding venue"
+    },
+    {
+     "name": "Sunken Gardens (wedding site)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Public garden, listed as city wedding venue"
+    },
+    {
+     "name": "Rotary Strolling Garden",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens",
+     "note": "Next to Hamann Rose Garden; appears in wedding page photo gallery"
+    },
+    {
+     "name": "Veterans Memorial Garden",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens",
+     "note": "In Antelope Park; appears in wedding page photo gallery"
+    },
+    {
+     "name": "Cascade Fountain",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens",
+     "note": "City says fountains may not run for wedding reservations"
+    },
+    {
+     "name": "Iron Horse Park (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Listed city wedding venue"
+    },
+    {
+     "name": "Stransky Park (wedding site)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Listed city wedding venue"
+    },
+    {
+     "name": "Pioneers Park Columns",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Listed on city wedding page, but search snippet says the city does not take reservations at the Columns or Pinewood Bowl"
+    },
+    {
+     "name": "Antelope Park Bandshell",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application",
+     "note": "Shown in wedding page photo gallery"
+    },
+    {
+     "name": "Auld Pavilion (Antelope Park)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Auld-Pavilion",
+     "note": "City's large-event reservation facility; in-person booking"
+    },
+    {
+     "name": "Antelope Enclosed Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter",
+     "note": "Reservable enclosed shelter"
+    },
+    {
+     "name": "Bethany Enclosed Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Enclosed-Shelter-Reservation",
+     "note": "Reservable enclosed shelter in Bethany Park"
+    },
+    {
+     "name": "Van Dorn Enclosed Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Van-Dorn-Park/Van-Dorn-Enclosed-Shelter",
+     "note": "Reservable enclosed shelter in Van Dorn Park"
+    },
+    {
+     "name": "Roper Park open shelters",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roper-Park-West/Roper-Park-Open-Shelter-2",
+     "note": "Reservable open shelters 1 and 2"
+    },
+    {
+     "name": "Roberts Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Roberts-Park/Roberts-Park-Open-Shelter",
+     "note": "Reservable open shelter"
+    },
+    {
+     "name": "Mahoney Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Mahoney-Park/Mahoney-Park-Open-Shelter-2",
+     "note": "Reservable open shelter"
+    },
+    {
+     "name": "Havelock Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Havelock-Park/Havelock-Open-Shelter",
+     "note": "Reservable open shelter"
+    },
+    {
+     "name": "Peter Pan Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Peter-Pan-Park/Peter-Pan-Open-Shelter",
+     "note": "Reservable open shelter"
+    },
+    {
+     "name": "Seng Park Open Shelter (University Place)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Seng-Park-at-University-Place/Seng-Park-Open-Shelter",
+     "note": "Reservable open shelter"
+    },
+    {
+     "name": "Air Park Community Center and Williams Branch Library",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center",
+     "address": "4900 Mike Scholl Street, Lincoln 68524",
+     "note": "City rec center with rentable rooms; the city says it has six rentable rec centers, the other five not individually named here"
+    },
+    {
+     "name": "Lincoln Parks and Recreation recreation centers (five other rentable centers)",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers",
+     "note": "Page says six centers rent for parties and events; names not captured. A later pass should open the page"
+    },
+    {
+     "name": "Pioneers Park Nature Center",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/NatureCenter",
+     "note": "Auditorium promoted for parties, meetings, retreats"
+    },
+    {
+     "name": "Lincoln Children's Zoo",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincolnzoo.org/visit/rent-the-zoo.html",
+     "note": "Rents indoor and outdoor locations for private events"
+    },
+    {
+     "name": "Lincoln Children's Museum",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincolnchildrensmuseum.org/rent-the-museum/",
+     "note": "After-hours rental"
+    },
+    {
+     "name": "Sheldon Museum of Art",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://sheldonartmuseum.org/rentals/",
+     "note": "Great Hall for cocktail receptions to small ceremonies; no religious events"
+    },
+    {
+     "name": "University of Nebraska State Museum (Morrill Hall)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://museum.unl.edu/morrill/rent-museum",
+     "note": "Rental page exists"
+    },
+    {
+     "name": "Great Plains Art Museum (UNL)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://plains.unl.edu/about-us/facility-rental",
+     "note": "Facility rental page"
+    },
+    {
+     "name": "International Quilt Museum",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://internationalquiltmuseum.org/node/403",
+     "note": "Rents for weddings and receptions per search summary"
+    },
+    {
+     "name": "Nebraska History Museum",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://history.nebraska.gov/museum/plan-your-event",
+     "note": "Several rental spaces downtown"
+    },
+    {
+     "name": "Nebraska State Capitol",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://capitol.nebraska.gov/visit/weddings/",
+     "note": "Small ceremonies (25 or fewer) on rotunda balcony and wedding photography allowed; no private receptions seen"
+    },
+    {
+     "name": "Nebraska Unions (Great Plains Room, Centennial Room, UNL)",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://unions.unl.edu/wedding-reception-policy",
+     "note": "Ballroom wedding packages"
+    },
+    {
+     "name": "Wick Alumni Center and Nebraska Champions Club (UNL)",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/nebraska-champions-club-and-wick-alumni-center-lincoln-ne-559286",
+     "address": "1520 R Street, Lincoln",
+     "note": "Run by Nebraska Alumni Association; 2024 wedding brochure exists"
+    },
+    {
+     "name": "Nebraska Wesleyan University",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.uniquevenues.com/venue/nebraska-wesleyan-university/",
+     "address": "5000 St Paul Ave, Lincoln",
+     "note": "Listing says meetings and group events for outside groups; weddings not mentioned"
+    },
+    {
+     "name": "Sandhills Global Event Center (formerly Lancaster Event Center)",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/12889/lancaster-event-center/",
+     "address": "4100 North 84th Street, Lincoln, NE 68507",
+     "note": "County fairgrounds; renamed Dec 2023; wedding listing may use old name"
+    },
+    {
+     "name": "Pinnacle Bank Arena",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://pinnaclebankarena.com/assets/doc/Pinnacle-Bank-Arena-Rental-Space-Card-rev-2024.04.26-c983e48094.pdf",
+     "note": "City arena with rental space card for banquet layouts"
+    },
+    {
+     "name": "Lincoln City Libraries meeting rooms (Bennett Martin, Anderson, Gere)",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincolnlibraries.org/visit/meeting-rooms-and-study-rooms/",
+     "note": "Meeting rooms; library may bar fundraising, wedding use not confirmed"
+    },
+    {
+     "name": "Branched Oak State Recreation Area (rentable shelter)",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://digital.outdoornebraska.gov/i/1545147/83",
+     "note": "Older listing says a shelter can be rented; the area lies in northwest Lancaster County. Town assignment approximate"
+    },
+    {
+     "name": "Spring Creek Prairie Audubon Center",
+     "town": "Denton",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.audubon.org/spring-creek-prairie/visit/host-your-meeting-or-gathering",
+     "note": "Visitor center rented for weddings and gatherings, with covered patio and event lawn"
+    },
+    {
+     "name": "Hickman Community Center",
+     "town": "Hickman",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+     "address": "115 Locust Street, Hickman",
+     "note": "Has a wedding reception event package"
+    },
+    {
+     "name": "Firth Community Center",
+     "town": "Firth",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.firth.nebraska.gov/file_download/inline/1e8fb09c-b509-4ef6-8d4c-81f4c736a71c",
+     "note": "Village-rented hall; no alcohol per fee document"
+    },
+    {
+     "name": "Bennet Park shelter",
+     "town": "Bennet",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofbennet.com/bennet-park",
+     "address": "675 Elm Street, Bennet",
+     "note": "Covered picnic area with kitchen, reservable"
+    },
+    {
+     "name": "Waverly Community Foundation Community Center (Jaycee Park)",
+     "town": "Waverly",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citywaverly.com/vnews/display.v/SEC/Parks%20%26%20Recreation%7CParks%3E%3EJaycee%20Park",
+     "note": "Social hall holds 300 per search summary; picnic shelter at Jaycee Park"
+    },
+    {
+     "name": "City of Waverly Community Meeting Hall",
+     "town": "Waverly",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citywaverly.com/vnews/display.v/SEC/Parks%20&%20Recreation",
+     "address": "14130 Lancashire St., Waverly, NE 68462",
+     "note": "City meeting hall; rental terms not seen"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Fetched Lincoln Parks wedding, garden and enclosed-shelter pages; searched shelters, rec centers, museums, Capitol, UNL, Wesleyan, libraries, zoo, event center. City Venues list has 208 entries over 21 pages, only page 1 read, so parks and shelters are incomplete. SCC, Union College, Bryan, Lincoln Public Schools, Lincoln senior centers, Wyuka, Lincoln Botanical-type sites and Mueller Planetarium returned nothing.",
+     "found": 45
+    },
+    {
+     "town": "Waverly",
+     "how": "Searched Waverly Nebraska hall, park and shelter rental; found city meeting hall and Waverly Community Foundation center at Jaycee Park.",
+     "found": 2
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Covered by a combined small-town search; no results.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Combined small-town search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Combined small-town search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Combined small-town search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched individually; none seen in any result.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Searched in two combined village-hall and community-building queries; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Searched in a combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Searched in two combined queries; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually; none seen in any result.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Searched Spring Creek Prairie Audubon Center by name; found it. Village hall not found.",
+     "found": 1
+    },
+    {
+     "town": "Bennet",
+     "how": "Combined search and cityofbennet.com park result; found the park shelter.",
+     "found": 1
+    },
+    {
+     "town": "Roca",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched Hickman community center; found rental packages including a wedding reception package. Wagon Train SRA mentioned on a Hickman city page, not confirmed rentable.",
+     "found": 1
+    },
+    {
+     "town": "Hallam",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Combined village-hall query; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Found Firth Community Center fee documents in a combined search.",
+     "found": 1
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually; none seen in any result.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot and WeddingWire were read only through search result snippets, as instructed",
+    "Hotels, event listing pages on wedding-spot.com and cvent were seen only as search results, not opened",
+    "lincoln.ne.gov Venues listing (208 entries) was only readable one page at a time; just page 1 was read"
+   ],
+   "notes": "The census is incomplete in a few places. (1) The city of Lincoln Venues directory lists 208 facilities over 21 pages and only page 1 was read, so more park shelters, recreation centers and gardens exist than are listed here. (2) The six city recreation centers are known to rent, but only Air Park was named. (3) Small towns got combined searches, not one search per town, apart from Waverly, Denton, Hickman, Bennet and Firth. Village halls and fire halls in Malcolm, Raymond, Cheney, Roca, Princeton, Sprague, Martell, Hallam and Panama were not confirmed either way. (4) Pawnee, Wagon Train, Conestoga, Bluestem, Stagecoach and Olive Creek recreation areas were not confirmed as rentable; only Branched Oak had a listing noting a rentable shelter, and that source is old. (5) Southeast Community College, Union Adventist, Bryan and Lincoln Public Schools venues returned nothing. Several Lincoln entries group multiple sites. Tonight's markets_weddings 'yes' values come from city wedding pages, UNL policy pages and search summaries, not each venue's own page."
+  },
+  {
+   "key": "halls",
+   "candidates": [
+    {
+     "name": "Lincoln Firefighters' Reception Hall",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/lincoln-firefighter-s-reception-hall",
+     "address": "241 Victory Lane, Lincoln, NE",
+     "note": "Run with a firefighters union office; ceremonies and receptions listed in directories."
+    },
+    {
+     "name": "Knights of Columbus Hall (Fitzpatrick Banquet Hall)",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://archives.lincolndailynews.com/2013/Mar/13/News/today031213_KC.shtml",
+     "address": "217 Limit St, Lincoln, NE",
+     "note": "Source is from 2013. Described as rentable to the public. Current operation and the Fitzpatrick link unconfirmed."
+    },
+    {
+     "name": "Fraternal Order of Eagles, Lincoln",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://YellowPages.com/lincoln-ne/mip/lincoln-firefighters-reception-hall-1692678",
+     "address": "500 W Industrial Lake Dr, Lincoln, NE 68528",
+     "note": "Seen only as a directory listing. No rental information seen."
+    },
+    {
+     "name": "American Legion Post 3",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://startpage.mapquest.com/us/nebraska/american-legion-post-3-8420238",
+     "address": "123 S 84th St, Lincoln, NE",
+     "note": "Directory listing only. No rental information seen."
+    },
+    {
+     "name": "VFW Post 9875",
+     "town": "Waverly",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citywaverly.com/vimages/shared/vnews/stories/6266b1957f8e6/2026 4th of July events flier.pdf",
+     "address": "13820 Guildford St, Waverly, NE",
+     "note": "Address from a 2026 city event flier, which also lists a VFW Shelter. Hall rental unconfirmed. The flier is on the Waverly, Iowa-style citywaverly.com domain, so confirm it is the Nebraska post."
+    },
+    {
+     "name": "Scottish Rite Ballroom by Venue (Scottish Rite Masonic Center)",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-scottish-rite-ballroom-by-venue-lincoln-ne-2086550",
+     "note": "Historic Masonic center near the State Capitol with catering. Street address not seen."
+    },
+    {
+     "name": "Hillcrest Country Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/hillcrest-country-club-lincoln-ne-520984",
+     "note": "Ceremony and reception, per directories. Street address not seen."
+    },
+    {
+     "name": "Hidden Valley Golf Club (Valley Oak Room)",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-valley-oak-room-at-hidden-valley-golf-club-lincoln-ne-512056",
+     "note": "Banquet hall plus outdoor ceremony on the course, per a reviewer."
+    },
+    {
+     "name": "Wilderness Ridge Club & Resort",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/wilderness-ridge-country-club",
+     "address": "1800 Wilderness Woods Place, Lincoln, NE 68512",
+     "note": "Yellowstone Ballroom in the clubhouse."
+    },
+    {
+     "name": "Holmes Golf Course (city-run, banquet room)",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Holmes-Golf-Course",
+     "note": "City page directs event bookings to 402-441-8960. Street address not seen."
+    },
+    {
+     "name": "Crooked Creek Golf Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3",
+     "note": "Cvent venue listing with seating capacity shown. Wedding marketing not seen."
+    },
+    {
+     "name": "First Plymouth Congregational Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/first-plymouth-church-lincoln-ne-504767",
+     "address": "2000 D St, Lincoln, NE",
+     "note": "Sanctuary and a chapel, plus courtyard, per directory listings."
+    },
+    {
+     "name": "Cathedral of the Risen Christ",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://loverly.com/vendors/cathedral-of-the-risen-christ",
+     "note": "Listed in a wedding directory. Parish wedding policy not seen."
+    },
+    {
+     "name": "St. Mary's Catholic Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://downtownlincoln.org/go/st-marys-catholic-church",
+     "address": "1400 K St, Lincoln, NE",
+     "note": "Parish. Weddings limited to registered parishioners, per the directory."
+    },
+    {
+     "name": "Havelock Social Hall",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/lincoln-ne/havelock-social-hall-466383.html",
+     "address": "4538 N 62nd St, Lincoln, NE 68507",
+     "note": "Outside my slice, found incidentally. Listed on The Knot."
+    },
+    {
+     "name": "Courtside Banquet Hall",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/banquet-facility/courtside-banquet-hall/venue-393242b9-9675-4789-b6fe-16c8e61ece6c",
+     "address": "333 Speedway Circle, Lincoln, NE 68502",
+     "note": "Outside my slice, found incidentally. Suite number differs between sources."
+    },
+    {
+     "name": "Hickman Community Center",
+     "town": "Hickman",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CCommunity%20Center",
+     "address": "115 Locust Street, Hickman, NE",
+     "note": "Outside my slice, found incidentally. City page has a wedding reception package."
+    },
+    {
+     "name": "Seven Willows",
+     "town": "Hickman",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows",
+     "address": "7600 Panama Rd, Hickman, NE 68372",
+     "note": "Outside my slice, found incidentally."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Searched by hall type (VFW, Legion, Eagles, Elks, Moose, AMVETS, Knights of Columbus, Sokol, Liederkranz, Masonic and Shrine, union and fire halls), country clubs and golf, and churches. Results were mostly wedding directories. No Lincoln VFW, Elks, Moose, AMVETS, Sokol or Liederkranz hall found. Only a handful of the many Lincoln churches surfaced.",
+     "found": 15
+    },
+    {
+     "town": "Waverly",
+     "how": "One search for Legion, VFW, church or golf hall rentals. Found a VFW post address only. Church names seen in a city flier were not added.",
+     "found": 1
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched for hall, Legion and community hall wedding rentals. Found the city community center and Seven Willows, both outside my slice. No Legion found.",
+     "found": 2
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched individually. Covered only by the combined small-town query, which returned nothing.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched individually. A BBB halls category page for Davey appeared in results but was not opened.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Combined small-town query only (Raymond, Malcolm, Bennet, Firth, Cheney). Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Combined small-town query only. Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Combined small-town query only. Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Combined small-town query only. A BBB party facilities page for Bennet appeared in results but was not opened.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched individually. Roca Berry Farm was mentioned in a Hickman listing but not verified.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Combined small-town query only. Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot and WeddingWire were read from search results only, as instructed. No other site blocked me, and I did not open any page with WebFetch."
+   ],
+   "notes": "This pass was thin. It used about 16 standard searches and no page fetches. Only Lincoln, Waverly and Hickman were searched by name. The other 19 towns were not individually searched, so zeros there mean not covered, not confirmed empty. Lincoln fraternal halls (Legion, VFW, Eagles, Elks, Moose, AMVETS, K of C) are mostly directory listings with no confirmation they rent. Lincoln has many more churches than found. Also not searched: Lincoln Country Club, Firethorn and Pioneers, which returned nothing. Woodland Hills Golf Course is in Eagle, which is outside the town list. A follow-up pass should search each small town by name and open the fraternal and church websites."
+  },
+  {
+   "key": "commercial",
+   "candidates": [
+    {
+     "name": "Wilderness Ridge",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.allisongarrett.com/nebraska-wedding-reception-venues/",
+     "note": "Timber lodge-style venue named in Lincoln wedding roundups; address not seen."
+    },
+    {
+     "name": "Lincoln Station Great Hall",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.allisongarrett.com/nebraska-wedding-reception-venues/",
+     "note": "Historic train station in the Haymarket."
+    },
+    {
+     "name": "Delray 817",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.817venues.com/",
+     "website": "https://www.817venues.com/",
+     "note": "Haymarket industrial-historic venue."
+    },
+    {
+     "name": "The Talon Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "http://www.talonroom.com/",
+     "website": "http://www.talonroom.com/",
+     "note": "Downtown venue with wedding suite."
+    },
+    {
+     "name": "Venue 5 Twenty-Two",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.allisongarrett.com/nebraska-wedding-reception-venues/",
+     "note": "Named as a newer Lincoln venue in a roundup; address and site not seen."
+    },
+    {
+     "name": "Innisbrook (Lincoln event venue)",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.allisongarrett.com/nebraska-wedding-reception-venues/",
+     "note": "Named only in a roundup as a Lincoln venue that sells out peak Saturdays; details not verified."
+    },
+    {
+     "name": "Empire Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.allisongarrett.com/nebraska-wedding-reception-venues/",
+     "note": "Named in a Lincoln roundup; details not verified."
+    },
+    {
+     "name": "Ironhorse Event Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/lincoln-ne/ironhorse-private-event-room-663914.html",
+     "note": "Haymarket private event room."
+    },
+    {
+     "name": "Suite One Eleven",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.theknot.com/marketplace/suite-one-eleven-lincoln-ne-987624",
+     "note": "Listed on The Knot in Lincoln."
+    },
+    {
+     "name": "The Urban Farmhouse Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/lincoln-ne/the-urban-farmhouse-room-709401.html"
+    },
+    {
+     "name": "The Gala - Lincoln",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/the-gala-lincoln-lincoln/465d469f927c8b8a.html",
+     "note": "Reception hall and event center."
+    },
+    {
+     "name": "Park Centers Banquet Hall",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "address": "2608 Park Blvd, Lincoln, NE",
+     "evidence_url": "https://eventective.com/lincoln-ne/park-centers-banquet-hall-690455.html"
+    },
+    {
+     "name": "Courtside Banquet Hall",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/courtside-banquet-hall-lincoln-ne-537041",
+     "note": "Speedway Circle area per search summary."
+    },
+    {
+     "name": "Venue Restaurant & Lounge",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/",
+     "note": "Pioneer Woods Drive; listing may be old, verify operating."
+    },
+    {
+     "name": "Boiler Brewery Company / Boiler Grand Hall",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "address": "129 N 10th St, Lincoln, NE 68508",
+     "evidence_url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/"
+    },
+    {
+     "name": "HopCat Lincoln (private event room)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://hopcat.com/lincoln/private-events-lincoln",
+     "website": "https://hopcat.com/lincoln/private-events-lincoln",
+     "note": "Private event venue page; verify still open."
+    },
+    {
+     "name": "Lincoln Marriott Cornhusker Hotel",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "address": "333 S 13th St, Lincoln, NE 68508",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/"
+    },
+    {
+     "name": "Graduate Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/graduate-by-hilton-lincoln-lincoln-ne-2043068",
+     "note": "Haymarket, Ardis Room."
+    },
+    {
+     "name": "Embassy Suites by Hilton Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.hilton.com/en/hotels/lnkeses-embassy-suites-lincoln/events/"
+    },
+    {
+     "name": "Country Inn & Suites by Radisson, Lincoln North",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://engine.com/hotels/lincoln-ne/wedding",
+     "note": "Nebraska Ballroom."
+    },
+    {
+     "name": "Holiday Inn Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.ihg.com/holidayinn/hotels/us/en/lincoln/lnkpz/hoteldetail/events-facilities",
+     "note": "Nebraska Ballroom, divisible."
+    },
+    {
+     "name": "The Scarlet, Lincoln (Tribute Portfolio)",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/lnktx-the-scarlet-lincoln-a-tribute-portfolio-hotel/events"
+    },
+    {
+     "name": "Sleep Inn & Suites (north Lincoln)",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.choicehotels.com/nebraska/lincoln/sleep-inn-hotels/ne144/meetings-events"
+    },
+    {
+     "name": "Fairfield Inn & Suites Lincoln Southeast",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events",
+     "note": "Small 900 sq ft event room."
+    },
+    {
+     "name": "Quality Inn & Suites (Lincoln)",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.choicehotels.com/nebraska/lincoln/quality-inn-hotels/ne140/meetings-events",
+     "note": "Meeting room only seen."
+    },
+    {
+     "name": "Lincoln White House B&B",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/lincoln-white-house-bandb-lincoln-ne-2040117"
+    },
+    {
+     "name": "Rogers House Inn Bed & Breakfast",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "address": "2145 B St, Lincoln, NE",
+     "evidence_url": "https://eventective.com/lincoln-ne/rogers-house-inn-bed-breakfast-721918.html"
+    },
+    {
+     "name": "Westview B&B",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://visitnebraska.com/lincoln/westview-bb",
+     "note": "Five acres of yard for events per listing."
+    },
+    {
+     "name": "Martha's Bed and Breakfast",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.tripadvisor.com/Hotel_Review-d25175446",
+     "note": "1909 mansion, 9 bedrooms, advertised for gatherings."
+    },
+    {
+     "name": "Prairie Creek Inn",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincolntoday.co/?p=1385",
+     "note": "B&B in historic Leavitt House east of Lincoln; older article, verify operating."
+    },
+    {
+     "name": "Country Pines",
+     "town": "Lincoln",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/country-pines-lincoln-ne-417795",
+     "note": "80 acres about 10 minutes from downtown, vineyard."
+    },
+    {
+     "name": "James Arthur Vineyards",
+     "town": "Raymond",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.nvarstudios.com/blog/best-wedding-venues-lincoln-nebraska",
+     "note": "Named only in a roundup search summary; Raymond location is from background knowledge, address not seen; verify."
+    },
+    {
+     "name": "Roca Berry Farm",
+     "town": "Roca",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://rocaberryfarm.com/pages/weddings",
+     "website": "https://rocaberryfarm.com/pages/weddings"
+    },
+    {
+     "name": "Roca Ridge Events",
+     "town": "Roca",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/search/bennet-ne--wedding-venues",
+     "note": "Acreage with barn, deck and log home, about 4 miles south of Lincoln."
+    },
+    {
+     "name": "Seven Willows",
+     "town": "Hickman",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "address": "7600 Panama Rd, Hickman, NE 68372",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/seven-willows",
+     "website": "https://www.facebook.com/sevenwillowsvenue/"
+    },
+    {
+     "name": "Bosona Events",
+     "town": "Bennet",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://gracetrexel.com/5-new-wedding-venues-near-lincoln-nebraska/",
+     "note": "Newer family-owned venue, 15 minutes from Lincoln."
+    },
+    {
+     "name": "Northern Lights Venue",
+     "town": "Malcolm",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/malcolm-ne--wedding-venues--farms-barns-ranches",
+     "note": "Raw space listing on Zola; verify location and operating."
+    },
+    {
+     "name": "Waverly Community Foundation event space",
+     "town": "Waverly",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "11120 N 141st St, Waverly, NE 68462",
+     "evidence_url": "https://www.cvent.com/venues/waverly/special-event-venue/waverly-community-foundation/venue-8f20fb07-4378-45e6-b8c5-6685ede18227",
+     "note": "Belongs mostly to the public slice."
+    },
+    {
+     "name": "Lancaster Event Center",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/12889/lancaster-event-center/",
+     "note": "Fairgrounds complex with onsite catering; overlaps public slice."
+    },
+    {
+     "name": "Scottish Rite Ballroom",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/lincoln/",
+     "note": "Overlaps halls slice."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Searched wedding venues, hotel ballrooms, B&Bs, breweries/wineries, event halls, Peerspace, Airbnb/VRBO, and farms/acreages. Results came from directory snippets only; no sites were fetched.",
+     "found": 36
+    },
+    {
+     "town": "Waverly",
+     "how": "Two searches (event venues; hotel, brewery, winery, farm). Only a civic space turned up; WaConDa (Union) is outside Lancaster County.",
+     "found": 1
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched separately; no results surfaced in regional searches.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Combined search with Raymond and Malcolm; Zola pages exist but showed no named venue.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched separately; nothing surfaced in regional searches.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Combined searches; a Zola barn-search page exists but showed no named venue.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched separately; nothing surfaced.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Combined search; Zola listings surfaced Northern Lights Venue.",
+     "found": 1
+    },
+    {
+     "town": "Cheney",
+     "how": "Combined search with Hickman, Firth, Walton; nothing named.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Combined search and one targeted search; only a roundup mention of James Arthur Vineyards, unconfirmed.",
+     "found": 1
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched separately; nothing surfaced.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Combined search with Bennet, Hallam, Princeton; nothing named.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Combined search; Bosona Events surfaced via roundup.",
+     "found": 1
+    },
+    {
+     "town": "Roca",
+     "how": "Surfaced through farm and barn searches (Roca Berry Farm, Roca Ridge Events).",
+     "found": 2
+    },
+    {
+     "town": "Princeton",
+     "how": "Combined search; nothing named.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched separately; nothing surfaced.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched separately; nothing surfaced.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Combined search; Seven Willows found with address.",
+     "found": 1
+    },
+    {
+     "town": "Hallam",
+     "how": "Combined search with Bennet, Denton, Princeton; nothing named.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched separately; only appears as Seven Willows' road name (Panama Rd, Hickman).",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Combined search; nothing named.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched separately; nothing surfaced.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot and WeddingWire (read from search snippets only)",
+    "Zola, Eventective, Wedding-Spot and Cvent were not fetched, only read from search results"
+   ],
+   "notes": "All evidence comes from search-result snippets and directory pages, with no direct page fetches, so addresses are given only where a snippet showed them. Several small towns were searched only in combined queries, not one by one. Coverage is thin for Hipcamp, Airbnb and VRBO, where no event-friendly rural listings were verified by name. Hillside Events (barn and vineyard, location unknown), Hotels like Hilton Garden Inn and Hampton Inn, and Lincoln breweries such as Zipline and Cophill were not confirmed. Out-of-county places seen and left out: Junto Wine (Seward), Glacial Till (Palmyra), Ackerhurst Barn (Linwood), WaConDa (Union), Venue 1883 (Plattsmouth)."
+  },
+  {
+   "key": "rooms",
+   "candidates": [
+    {
+     "name": "Venue Restaurant & Lounge",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/",
+     "address": "4111 Pioneer Woods Drive, Lincoln, NE",
+     "note": "Five private dining rooms; listed on wedding directories"
+    },
+    {
+     "name": "Culinary Underground Private Event Room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://static0.punchbowl.com/vendors/ne-nebraska/lincoln/6785227/culinary-underground---private-event-room",
+     "address": "728 Q Street, Lincoln, NE",
+     "note": "Pitched for rehearsal dinners, birthdays, holiday parties"
+    },
+    {
+     "name": "Ironhorse Bar and Event Room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/ironhorse-bar-and-event-room",
+     "note": "Historic Haymarket; rehearsal dinners, receptions"
+    },
+    {
+     "name": "Vincenzo's private room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://opentable.ca/venue-lincoln",
+     "note": "Haymarket Italian restaurant with a private room, per a search summary; not verified on page"
+    },
+    {
+     "name": "The Oven Downtown / Scottish Rite Ballroom",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.partyslate.com/find-venues/near/nebraska-usa/types/restaurant",
+     "note": "Four private dining rooms plus the Scottish Rite Ballroom, per search summary; check the evidence page"
+    },
+    {
+     "name": "The Urban Farmhouse Room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-urban-farmhouse-room-lincoln-ne-2032007",
+     "address": "3900 Yankee Hill Road, Lincoln, NE",
+     "note": "Rehearsal dinner venue; seats about 48"
+    },
+    {
+     "name": "Misty's Steakhouse (Original, Havelock Ave)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/lincoln-ne/the-original-misty-s-restaurant-lounge-107556.html",
+     "note": "Banquet rooms; listings conflict between locations"
+    },
+    {
+     "name": "Misty's Steakhouse & Brewery (Haymarket)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/lincoln-ne/misty-s-steakhouse-brewery-54792.html",
+     "address": "200 North 11th Street, Lincoln, NE",
+     "note": "Private room for about 20, per listing"
+    },
+    {
+     "name": "Lazlo's Brewery & Grill (Haymarket)",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cvent.com/venues/lincoln/restaurant/lazlo-s-brewery-grill-historic-haymarket/venue-09938fc9-e11c-44a5-a28a-bc38e54882e7",
+     "address": "210 N 7th Street, Lincoln, NE",
+     "note": "Hickory Room and Empyrean Room; Carriage House for events"
+    },
+    {
+     "name": "HopCat Lincoln back room",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://hopcat.com/lincoln/private-events-lincoln",
+     "note": "Private event venue on food and beverage minimum"
+    },
+    {
+     "name": "Legends Patio Grill and Bar - Haymarket",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/lincoln-ne/legends-patio-grill-and-bar-haymarket-665615.html",
+     "address": "801 R Street, Lincoln, NE",
+     "note": "Party room option, listed for 80"
+    },
+    {
+     "name": "Tomahawks Axe Throwing Lincoln",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/lincoln-ne/tomahawks-axe-throwing-lincoln-746750.html",
+     "note": "Listed as a party venue on Eventective; confirm it is still open"
+    },
+    {
+     "name": "Screamers / Show Stoppers Family Dining events lounge",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/lincoln-ne/show-stoppers-family-dining-the-screamers-events-lounge-698048.html",
+     "note": "Family restaurant with events lounge; also on The Knot"
+    },
+    {
+     "name": "Apothecary Lofts & Ridnour Room",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/apothecary-lofts-and-ridnour-room-lincoln-ne-477862",
+     "address": "140 N. 8th Street, Lincoln, NE",
+     "note": "Haymarket lofts; any caterer"
+    },
+    {
+     "name": "Graduate Lincoln rooftop / penthouse",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/graduate-lincoln",
+     "address": "141 North 9th Street, Lincoln, NE",
+     "note": "Rooftop and penthouse spaces"
+    },
+    {
+     "name": "The Nook at Escape Lincoln",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/the-nook-at-escape-lincoln",
+     "note": "Raw space, bring own caterer; up to 100"
+    },
+    {
+     "name": "Delray 817",
+     "town": "Lincoln",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/delray-817-lincoln-ne-2054750",
+     "note": "1903 Haymarket warehouse venue; likely also in the commercial slice"
+    },
+    {
+     "name": "Rococo Theatre",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/7035/Rococo-Theatre",
+     "address": "140 N 13th St, Lincoln, NE",
+     "note": "1929 theatre; ceremony and reception"
+    },
+    {
+     "name": "Lied Center for Performing Arts",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://liedcenter.org/node/180",
+     "address": "301 N 12th St, Lincoln, NE",
+     "note": "Banquets, receptions, weddings page; Carson Theater, lobby, Steinhart Room"
+    },
+    {
+     "name": "Sheldon Museum of Art rentals",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://sheldonartmuseum.org/rentals/",
+     "note": "Private invitation-only events after hours; approved caterers"
+    },
+    {
+     "name": "Great Plains Art Museum (UNL)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "no",
+     "evidence_url": "https://plains.unl.edu/about-us/facility-rental",
+     "note": "Rental limited to University entities; likely not open to weddings"
+    },
+    {
+     "name": "Burkholder Project",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitnebraska.com/lincoln/burkholder-project",
+     "note": "Gallery and artist studios in the Haymarket; no rental evidence seen; address varies by source"
+    },
+    {
+     "name": "Husker Bowling Center (Nebraska East Union)",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://unions.unl.edu/private-parties-husker-bowling-center",
+     "note": "Exclusive-use private parties up to 40"
+    },
+    {
+     "name": "Round1 Bowling & Arcade",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://classcub.com/provider/round1-bowling-arcade-lincoln-ne",
+     "note": "Two private party and karaoke rooms per listing"
+    },
+    {
+     "name": "Bob & Willie's Wonderbowl",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/lincoln-ne/bob-willie-s-wonderbowl-lincoln-763201.html",
+     "address": "2901 S 84th St, Lincoln, NE",
+     "note": "Mini bowling, bar, catering; capacity listed 100"
+    },
+    {
+     "name": "Madsen's Bowling & Billiards / EJ's Lounge & Grill",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.poyst.com/business/madsens-bowling-billiards-and-ejs-lounge-grill",
+     "address": "4700 Dudley St, Lincoln, NE",
+     "note": "Lanes for private events per listing"
+    },
+    {
+     "name": "Parkway Lanes",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/entertainment-venue/parkway-lanes/venue-49374cbd-be7c-4695-8944-f3f383def8ec",
+     "note": "Cvent meeting-space listing"
+    },
+    {
+     "name": "Sun Valley Lanes",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/entertainment-venue/sun-valley-lanes/venue-7550f309-11dd-4888-9f89-ee2d27098e2c",
+     "note": "Cvent meeting-space listing"
+    },
+    {
+     "name": "Nebraska Champions Club and Wick Alumni Center",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/12799/nebraska-champions-club",
+     "address": "707 Stadium Drive, Lincoln, NE",
+     "note": "Stadium club event center, up to 350"
+    },
+    {
+     "name": "Memorial Stadium club lounges (Husker Special Events)",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.si.com/college/nebraska/football/nebraska-athletics-wants-to-rent-sports-facilities-to-public",
+     "note": "Report says stadium club lounges rent for weddings; the date of the report is unknown"
+    },
+    {
+     "name": "FUSE Coworking",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/corporate-office-space/fuse-coworking/venue-ededee60-ddfc-4918-99b9-f7fb7e40fbc9",
+     "address": "151 North 8th Street, Lincoln, NE",
+     "note": "Event spaces; Cvent mentions weddings"
+    },
+    {
+     "name": "Regus Lincoln meeting rooms and event space",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "no",
+     "evidence_url": "https://www.regus.com/en/us/nebraska/lincoln",
+     "note": "Business meeting rooms; not a wedding fit"
+    },
+    {
+     "name": "Boiler Brewery Company Boiler Grand Hall",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/",
+     "address": "129 North 10th Street, Lincoln, NE",
+     "note": "Up to 200"
+    },
+    {
+     "name": "Sideshow Spirits (upper loft event space)",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.opentable.com/r/sideshow-spirits-lincoln",
+     "address": "1630 P St, Lincoln, NE 68508",
+     "note": "Upper loft hosts private events per OpenTable"
+    },
+    {
+     "name": "Sideshow Speakeasy",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://downtownlincoln.org/go/sideshow-speakeasy",
+     "address": "151 N 8th St, Lincoln, NE",
+     "note": "Basement bar; private event use not confirmed"
+    },
+    {
+     "name": "Courtyard Lincoln Downtown/Haymarket",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://marriott.com/en-us/hotels/lnkcy-courtyard-lincoln-downtown-haymarket/events",
+     "note": "Full Scarlet Ballroom to 200; hotel, belongs to the commercial slice"
+    },
+    {
+     "name": "Deer Springs Winery",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitnebraska.com/lincoln/deer-springs-winery",
+     "note": "1870s farmhouse tasting room; one listing calls it a gathering spot"
+    },
+    {
+     "name": "Capitol View Winery & Vineyards",
+     "town": "Roca",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://greenbowtie.com/venues/nebraska/capitol-view-winery-vineyards-roca",
+     "address": "2361 Wittstruck Road, Roca, NE 68430",
+     "note": "Barn tasting room; one directory showed it closed, so confirm operating"
+    },
+    {
+     "name": "Roca Ridge Events",
+     "town": "Roca",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/roca-ridge-events",
+     "address": "5265 Prairie Sage Drive, Roca, NE 68430",
+     "note": "Found by chance; belongs to the commercial slice"
+    },
+    {
+     "name": "Hillside Events",
+     "town": "Denton",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/denton-ne/hillside-events-698416.html",
+     "address": "12400 W Denton Road, Denton, NE",
+     "note": "Barn with winery setting; the newest public record seen was 2019, so confirm operating"
+    },
+    {
+     "name": "Hickman Community Center",
+     "town": "Hickman",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services|Community%20Center",
+     "address": "115 Locust Street, Hickman, NE",
+     "note": "City rents it; wedding reception package. Belongs to the public slice"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Searched restaurants with private rooms, lofts and rooftops, theaters and galleries, bowling, breweries and distilleries, stadium clubs, coworking. Did not search by cuisine or neighborhood, so many restaurants and bars are probably missing.",
+     "found": 36
+    },
+    {
+     "town": "Waverly",
+     "how": "Searched for venues, restaurants and bars with party rooms. Results were directory pages listing Lincoln and out-of-area places. Dubliner Pub and Pines Country Club showed up in those lists but I did not confirm they are in Waverly. The Waverly Community Foundation Carriage House may be rentable; unconfirmed.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched by that name. The Urban Farmhouse Room is on Yankee Hill Road and is counted under Lincoln.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Searched with Firth, Cheney and Denton for bars, grills and halls. Only result was a wedding-venue search page naming Junto Wine, which is a Seward venue.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Searched with Malcolm, Firth and Denton. Nothing relevant came up.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Searched with Hickman and Bennet. Only out-of-town Eventective listings came up.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Searched by name. Hillside Events is the only lead.",
+     "found": 1
+    },
+    {
+     "town": "Bennet",
+     "how": "Searched with Hickman and Raymond. Only a BBB category page with no named venues came up.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Searched for Capitol View Winery and followed related results.",
+     "found": 2
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched with Raymond and Bennet. Found the city community center, which belongs to the public slice. No bars or restaurants with event rooms were found.",
+     "found": 1
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Searched with Malcolm, Cheney and Denton. Eventective lists halls near Firth, none confirmed in Firth itself.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually.",
+     "found": 0
+    }
+   ],
+   "notes": "Search was shallow: about 17 web searches, mostly through search-result summaries. No pages were fetched, so evidence URLs are search-result pages and addresses come from snippets. The Lincoln list is almost certainly incomplete for restaurants and bars. Small towns were mostly not searched by name, and the table says which. Item entries marked unknown have no wedding evidence seen. Several places (Delray 817, Roca Ridge Events, Hickman Community Center, Courtyard hotel, Hillside Events) belong to other slices and were found incidentally. Hillside Events and Capitol View Winery need an operating-status check. The Eventective, Cvent and OpenTable listings carry no dates. Blocked sites: none were fetched directly; The Knot and WeddingWire were read only from search results.",
+   "blocked": [
+    "The Knot (search results only)",
+    "WeddingWire (search results only)"
+   ]
+  },
+  {
+   "key": "gap-r1-1",
+   "candidates": [
+    {
+     "name": "Abraham Lincoln Unitarian Universalist Congregation",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/14454/abraham-lincoln-unitarian-universalist-congregation",
+     "note": "Wedding-Spot profile lists outside caterers allowed and music rules. This is the Unitarian church in Lincoln."
+    },
+    {
+     "name": "Rudge Memorial Chapel (Wyuka Cemetery)",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "3600 O St, Lincoln, NE 68510",
+     "website": "https://www.wyuka.com",
+     "evidence_url": "https://adventuresincemeteryhopping.com/2016/01/08/a-heavenly-rest-exploring-lincoln-nebraskas-wyuka-cemetery/",
+     "note": "A blog says funerals and occasional weddings are held there. Seats about 75. No current booking page seen."
+    },
+    {
+     "name": "St. Thomas Aquinas Church and Newman Center",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "320 N 16th St, Lincoln, NE 68508",
+     "evidence_url": "https://www.zola.com/wedding/connorandcaitlin2024/event",
+     "note": "Couples' pages show nuptial Masses. A 2015 Catholic News Agency article mentions a social hall with a dance floor."
+    },
+    {
+     "name": "Southwood Lutheran Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://account-media.s3.amazonaws.com/25361/uploaded/w/0e18628777_1729626266_wedding-planning-guide-oct-2024.pdf",
+     "note": "Wedding planning guide allows a rehearsal dinner or reception in the fellowship hall if free. Only ELCA pastors may officiate. Address not seen."
+    },
+    {
+     "name": "First Lutheran Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "1551 S 70th St, Lincoln, NE",
+     "website": "https://flclincoln.org",
+     "evidence_url": "https://flclincoln.org/wp-content/uploads/2024/06/Building-Use-Policy-REV-10_2023.pdf",
+     "note": "Building use policy rents the sanctuary, activity center and kitchen to for-profit groups. The church's news page also reports a wedding in the renovated sanctuary."
+    },
+    {
+     "name": "Christ United Methodist Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "4530 A St, Lincoln, NE",
+     "evidence_url": "https://form.jotform.com/221956410697160",
+     "note": "Building use form lists rooms, the Family Life Center and the sanctuary for rent. Weddings are booked through the church office."
+    },
+    {
+     "name": "Holy Trinity Episcopal Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "6001 A St, Lincoln, NE",
+     "evidence_url": "https://www.theknot.com/us/brooke-kreikemeier-and-parker-durham-aug-2026",
+     "note": "Seen only as a couple's ceremony site (Aug 22, 2026). No church policy page seen."
+    },
+    {
+     "name": "St. Paul United Methodist Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/st-pauls-united-methodist-church-lincoln/1b979a5d41f6b9f3.html",
+     "note": "WeddingWire listing with one 2008 review. Current wedding policy not seen."
+    },
+    {
+     "name": "Grace Chapel",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "address": "1345 S 16th St, Lincoln, NE",
+     "evidence_url": "https://www.theknot.com/us/joslyn-rathje-and-patrick-keegan-aug-2025/travel",
+     "note": "Seen as a ceremony site on a couple's page. Not confirmed as a church or whether it rents."
+    },
+    {
+     "name": "Congregation Tifereth Israel",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "address": "3219 Sheridan Blvd, Lincoln, NE",
+     "website": "tiferethisraellincoln.org",
+     "evidence_url": "https://www.myjewishlearning.com/article/lincoln/",
+     "note": "Conservative synagogue with a social hall that hosted a 2023 community seder. No rental page seen."
+    },
+    {
+     "name": "South Street Temple (Temple of Congregation B'nai Jeshurun)",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "address": "2061 S 20th St, Lincoln, NE",
+     "website": "https://southstreettemple.org",
+     "evidence_url": "https://preservelincoln.org/events/2024/8/12/southstreettemple",
+     "note": "Reform synagogue, building opened 1924. No rental information seen."
+    },
+    {
+     "name": "Good Shepherd Presbyterian Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "address": "8300 East Pointe Road, Lincoln, NE",
+     "evidence_url": "https://form.jotform.com/241625393360152",
+     "note": "Search summary said the church offers its facilities to community groups. The page was not opened and the evidence link is a guess, so verify."
+    },
+    {
+     "name": "Central Church of CMA",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.punchbowl.com/vendors/ne-nebraska/lincoln/c-church.amp?page=4",
+     "note": "Listed in a Punchbowl Lincoln church directory. No details seen."
+    },
+    {
+     "name": "St. James United Methodist Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.punchbowl.com/vendors/ne-nebraska/lincoln/c-church.amp?page=4",
+     "note": "Listed in a Punchbowl Lincoln church directory. No details seen."
+    },
+    {
+     "name": "Havelock Christian Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.punchbowl.com/vendors/ne-nebraska/lincoln/c-church.amp?page=4",
+     "note": "Listed in a Punchbowl Lincoln church directory. No details seen."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "12 web searches by church name and by 'weddings', 'facility use' and 'building use'. Found Wedding-Spot, Zola, Knot and WeddingWire listings, church building-use policies and a cemetery chapel. Westminster Presbyterian, St. Mark's on the Campus, Nebraska Wesleyan and other campus chapels returned nothing usable. The churches listed come from only a few searches, so many Lincoln congregations are still unsearched.",
+     "found": 15
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched individually in this pass.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched individually.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot and WeddingWire page fetches were not attempted; their listings were read from search results only",
+    "Wedding-Spot's Lincoln church and temple page returned no venue names in search results"
+   ],
+   "notes": "Thin pass. Only web searches were run and no church pages were fetched, so most evidence is search summaries and directory listings. The Good Shepherd Presbyterian evidence link is a guess and should be checked. The 21 small towns were not searched individually, so zero there means unsearched, not empty. Many Lincoln congregations (Catholic parishes other than St. Thomas Aquinas, evangelical and nondenominational churches, First United Methodist, Westminster Presbyterian, St. Mark's on the Campus) still need church-by-church searches."
+  },
+  {
+   "key": "gap-r1-2",
+   "candidates": [
+    {
+     "name": "Bennet American Legion Hall",
+     "town": "Bennet",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Aging-Partners/Staying-Involved/Senior-Centers/Bennet",
+     "address": "970 Monroe Street, Bennet, NE 68317",
+     "note": "Hosts the Bennet senior center; no rental page found, call the post to ask about private events."
+    },
+    {
+     "name": "Malcolm Village Hall",
+     "town": "Malcolm",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://malcolm.ne.gov/village-hall",
+     "address": "137 2nd St, Malcolm, NE 68402",
+     "note": "Village office building; page shows no rental info. A Use Permit Packet exists on malcolm.ne.gov. Whether the room is rentable is unconfirmed."
+    },
+    {
+     "name": "Shakers (Waverly)",
+     "town": "Waverly",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/waverly-ne/bars",
+     "address": "11900 Highway 6, Waverly, NE 68462",
+     "note": "Directory listing only (night club); not confirmed operating or renting space."
+    },
+    {
+     "name": "Trackside Bar (Waverly)",
+     "town": "Waverly",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/waverly-ne/bars",
+     "address": "13901 Guildford St Ste H, Waverly, NE 68462",
+     "note": "Directory listing only; not confirmed operating or renting space."
+    },
+    {
+     "name": "Davey Hall (village hall, WPA-era)",
+     "town": "Davey",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://en.wikipedia.com/wiki/Davey,_Nebraska",
+     "note": "Wikipedia mentions The Davey Hall built in the 1930s; current use and rentability not confirmed."
+    },
+    {
+     "name": "Raymond Village Hall",
+     "town": "Raymond",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citydirectory.us/village-raymond-nebraska.html",
+     "note": "Directory shows only a village office PO Box; no confirmed rentable hall."
+    },
+    {
+     "name": "Raymond United Methodist Church",
+     "town": "Raymond",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://topoquest.com/place-detail.php?id=1899082",
+     "note": "Mapping database entry only; status and hall unconfirmed."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Davey",
+     "how": "Searched 'Davey Nebraska community hall rent'; BBB halls page returned 403 and could not be opened; Eventective/Zola show only Lincoln-area venues.",
+     "found": 1
+    },
+    {
+     "town": "Raymond",
+     "how": "Two searches (hall/wedding, church/tavern/community hall); found only directory entries for village hall and a Methodist church.",
+     "found": 2
+    },
+    {
+     "town": "Agnew",
+     "how": "Combined search with Walton and Emerald; nothing specific returned.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Searched hall and Legion; fetched the village-hall page; no Legion rental page found.",
+     "found": 1
+    },
+    {
+     "town": "Emerald",
+     "how": "Combined search with Walton and Agnew; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Combined search with Martell, Kramer, Yankee Hill; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Searched by name; only Lincoln venues and aggregator listings returned.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Combined search; results were Lincoln venues on Yankee Hill Rd (Venue 5 Twenty-Two, Urban Farmhouse Room), both already found.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Searched hall/tavern/church; Hillside Events is the only Denton listing and is already found. Mickey's Tavern is in Springfield and Haven150 in Omaha, so both are out of county.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Searched village hall, church, bar; only aggregator results, no Sprague venue.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Combined search; only Lincoln venues returned.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Searched community hall rental; nothing in Hallam, only nearby Hickman and commercial listings.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Combined search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Searched hall/church/bar; results were about Cheyenne County and unrelated.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Eventective page lists Roca Ridge Events, Sesostris Shrine Center and Roca Berry Farm, all already found.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Searched village hall, church hall; nothing found. Village sells no alcohol per Wikipedia.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Searched hall/bar/church; only background pages.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Searched Legion, fire hall, community center; only the Firth Community Center (already found, 311 Nemaha) appeared. No Legion post in Firth found.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Searched hall and Legion; found the American Legion Hall at 970 Monroe St via a city senior center page. Bosona Events is already found.",
+     "found": 1
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched Legion hall; no Hickman Legion found. Only the Hickman Community Center (already found, 115 Locust St).",
+     "found": 0
+    },
+    {
+     "town": "Waverly",
+     "how": "Searched Dubliner Pub and Pines Country Club: Dubliner Pub is in Omaha and no Pines Country Club found in Waverly NE. Carriage House not confirmed; Community Foundation (11120 N 141st St) already found. Churches page not reachable. Found two bar listings.",
+     "found": 2
+    }
+   ],
+   "blocked": [
+    "BBB (prod.bbb.org) returned 403 on the Davey halls page",
+    "The Knot and WeddingWire were not fetched",
+    "citywaverly.com churches page content not returned"
+   ],
+   "notes": "Search was thin. Most small towns returned only aggregator pages. Dubliner Pub is in Omaha, not Waverly. Mickey's Tavern and Event Center is in Springfield and Haven150 in Omaha, both outside Lancaster County. Candidates are unverified leads; none was confirmed as renting space."
+  },
+  {
+   "key": "gap-r1-3",
+   "candidates": [
+    {
+     "name": "Antelope Park Open Shelter #2",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations",
+     "note": "On city open shelter reservation list; $60 per 3 hours or $120 per day per search snippet"
+    },
+    {
+     "name": "Bethany Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations",
+     "note": "Separate from Bethany Enclosed Shelter already found"
+    },
+    {
+     "name": "Cooper Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations"
+    },
+    {
+     "name": "Henry Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations"
+    },
+    {
+     "name": "Holmes Lake Park Open Shelters #1 and #3",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations",
+     "note": "Two open shelters at Holmes Lake; park itself already found as a wedding location"
+    },
+    {
+     "name": "Tierra Park Open Shelter",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Open-Shelter-Reservations"
+    },
+    {
+     "name": "Antelope Park Group Picnic Area #3",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Group-Picnic-Table-Area-Reservations",
+     "note": "Reservable group picnic table area, no shelter building"
+    },
+    {
+     "name": "Holmes Lake Park Group Picnic Area #2",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Group-Picnic-Table-Area-Reservations",
+     "note": "Reservable group picnic table area"
+    },
+    {
+     "name": "Peter Pan Park Group Picnic Area",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Group-Picnic-Table-Area-Reservations",
+     "note": "Reservable group picnic table area; open shelter already found"
+    },
+    {
+     "name": "Union Plaza Amphitheater",
+     "town": "Lincoln",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Union-Plaza/Union-Plaza-Amphitheater",
+     "address": "250 N 21st St, Lincoln, NE 68503",
+     "note": "City page lists wedding rental; reserved in person via Parks and Recreation, 402-441-7847 option 0"
+    },
+    {
+     "name": "Pawnee State Recreation Area (rentable shelter)",
+     "town": "Emerald",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://outdoornebraska.gov/location/pawnee/",
+     "note": "Search snippet of the Game and Parks page says two shelters, one rentable, reserve by calling 402-796-2362. The page itself returned 403 to me, so I saw only the snippet. Lake is near Emerald, west of Lincoln."
+    },
+    {
+     "name": "Wagon Train State Recreation Area (picnic shelter)",
+     "town": "Hickman",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.hickman.ne.gov/vnews/display.v/SEC/Parks%20%26%20Recreation%7CState%20Recreation%Areas",
+     "note": "Hickman city page (seen in search result) says one picnic shelter; reservability not confirmed. About 2.5 miles east of Hickman per the city page."
+    },
+    {
+     "name": "Conestoga State Recreation Area (picnic shelters)",
+     "town": "Denton",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://local.aarp.org/place/conestoga-state-recreation-area-denton-ne.html",
+     "note": "Aggregator lists two shelters; one reviewer says no reservations. Reservability unconfirmed."
+    },
+    {
+     "name": "Olive Creek State Recreation Area (group picnic shelter)",
+     "town": "Kramer",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://corpslakes.erdc.dren.mil/visitors/projects.cfm?Id=G660010",
+     "note": "Corps listing shows a group picnic shelter (dated 2012); located south of Kramer. Reservability unconfirmed."
+    },
+    {
+     "name": "Firth Village Park shelters",
+     "town": "Firth",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.firth.nebraska.gov/resources/park.html",
+     "note": "Two shelters with grills, first-come first-served, must be present to hold; not reservable per the page"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Pulled City Venues page 1 (10 of 208); paging blocked, so read the city's open shelter, enclosed shelter, group picnic, reservations and wedding pages and the Union Plaza page instead",
+     "found": 10
+    },
+    {
+     "town": "Waverly",
+     "how": "Covered by the town-list search; nothing new beyond already-found entries",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Named in town-list searches; no results",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Named in a combined town search; no results",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Searched Pawnee SRA, which lies near Emerald",
+     "found": 1
+    },
+    {
+     "town": "Walton",
+     "how": "Named in a combined town search; no results",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched separately",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Named in a combined shelter search; no results",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Combined search returned only Cheney State Park in Kansas, which is not this town",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Named in a combined shelter search; no results",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched separately",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Searched Conestoga SRA, which sits at Denton",
+     "found": 1
+    },
+    {
+     "town": "Bennet",
+     "how": "Search found the Bennet park shelter page (cityofbennet.com/bennet-park), already in the found list",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched separately",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched separately",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched separately",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Named in a combined town search; no results",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched Hickman city page and Wagon Train and Stagecoach SRAs",
+     "found": 1
+    },
+    {
+     "town": "Hallam",
+     "how": "Named in a combined shelter search and via Olive Creek searches; no separate result",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Named in a combined town search; no results",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Found the village park page",
+     "found": 1
+    },
+    {
+     "town": "Kramer",
+     "how": "Searched Olive Creek SRA, south of Kramer",
+     "found": 1
+    }
+   ],
+   "blocked": [
+    "lincoln.ne.gov City Venues pages 2 to 21: the list pages through a form postback that returned page 1 every time, and a browser-like request got 403, so I never read pages 2 to 21",
+    "outdoornebraska.gov location pages and the 2025 Camping Rates Grid PDF: 403",
+    "app.lincoln.ne.gov facility search: 403",
+    "Zola, The Knot and WeddingWire were not fetched"
+   ],
+   "notes": "The main task was not completed: pages 2 to 21 of the City Venues list could not be read, so the 208-entry list is mostly unchecked. I covered the parks side from the city's open shelter, enclosed shelter, group picnic, reservations and wedding pages instead. The open shelter page lists 16 shelters. Antelope Open #2, Bethany Open, Cooper, Henry, Holmes #1 and #3, and Tierra were new. The rest were already found. Schroder Park shelter is not reservable per its page, so it is left out. Mendoza and Havelock open shelters appeared only in a search summary. Pinewood Bowl is left out because the city says it does not rent Pioneers Park sites like the Columns or Pinewood Bowl; Cvent lists it for ticketed events. Stagecoach and Bluestem SRAs: no shelter evidence found. Killdeer appears only as a state wildlife management area per TopoQuest, with no recreation or shelter information. Maxwell Arboretum and Prairie Pines: searches found nothing, so neither is a candidate. Yankee Hill, Agnew, Roca, Princeton and Sprague were not searched on their own. The Wagon Train evidence URL was typed from a search-result link and has a possible typo (the final path segment); the working form in results was .../SEC/Parks%20%26%20Recreation%7CState%20Recreation%20Areas."
+  },
+  {
+   "key": "gap-r1-4",
+   "candidates": [
+    {
+     "name": "Zipline Tap & Grill (Fiddlesticks lounge)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.toasttab.com/local/order/zipline-tap-grill-575-fallbrook-blvd-ste-109",
+     "address": "575 Fallbrook Blvd, Suite 109, Lincoln, NE 68521",
+     "note": "Still open per June 2026 WOWT report. An OpenTable listing says the Fiddlesticks lounge is bookable for large groups Mon to Thu. The brewery and taproom closed, so the reviewer's Zipline conference room is probably gone."
+    },
+    {
+     "name": "Kinkaider Brewing Co. (Lincoln)",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://phoenix.aws.mapquest.com/us/nebraska/kinkaider-brewing-388355178",
+     "note": "A Lincoln guide says event reservations can be made in a small private room or the taproom, outside food allowed. Haymarket location; one directory showed it closed, so confirm it is open."
+    },
+    {
+     "name": "White Elm Brewing Company",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.brewbound.com/breweries/white-elm-brewing-co",
+     "address": "720 Van Dorn St, Lincoln, NE 68502",
+     "note": "Taproom exists; a travel guide describes event space with bands. No event or rental page found, so the reviewer's event-space claim is unconfirmed by me. An old MapQuest entry at 2717 S 8th St is marked closed."
+    },
+    {
+     "name": "Empyrean Brewing Company",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.brewbound.com/breweries/empyrean_brewing_co",
+     "address": "729 Q St, Lincoln, NE",
+     "note": "Haymarket taproom. No private room or event rental seen; listed only so a later pass can ask."
+    },
+    {
+     "name": "Saro Cider",
+     "town": "Lincoln",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitnebraska.com/lincoln/saro-cider",
+     "address": "18th and N Streets, Lincoln, NE",
+     "note": "Cidery and tasting room. No rental details seen."
+    },
+    {
+     "name": "JTK Cuisine & Cocktails (Vintage Room)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.opentable.com/jtk-cuisine-and-cocktails",
+     "address": "201 N 7th St, Lincoln, NE 68508",
+     "note": "Private Vintage Room for up to 30; back room or whole restaurant for larger groups. Haymarket. Phone (402) 435-0161 per listing."
+    },
+    {
+     "name": "Fleetwood Haymarket (The Vault)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.exploretock.com/fleetwood/experience/347518/the-vault-private-dining",
+     "address": "801 O Street Suite 100, Lincoln, NE 68508",
+     "note": "The Vault is a 2 to 4 person private table. A MapQuest listing showed the restaurant closed, so operating status is unverified."
+    },
+    {
+     "name": "Aragon Tavern",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.exploretock.com/aragon-tavern-lincoln/private-dining",
+     "note": "Tock private dining page; groups over 8 are asked to email for events. Downtown. Address not seen."
+    },
+    {
+     "name": "Fireworks Restaurant",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.org/blog/post/great-group-eats/",
+     "note": "South Lincoln wood-fired restaurant; Lincoln visitors bureau says private dining areas are available. Address not seen."
+    },
+    {
+     "name": "Hiro 88",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://opentable.ca/features/best-restaurants-for-groups-lincoln-ne",
+     "note": "Pan-Asian and sushi on Canopy Street in the Haymarket; OpenTable group listing mentions a private room seating 25, but the text was interleaved with other restaurants, so verify."
+    },
+    {
+     "name": "Blue Sushi Sake Grill (Lincoln)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://opentable.ca/venue-lincoln",
+     "note": "Haymarket sushi restaurant. Listing text about private rooms was ambiguous and may belong to Venue Restaurant & Lounge, so verify."
+    },
+    {
+     "name": "Old Chicago Pizza & Taproom (SouthPointe)",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/nl-NL/lincoln/restaurant/old-chicago-southpointe/venue-58fc2a9d-4489-4233-a94a-3cfc98930941",
+     "note": "Has a Cvent venue listing, which suggests meeting or event rooms. SouthPointe Pavilions, Pine Lake Road. Room details not seen."
+    },
+    {
+     "name": "The Bourbon Theatre",
+     "town": "Lincoln",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.viberate.com/venue/bourbon-theatre/",
+     "address": "1415 O Street, Lincoln, NE 68508",
+     "note": "Music venue with a Private Rentals label on one listing; two bars and dance floor. No official rental page seen."
+    },
+    {
+     "name": "WarHorse Casino Lincoln",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/hotel/warhorse-casino-and-hotel/venue-490b5ed2-9a50-48e3-9083-a5c369bde435",
+     "address": "7055 S 1st Street, Lincoln, NE 68512",
+     "note": "Cvent lists a hotel with 196 rooms and one meeting room. A planned event center was reported; whether it opened is unconfirmed."
+    },
+    {
+     "name": "Trackside Bar & Grill",
+     "town": "Waverly",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/waverly-ne/bars",
+     "address": "13901 Guildford St, Waverly, NE",
+     "note": "Bar and grill listed in Waverly. No sign of a banquet room; included so a later pass can ask."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Searched breweries (Zipline, White Elm, Cosmic Eye, Kinkaider, Empyrean), cideries and distilleries, Haymarket restaurants with private rooms, cuisine searches, SouthPointe and neighborhood searches, music venues, WarHorse. Did not get through every neighborhood (Havelock, University Place, College View, airport area) or an official site for most places.",
+     "found": 15
+    },
+    {
+     "town": "Waverly",
+     "how": "Searched bars, restaurants and banquet rooms; found one bar and grill, plus venues already on the list.",
+     "found": 1
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Covered only by general Lancaster County searches, no place-specific results.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Covered only by general searches; the only hit was The Urban Farmhouse Room, already found.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Combined small-town bar and hall search; nothing returned.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Combined small-town bar and hall search; nothing returned.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Combined small-town bar and hall search; nothing returned beyond James Arthur Vineyards, already found.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Combined small-town bar and hall search; nothing returned.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Covered only by general searches; Bennet Park shelter is already found.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Covered only by general searches; Roca venues are already found.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched halls and bars; only the Hickman Community Center turned up, already found.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Combined small-town search; only Firth Community Center, already found.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Covered only by general searches, no results.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The Knot and WeddingWire not fetched, search results only",
+    "Official venue sites were not fetched; most evidence is from OpenTable, Cvent, MapQuest and directory listings"
+   ],
+   "notes": "Cosmic Eye Brewing is closed per a June 2026 WOWT report, so I left it out. Zipline's brewery and taproom closed June 2026; only Zipline Tap & Grill remains, so the reviewer's Zipline conference room is probably gone. White Elm's event space is unconfirmed by me. Dubliner Pub and The Blackstone Meatball surfaced without a stated city, so I left them out. Search depth was limited: Havelock, University Place, College View, North Lincoln and the airport area were not searched individually, and no cuisine-by-cuisine sweep was completed. Lincoln likely holds more."
+  },
+  {
+   "key": "gap-r1-5",
+   "candidates": [
+    {
+     "name": "Firethorn Golf Club",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "address": "9301 Firethorn Lane, Lincoln, NE 68520",
+     "evidence_url": "https://www.cvent.com/venues/en-US/lincoln/special-event-venue/firethorn-golf-club/venue-e55d55ec-281c-40e2-84e8-2cf5cc15e455?p=4",
+     "note": "Private club. Cvent lists it as a special event venue with one meeting room; capacity blank. Wedding hosting not confirmed."
+    },
+    {
+     "name": "HiMark Golf Course",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "address": "4944 South 89th Street, Lincoln, NE 68526",
+     "evidence_url": "https://www.cvent.com/venues/lincoln/golf-course/himark-golf-course/venue-78ef3b83-5214-46e2-9619-d4366b1cdd53",
+     "note": "Cvent listing shows private space, dance floor, alcohol allowed; capacity blank."
+    },
+    {
+     "name": "Highlands Golf Course (city-run clubhouse)",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Highlands-Golf-Course",
+     "note": "City page lists a clubhouse fee for weddings and formals, seating for 75 with full bar and catering, and a back room by the hour. Address not seen."
+    },
+    {
+     "name": "Nebraska Innovation Campus Conference Center",
+     "town": "Lincoln",
+     "category": "college",
+     "markets_weddings": "unknown",
+     "website": "https://innovate.unl.edu/nic-conference-center",
+     "evidence_url": "https://innovate.unl.edu/nic-conference-center",
+     "note": "Managed by the Nebraska Alumni Association, bookings (402) 472-4202; auditorium seats up to 400. Wedding policy not seen."
+    },
+    {
+     "name": "Malone Community Center",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "2032 U Street, Lincoln, NE 68503",
+     "evidence_url": "https://search.ne211.org/search/e1df9e82-3b22-5677-a42f-39fb974a85f6",
+     "note": "NE211 lists address and phone (402) 474-1110. A May 2026 report says a new Clyde Malone Community Center opened; may be the same or a replacement building. Rental not confirmed."
+    },
+    {
+     "name": "Lincoln Elks Lodge No. 80",
+     "town": "Lincoln",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "address": "5910 S 58th St, Lincoln, NE 68516",
+     "website": "elks80.org",
+     "evidence_url": "https://startpage.mapquest.com/us/nebraska/elks-lincoln-lodge-no-80-8427711",
+     "note": "Directory listing only; MapQuest showed status Closed, possibly stale. Hall rental and current operation unconfirmed. Phone 402-421-6363 per directory."
+    },
+    {
+     "name": "Lincoln Commercial Club",
+     "town": "Lincoln",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/lincoln-commercial-club",
+     "note": "Zola wedding venue listing; capacity of 175 seated per a search snippet. Address not seen."
+    },
+    {
+     "name": "The Nebraska Club",
+     "town": "Lincoln",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/the-nebraska-club-lincoln/025f2897533815fd.html",
+     "note": "WeddingWire listing seen in search results only. Address not seen. Operating status not confirmed."
+    },
+    {
+     "name": "American Historical Society of Germans from Russia (headquarters)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "address": "631 D Street, Lincoln, NE 68502",
+     "website": "https://ahsgr.org",
+     "evidence_url": "https://nebraskapassport.com/lincoln/american-historical-society-germans-russia",
+     "note": "Museum and headquarters. Space rental not seen."
+    },
+    {
+     "name": "Lincoln Indian Center",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "1100 Military Road, Lincoln, NE",
+     "evidence_url": "https://www.klkntv.com/indian-center-hopes-to-bring-back-pow-wow/",
+     "note": "Hosts annual powwow on its grounds; arena renovation underway. Hall rental not seen."
+    },
+    {
+     "name": "Asian Community and Cultural Center",
+     "town": "Lincoln",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "144 N. 44th St., Suite A, Lincoln, NE",
+     "evidence_url": "https://www.healthylincoln.org/partners/partnerhighlight/april-2026---asian-community-and-cultural-center.html",
+     "note": "Office location; large events are held at Sandhills Global Event Center. No rental of its own seen."
+    },
+    {
+     "name": "Thomas P. Kennard House (Nebraska Statehood Memorial)",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "address": "1627 H Street, Lincoln, NE",
+     "evidence_url": "https://history.nebraska.gov/thomas-p-kennard-state-historic-site/",
+     "note": "NSHS says it is not currently available for tours. Event use not seen; likely not a venue."
+    },
+    {
+     "name": "Jim Ager Golf Course",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "address": "3761 Normal Blvd, Lincoln, NE",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Jim-Ager-Golf-Course",
+     "note": "City 9-hole par 3 course. No clubhouse rental info seen."
+    },
+    {
+     "name": "Mahoney Golf Course",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Mahoney-Golf-Course",
+     "note": "City course with snack bar; no rental info seen."
+    },
+    {
+     "name": "Pioneers Golf Course",
+     "town": "Lincoln",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Pioneers-Golf-Course",
+     "note": "City course; no rental info seen."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Searched Firethorn, HiMark, each city golf course, Elks, Moose, Liederkranz, Sokol, AMVETS, Germans from Russia, Malone, ACCC, Indian Center, Kennard and Ferguson houses, NIC, Masonic/Eagles/clubs. Found only a few real halls; no Lincoln Moose, Liederkranz, Sokol or AMVETS hall found (AMVETS Post 71 appears only in a 2005 item).",
+     "found": 15
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched separately in this slice; no club or lodge found.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "One combined search for Raymond, Malcolm, Hallam, Denton halls returned nothing for these towns.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Combined hall search; only a Wisconsin Raymond came up.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Combined hall search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Combined hall search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched separately.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched separately.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "Eventective, Peerspace, WeddingWire and The Knot appeared only as search results; no pages were fetched"
+   ],
+   "notes": "Only web searches were run, no page fetches. Small towns other than Raymond, Malcolm, Hallam and Denton were not searched individually, so the zeros there mean not searched, not confirmed empty. Lincoln Elks Lodge status is uncertain. I did not verify a Ferguson House (700 S. 16th St) as operating; a 1991 report says the state took it back, and no event use was seen. A Lincoln Moose lodge was mentioned only in an unsourced overview. The Lincoln Veterans Memorial Hall result was in California. Tangier Shrine is in Omaha."
+  },
+  {
+   "key": "gap-r2-1",
+   "candidates": [
+    {
+     "name": "Sacred Heart Catholic Church (parish hall)",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://sh-lincoln.solutiosoftware.com/about-us/hall-rental",
+     "address": "3128 S Street, Lincoln, NE 68503",
+     "website": "https://sh-lincoln.solutiosoftware.com",
+     "note": "Parish hall rental page: $150 to $200 for 6 hours, kitchen extra, alcohol with written permission, 4 weeks paperwork. Page does not name weddings. A search snippet said rentals may be limited to parishioners and diocesan groups; not confirmed."
+    },
+    {
+     "name": "St. Peter Catholic Church (Lincoln)",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://stpeter-lincoln.solutiosoftware.com/images/stories/documents/Wedding Policies - Updated June 2026.pdf",
+     "note": "Has a wedding policies PDF updated June 2026 (seen only as a search result, not opened). Address not seen. Do not confuse with the St. Peter hall in Hartington NE."
+    },
+    {
+     "name": "Linh Quang Buddhist Center",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://en.wikipedia.org/wiki/Linh_Quang_Buddhist_Center",
+     "address": "3175 W Pleasant Hill Rd, Lincoln, NE 68523",
+     "note": "Vietnamese Buddhist temple west of Lincoln near Denton; Wikipedia says open to the public as of 2026. No rental or event info seen."
+    },
+    {
+     "name": "Islamic Foundation of Lincoln",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.zabihah.com/mosques/133eef44-776a-11ef-95ae-6045bdeb9f57/islamic-foundation-of-lincoln-lincoln-ne",
+     "address": "3636 N 1st St, Lincoln, NE 68521",
+     "note": "Mosque per directory listings; one MapQuest listing showed Closed, and a Nebraska Public Media story says the Sunni community outgrew its mosque. Operating status and event rentals unverified."
+    },
+    {
+     "name": "Lincoln Zen Center",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://americanbuddhism.pages.wm.edu/?p=5509",
+     "note": "Listed in a Buddhism directory; address, current operation and rentals not seen."
+    },
+    {
+     "name": "St. Mark's on the Campus Episcopal Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://acrew.unl.edu/st-marks-campus",
+     "note": "Episcopal parish at UNL; search returned no wedding or facility-use page."
+    },
+    {
+     "name": "St. Mark's United Methodist Church (Pioneers Blvd)",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.usachurches.org/church/st-marks-united-methodist-church.htm",
+     "address": "8550 Pioneers Boulevard, Lincoln, NE",
+     "note": "Directory listing only; no wedding info seen."
+    },
+    {
+     "name": "Lincoln Berean Church",
+     "town": "Lincoln",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://concerts.consequence.net/venues/lincoln-berean-church--2",
+     "note": "Weak evidence: a venue-directory page with a phone number. No reception hall described."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Ran about 12 searches and fetches: church wedding/fellowship hall rentals, Catholic parish halls, Lutheran policies, non-Muslim/Hindu/Buddhist sites, immigrant community halls, Westminster Presbyterian, St. Mark's. The web search budget ran out before denominational directories (Baptist, Covenant, Adventist, Orthodox, Missouri Synod) could be searched.",
+     "found": 8
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Only seen via Linh Quang Buddhist Center described as near Denton; not searched by town.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched for churches; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched for churches; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "The shared WebSearch budget (200 per turn) ran out partway through this slice, so most denominational and small-town searches were never run.",
+    "WebFetch of stmarkumc.org returned an Atlanta church, not Lincoln.",
+    "westpca.com is Westminster Presbyterian in Lancaster PA, not Lincoln NE; no Lincoln Westminster page was found."
+   ],
+   "notes": "This pass is incomplete. Eight new candidates, all in Lincoln, and no small-town results. Still unsearched: Baptist, Covenant, Christian Reformed, Adventist (College View), Orthodox, Hindu, gurdwara, mosques other than the Islamic Foundation, Karen, Yazidi, Sudanese and Hispanic congregations, and large nondenominational churches. First Lutheran has a building use policy PDF at flclincoln.org/wp-content/uploads/2024/06/Building-Use-Policy-REV-10_2023.pdf. Southwood Lutheran has a 2025 wedding planning guide; its fellowship hall can host receptions if free. Christ United Methodist (already listed) routes weddings to the church office at (402) 489-9618."
+  },
+  {
+   "key": "gap-r2-2",
+   "candidates": [
+    {
+     "name": "Waverly Fire/Rescue station",
+     "town": "Waverly",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citywaverly.com/vnews/display.v/SEC/Fire/Rescue",
+     "address": "10530 N 141st St, Waverly, NE 68462",
+     "note": "Volunteer department. A city announcement showed a public event held at the station in July 2025. Rental not confirmed."
+    },
+    {
+     "name": "Waverly First United Methodist Church",
+     "town": "Waverly",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://umc.org/find-a-church/church/71868",
+     "address": "14410 Folkestone St, Waverly, NE",
+     "note": "Hall rental not checked."
+    },
+    {
+     "name": "Peace Lutheran Church (Waverly)",
+     "town": "Waverly",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://locator.lcms.org/church/C/956498",
+     "address": "9831 N 145th St, Waverly, NE 68462",
+     "note": "LCMS locator listing. Hall rental not checked."
+    },
+    {
+     "name": "Knights of the Holy Eucharist (Anglican Catholic congregation)",
+     "town": "Waverly",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.faithstreet.com/church/knights-of-the-holy-eucharist-waverly-ne",
+     "note": "Directory listing only. Address and current operation not confirmed."
+    },
+    {
+     "name": "Hickman Rural Fire & Rescue station",
+     "town": "Hickman",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.hickman.ne.gov/vnews/display.v/SEC/City%20Services%7CFire",
+     "address": "401 W. 7th St, Hickman, NE",
+     "note": "Rental not confirmed. The city's rental pages cover the separate Community Center (already found)."
+    },
+    {
+     "name": "Hickman Presbyterian Church",
+     "town": "Hickman",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://ebiblestories.com/church/listing_247067.shtml",
+     "address": "300 3rd St, Hickman, NE",
+     "website": "hickmanpresbyterian.org",
+     "note": "Address and website from a directory listing, not checked on the church site."
+    },
+    {
+     "name": "Shepherd of the Hills Lutheran Church (ELCA)",
+     "town": "Hickman",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.devout.org/churches/ne/hickman/shepherd-of-the-hills-church",
+     "address": "6901 Panama Rd, Hickman, NE",
+     "note": "Also runs a food pantry per a 211 listing."
+    },
+    {
+     "name": "Saint James Catholic Church (Hickman)",
+     "town": "Hickman",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://churcheslist.com/city/ne/hickman",
+     "note": "Directory mention only. Address not seen."
+    },
+    {
+     "name": "Martell United Methodist Church",
+     "town": "Martell",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.faithstreet.com/martell-ne/denominations/methodist-umc",
+     "note": "Directory listing. Address not seen."
+    },
+    {
+     "name": "Southwest Alliance Church (Martell)",
+     "town": "Martell",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.punchbowl.com/vendors/ne-nebraska/martell/c-church.amp",
+     "note": "Directory listing only. Address and current operation not confirmed."
+    },
+    {
+     "name": "Bennet Fire and Rescue (Bennet Rural Fire District fire barn)",
+     "town": "Bennet",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofbennet.com/fire-department",
+     "address": "480 Fir St, Bennet, NE",
+     "note": "Pancake feed fundraiser held by the department. Hall rental not confirmed."
+    },
+    {
+     "name": "Malcolm Volunteer Fire and Rescue",
+     "town": "Malcolm",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf",
+     "address": "150 W 2nd St, Malcolm, NE",
+     "note": "Address came from a search listing. Village board minutes (Dec 2025, Jan 2026) show a new fire station being built, so the address may change."
+    },
+    {
+     "name": "Northwest Community Church (Malcolm)",
+     "town": "Malcolm",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf",
+     "note": "Named in the village welcome letter."
+    },
+    {
+     "name": "St. Paul's Lutheran Church (Malcolm)",
+     "town": "Malcolm",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf",
+     "note": "Named in the village welcome letter."
+    },
+    {
+     "name": "Malcolm Methodist Church",
+     "town": "Malcolm",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf",
+     "note": "Named in the village welcome letter and the Jan 2026 board minutes."
+    },
+    {
+     "name": "Zion Lutheran Church (Malcolm)",
+     "town": "Malcolm",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.malcolm.ne.gov/documents/533/Welcome_to_Malcolm_Letter.pdf",
+     "note": "Named in the village welcome letter."
+    },
+    {
+     "name": "Raymond Volunteer Fire & Rescue (main station)",
+     "town": "Raymond",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://wiki.radioreference.com/index.php/Lancaster County (NE)",
+     "address": "4210 W. Raymond Rd, Raymond, NE",
+     "note": "Radio wiki also lists stations at 3201 Arbor Rd and 17825 N. 2nd St. Rental not confirmed."
+    },
+    {
+     "name": "Firth Bible Church",
+     "town": "Firth",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.firth.nebraska.gov/resources/churches.html",
+     "address": "101 E. 3rd St, Firth, NE 68358",
+     "note": "From the village church page as seen in search results."
+    },
+    {
+     "name": "Living Life Church (Firth)",
+     "town": "Firth",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.firth.nebraska.gov/resources/churches.html",
+     "address": "603 Russell, Firth, NE",
+     "note": "From the village church page as seen in search results."
+    },
+    {
+     "name": "Evangelical Free Church of Firth",
+     "town": "Firth",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.americantowns.com/place/evangelical-free-church-of-firth-firth-ne.html",
+     "note": "Formerly Firth Community Church; at its location since 1948 per the listing. Address not seen."
+    },
+    {
+     "name": "United Methodist Church of Hallam",
+     "town": "Hallam",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://churcheslist.com/city/ne/hallam",
+     "note": "Directory listing, unverified. Address not seen."
+    },
+    {
+     "name": "Hallam Congregational United Church",
+     "town": "Hallam",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://churcheslist.com/city/ne/hallam",
+     "note": "Directory listing, unverified. Address not seen."
+    },
+    {
+     "name": "Panama Presbyterian Church",
+     "town": "Panama",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.faithstreet.com/panama-ne",
+     "note": "Directory listing. Address and current operation not confirmed."
+    },
+    {
+     "name": "Sprague Community Church",
+     "town": "Sprague",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.punchbowl.com/vendors/ne-nebraska/sprague/c-church.amp",
+     "note": "Directory listing. Historically the Sprague Union Church. Address not seen."
+    },
+    {
+     "name": "Roca Methodist church",
+     "town": "Roca",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.faithstreet.com/roca-ne/denominations/methodist-umc",
+     "note": "Directory listing for a Methodist church in Roca. Name and address not confirmed."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Waverly",
+     "how": "Searched church lists, the city fire page and a church-rental query. Fetched no church sites.",
+     "found": 4
+    },
+    {
+     "town": "Hickman",
+     "how": "Searched churches and the fire department page. City rental PDFs cover the Community Center only.",
+     "found": 4
+    },
+    {
+     "town": "Bennet",
+     "how": "One combined church and fire search. Found the fire station but no church list.",
+     "found": 1
+    },
+    {
+     "town": "Firth",
+     "how": "Searched church and fellowship hall. The village church page showed three churches in search results. The page fetch returned a not-found error.",
+     "found": 3
+    },
+    {
+     "town": "Malcolm",
+     "how": "Searched church and fire department. Village board minutes and the welcome letter named four churches and the fire department.",
+     "found": 5
+    },
+    {
+     "town": "Raymond",
+     "how": "One fire and church search. Found fire stations only. No church beyond Raymond UMC (already found).",
+     "found": 1
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "One search for church, village hall and fire. Nothing relevant returned.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "One combined church search. Only a directory entry for a Methodist church, name unconfirmed.",
+     "found": 1
+    },
+    {
+     "town": "Sprague",
+     "how": "One combined search. Found a Sprague Community Church directory entry.",
+     "found": 1
+    },
+    {
+     "town": "Martell",
+     "how": "One combined search. Found two directory churches.",
+     "found": 2
+    },
+    {
+     "town": "Hallam",
+     "how": "One combined search. Found two directory churches, unverified.",
+     "found": 2
+    },
+    {
+     "town": "Panama",
+     "how": "One combined search. Found one directory church, unverified.",
+     "found": 1
+    },
+    {
+     "town": "Princeton",
+     "how": "One combined church search. Only a Lincoln-based church was named, so none added.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "One combined church search. Only an Old Cheney Alliance listing near Lincoln, so none added.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched individually. The search budget ran out.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "Hickman rental PDFs and firth.nebraska.gov church page (fetch returned not found); no other site blocked. WebSearch budget was exhausted before the last towns."
+   ],
+   "notes": "The search budget ran out partway through. Davey, Walton, Emerald, Agnew, Prairie Home, Kramer and Yankee Hill were never searched. Legion and VFW halls in the small towns were not searched. Most entries come from search snippets or church directories and have not been checked on the congregation's own site, so addresses are blank where not seen. A waverlyucc.org page lists a fellowship hall at $20 an hour, but the search result did not say which Waverly it is, so it was left out. Fire halls found so far (Waverly, Hickman, Bennet, Malcolm, Raymond) show no rental information. Not searched: Firth fire department, Hallam, Panama, Sprague, Martell, Denton, Roca, Cheney and Princeton fire halls."
+  },
+  {
+   "key": "gap-r2-3",
+   "candidates": [],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Not searched. Web search budget was exhausted. Direct fetches of two Peerspace Lincoln pages (wedding-venue, event-venue) returned HTTP 500; a guessed venues/lincoln-ne URL returned 404.",
+     "found": 0
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "peerspace.com: wedding-venue and event-venue Lincoln pages returned HTTP 500 to automated fetch; guessed venues/lincoln-ne URL returned 404; the other four requested Peerspace page types were not attempted",
+    "WebSearch: shared budget of 200 calls per turn was used up, so no searches ran"
+   ],
+   "notes": "This slice is incomplete and found nothing. The shared web search limit was hit before any search ran, and Peerspace pages failed on direct fetch. Airbnb, VRBO and agritourism directories were not fetched. Rerun after raising CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION or in a follow-up turn with search available. No candidate is reported because I have no evidence URL I actually saw."
+  },
+  {
+   "key": "gap-r2-4",
+   "candidates": [
+    {
+     "name": "LUX Center for the Arts",
+     "town": "Lincoln",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.luxcenter.org",
+     "address": "2601 North 48th Street, Lincoln, NE 68504",
+     "website": "https://www.luxcenter.org",
+     "note": "Page fetched shows address only. It did not say whether space is rented for events; phone 402-466-8692 per the page."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Search budget was exhausted before any search ran. Tried direct fetches of the Kindler Hotel (HTTP 503), the Country Club of Lincoln (host not resolvable in this session) and the LUX Center (loaded). No other fetches.",
+     "found": 1
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched; search budget exhausted.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "WebSearch: per-turn limit of 200 searches was already used up, so every search returned nothing",
+    "thekindlerhotel.com: HTTP 503",
+    "countrycluboflincoln.com: host not resolvable from this session's network"
+   ],
+   "notes": "This slice is essentially undone. No searches could run, so the Country Club of Lincoln, The Grand Manse as a whole, the Kindler Hotel (216 N 11th St), Pinewood Bowl Theater, Haymarket Park, other Lincoln galleries and the unlisted Lincoln hotels were not verified. I did not add them without an evidence URL I had seen. They remain leads from the reviewer. Rerun this slice once the search budget is raised (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION) and thekindlerhotel.com and the country club's site are reachable."
+  },
+  {
+   "key": "gap-r2-5",
+   "candidates": [],
+   "towns": [
+    {
+     "town": "Lincoln",
+     "how": "Three WebSearch queries (neighborhood party rooms, Cosmic Eye Brewing, North 27th/48th and South 56th/70th bar banquet rooms) and one direct fetch of a guessed Cosmic Eye site. All three searches were refused because the shared search budget was used up. The fetch failed to resolve. I saw no results, so I am listing no candidates.",
+     "found": 0
+    },
+    {
+     "town": "Waverly",
+     "how": "Not searched. The search budget was used up before I could start.",
+     "found": 0
+    },
+    {
+     "town": "Prairie Home",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Davey",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Emerald",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Walton",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Yankee Hill",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Malcolm",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Cheney",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Raymond",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Agnew",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Denton",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Bennet",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Roca",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Princeton",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Sprague",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Martell",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Hickman",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Hallam",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Panama",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Firth",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    },
+    {
+     "town": "Kramer",
+     "how": "Not searched. The search budget was used up.",
+     "found": 0
+    }
+   ],
+   "blocked": [
+    "WebSearch: the shared per-turn budget of 200 searches was used up, so every query returned no results",
+    "www.cosmiceyebrewing.com: did not resolve from this session (outside allowed network domains, or the guessed host does not exist)"
+   ],
+   "notes": "This slice returned no candidates and is not done. I could not run any search, so I have no evidence_url I actually saw, and I did not add places from memory. Re-run it after the search budget is raised (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION) or reset. Targets for the re-run: Havelock, University Place, College View, Bethany, the airport and northwest area, North 27th and North 48th, Russell Park and Pine Lake, South 56th and 70th, local chains with party rooms, and Cosmic Eye Brewing."
+  }
+ ],
+ "critics": [
+  {
+   "gaps": [
+    {
+     "scope": "Lincoln churches and houses of worship that host weddings or rent a fellowship or parish hall: Catholic parishes and the St. Thomas Aquinas Newman Center, mainline Protestant (for example St. Paul United Methodist, Westminster Presbyterian, St. Mark's on the Campus, Holy Trinity Episcopal), Lutheran, evangelical and nondenominational churches, the Unitarian Church of Lincoln, synagogues (Tifereth Israel, South Street Temple), and any chapel on a campus or cemetery. Search church sites for 'weddings', 'facility use' or 'hall rental'.",
+     "why": "The census has only three distinct churches (Cathedral of the Risen Christ, First Plymouth listed twice, St. Mary's) in a city of about 290,000. The halls slice says only a handful of Lincoln churches surfaced, and no synagogue, chapel or parish hall is listed."
+    },
+    {
+     "scope": "Every small town outside Lincoln, searched one town at a time: village or community halls, volunteer fire halls, American Legion and VFW posts, churches with fellowship halls, and bars or taverns with a back room. Towns: Davey, Raymond, Agnew, Malcolm, Emerald, Prairie Home, Walton, Yankee Hill, Denton, Sprague, Martell, Hallam, Kramer, Cheney, Roca, Panama, Princeton, Firth, Bennet, Hickman (Legion), and Waverly (churches from the city flier, the Community Foundation Carriage House, and whether Dubliner Pub or Pines Country Club are in Waverly). Open the BBB halls and party pages for Davey, Bennet and Hickman that earlier passes saw but did not open.",
+     "why": "Most of these towns were never searched by name, or only appeared inside combined queries that returned nothing. The halls, rooms and commercial slices all show zero for 13 or more of them. My own combined search for Hallam, Sprague, Malcolm and Raymond halls, and one for Legion posts in Firth, Bennet, Hickman, Malcolm, Raymond and Davey, found nothing either. That points to thin search, not proof that these places are missing."
+    },
+    {
+     "scope": "Public parks and outdoor sites: read pages 2 to 21 of the Lincoln Parks and Recreation City Venues list (208 entries) and add every rentable shelter, lodge and wedding site. Then check the state recreation areas in the county for rentable shelters: Pawnee Lake, Conestoga Lake, Wagon Train, Stagecoach, Bluestem, Olive Creek and Killdeer. Also check UNL sites (Maxwell Arboretum, Prairie Pines), Union Plaza and Pinewood Bowl in Pioneers Park.",
+     "why": "The public slice read only page 1 of the 208-entry City Venues list, so it says parks and shelters are incomplete. Branched Oak is the only state recreation area listed. The 2025 Game and Parks rates grid marks Pawnee SRA as taking reservations, and a Hickman city page says Wagon Train has a picnic shelter. Neither one is in the census."
+    },
+    {
+     "scope": "Lincoln restaurants, bars, breweries, cideries and entertainment venues with private or buyout rooms, searched neighborhood by neighborhood (Haymarket, downtown, Near South and South Street, Havelock, University Place, College View, SouthPointe, Williamsburg, north Lincoln, Lincoln airport area) and by cuisine. Include taprooms such as Zipline, White Elm and Cosmic Eye, music venues, and the WarHorse casino at the old Lincoln Race Course.",
+     "why": "The rooms slice says it did not search by cuisine or neighborhood, so many restaurants and bars are probably missing. A quick search turned up three breweries with event space that the census lacks: Zipline has a private conference room, White Elm has event space, and Cosmic Eye has a small private room."
+    },
+    {
+     "scope": "Lincoln clubs, lodges and community buildings: golf clubhouses (Firethorn Golf Club, HiMark, and the city's Highlands, Mahoney, Pioneers and Jim Ager courses), fraternal and ethnic halls (Elks, Moose, AMVETS, VFW, Liederkranz, Sokol, the Germans from Russia society), cultural and neighborhood centers (Malone Center, Asian Community and Cultural Center, Lincoln Indian Center), historic houses (Ferguson House, Kennard House), and Nebraska Innovation Campus conference space.",
+     "why": "The halls slice found no Lincoln VFW, Elks, Moose, AMVETS, Sokol or Liederkranz hall, and my own search for them came back empty too. Firethorn has a Cvent venue listing at 9301 Firethorn Lane but is not in the census. Holmes is the only city golf course listed. No cultural community center or historic house museum outside the state museums appears."
+    }
+   ]
+  },
+  {
+   "gaps": [
+    {
+     "scope": "Lincoln houses of worship that rent their sanctuary, chapel or fellowship hall for weddings or private receptions. Go through denominational directories: Catholic Diocese of Lincoln parishes, Lutheran (ELCA and Missouri Synod), United Methodist, Presbyterian, Baptist, Episcopal, Evangelical Covenant, Christian Reformed, Seventh-day Adventist (College View), large nondenominational churches, Orthodox churches, and non-Christian sites (Hindu temple, mosques, Buddhist temples, gurdwara). Include immigrant congregations' halls (Vietnamese, Karen, Yazidi, Sudanese, Hispanic). Note each one's facility-use or wedding policy page.",
+     "why": "Lincoln has hundreds of congregations, and the census lists about 20. The halls and gap-r1-1 slices both say only a few searches were run and many congregations are unsearched. Westminster Presbyterian and St. Mark's returned nothing usable, and no non-Christian or immigrant-congregation site has been found."
+    },
+    {
+     "scope": "Churches, parish halls, volunteer fire halls, and American Legion or VFW posts in the 21 towns outside Lincoln and on rural Lancaster County roads (Waverly, Hickman, Bennet, Firth, Malcolm, Raymond, Davey, Denton, Roca, Sprague, Martell, Hallam, Panama, Princeton, Cheney, Walton, Emerald, Agnew, Prairie Home, Kramer, Yankee Hill). Read each village website, each fire department's page or Facebook-indexed listing, and each church's site for hall rental.",
+     "why": "Outside Lincoln the census has one church (Raymond UMC), no fire halls, and two Legion or VFW halls. No slice searched fire halls by name. In Waverly, the second-largest town, church names from a city flier were seen but never added. In most slices the small towns are marked \"Not searched individually\", and the combined village-hall queries returned nothing. My own fire-hall search for Sprague, Martell, Hallam and Panama also found nothing, so these towns still need a per-town pass on their local sites."
+    },
+    {
+     "scope": "Private and rural places across Lancaster County: barns, farms, acreages, orchards, pumpkin patches, lodges, private homes and short-term rentals that allow events. Read Peerspace's Lincoln pages directly (wedding-venue, wedding-reception, micro-wedding, event-venue, outdoor-party-venue, party-hall), plus Airbnb and VRBO event-friendly listings and farm or agritourism directories. Confirm each address is inside Lancaster County.",
+     "why": "private_estate_rental has one entry (Lincoln White House B&B), and barn_farm has five. The commercial slice says its Peerspace, Airbnb and VRBO searches used snippets only and fetched no sites. A quick search shows Peerspace runs many Lincoln event-space pages, with listings such as a farmhouse on acreage, a boutique event space and a modern home, and none of them is in the census."
+    },
+    {
+     "scope": "Well-known Lincoln venues and hotels that are missing. Check The Country Club of Lincoln, The Grand Manse building as a whole (only its Jasmine Room and Boiler Grand Hall are listed), The Kindler Hotel (216 N 11th St), Pinewood Bowl Theater in Pioneers Park, Haymarket Park, the Lux Center for the Arts and other Lincoln galleries. Also go through Lincoln hotels with meeting or banquet space not yet listed, such as limited-service and extended-stay hotels near the airport, I-80, North 27th, South Lincoln and the Haymarket, using Cvent and hotel meeting-space listings.",
+     "why": "My quick searches found The Country Club of Lincoln (on a wedding listing site), The Grand Manse (on Cvent) and Pinewood Bowl Theater (Cvent venue listing), and none of the three is in the census. The Kindler Hotel lists conference space but is also absent. The hotel entries are mostly full-service downtown hotels, and the commercial slice says it fetched no sites."
+    },
+    {
+     "scope": "Lincoln restaurants, bars, taprooms and bowling or entertainment spots with private or party rooms, in the neighborhoods earlier passes did not reach: Havelock, University Place, College View, Bethany, the airport and northwest area, North 27th and North 48th, Russell Park and Pine Lake, and South 56th and 70th. Include local chains with party rooms in several Lincoln locations, and breweries named in searches but not added, such as Cosmic Eye.",
+     "why": "The rooms slice says it did not search by cuisine or neighborhood, so many restaurants and bars are probably missing. The gap-r1-4 slice says it did not get through every neighborhood (Havelock, University Place, College View, airport area). Most restaurant entries are in the Haymarket, downtown or SouthPointe."
+    }
+   ]
+  }
+ ],
+ "logs": [
+  "Find: 171 distinct candidates from 5 of 5 agents",
+  "Gaps round 1: Lincoln churches and houses of worship that host weddings or rent a fellowship or parish hall: Catholic parishes and the St. Thomas Aquinas Newman Center, mainline Protestant (for example St. Paul United Methodist, Westminster Presbyterian, St. Mark's on the Campus, Holy Trinity Episcopal), Lutheran, evangelical and nondenominational churches, the Unitarian Church of Lincoln, synagogues (Tifereth Israel, South Street Temple), and any chapel on a campus or cemetery. Search church sites for 'weddings', 'facility use' or 'hall rental'. | Every small town outside Lincoln, searched one town at a time: village or community halls, volunteer fire halls, American Legion and VFW posts, churches with fellowship halls, and bars or taverns with a back room. Towns: Davey, Raymond, Agnew, Malcolm, Emerald, Prairie Home, Walton, Yankee Hill, Denton, Sprague, Martell, Hallam, Kramer, Cheney, Roca, Panama, Princeton, Firth, Bennet, Hickman (Legion), and Waverly (churches from the city flier, the Community Foundation Carriage House, and whether Dubliner Pub or Pines Country Club are in Waverly). Open the BBB halls and party pages for Davey, Bennet and Hickman that earlier passes saw but did not open. | Public parks and outdoor sites: read pages 2 to 21 of the Lincoln Parks and Recreation City Venues list (208 entries) and add every rentable shelter, lodge and wedding site. Then check the state recreation areas in the county for rentable shelters: Pawnee Lake, Conestoga Lake, Wagon Train, Stagecoach, Bluestem, Olive Creek and Killdeer. Also check UNL sites (Maxwell Arboretum, Prairie Pines), Union Plaza and Pinewood Bowl in Pioneers Park. | Lincoln restaurants, bars, breweries, cideries and entertainment venues with private or buyout rooms, searched neighborhood by neighborhood (Haymarket, downtown, Near South and South Street, Havelock, University Place, College View, SouthPointe, Williamsburg, north Lincoln, Lincoln airport area) and by cuisine. Include taprooms such as Zipline, White Elm and Cosmic Eye, music venues, and the WarHorse casino at the old Lincoln Race Course. | Lincoln clubs, lodges and community buildings: golf clubhouses (Firethorn Golf Club, HiMark, and the city's Highlands, Mahoney, Pioneers and Jim Ager courses), fraternal and ethnic halls (Elks, Moose, AMVETS, VFW, Liederkranz, Sokol, the Germans from Russia society), cultural and neighborhood centers (Malone Center, Asian Community and Cultural Center, Lincoln Indian Center), historic houses (Ferguson House, Kennard House), and Nebraska Innovation Campus conference space.",
+  "Gaps round 1: 67 new candidates, 238 total",
+  "Gaps round 2: Lincoln houses of worship that rent their sanctuary, chapel or fellowship hall for weddings or private receptions. Go through denominational directories: Catholic Diocese of Lincoln parishes, Lutheran (ELCA and Missouri Synod), United Methodist, Presbyterian, Baptist, Episcopal, Evangelical Covenant, Christian Reformed, Seventh-day Adventist (College View), large nondenominational churches, Orthodox churches, and non-Christian sites (Hindu temple, mosques, Buddhist temples, gurdwara). Include immigrant congregations' halls (Vietnamese, Karen, Yazidi, Sudanese, Hispanic). Note each one's facility-use or wedding policy page. | Churches, parish halls, volunteer fire halls, and American Legion or VFW posts in the 21 towns outside Lincoln and on rural Lancaster County roads (Waverly, Hickman, Bennet, Firth, Malcolm, Raymond, Davey, Denton, Roca, Sprague, Martell, Hallam, Panama, Princeton, Cheney, Walton, Emerald, Agnew, Prairie Home, Kramer, Yankee Hill). Read each village website, each fire department's page or Facebook-indexed listing, and each church's site for hall rental. | Private and rural places across Lancaster County: barns, farms, acreages, orchards, pumpkin patches, lodges, private homes and short-term rentals that allow events. Read Peerspace's Lincoln pages directly (wedding-venue, wedding-reception, micro-wedding, event-venue, outdoor-party-venue, party-hall), plus Airbnb and VRBO event-friendly listings and farm or agritourism directories. Confirm each address is inside Lancaster County. | Well-known Lincoln venues and hotels that are missing. Check The Country Club of Lincoln, The Grand Manse building as a whole (only its Jasmine Room and Boiler Grand Hall are listed), The Kindler Hotel (216 N 11th St), Pinewood Bowl Theater in Pioneers Park, Haymarket Park, the Lux Center for the Arts and other Lincoln galleries. Also go through Lincoln hotels with meeting or banquet space not yet listed, such as limited-service and extended-stay hotels near the airport, I-80, North 27th, South Lincoln and the Haymarket, using Cvent and hotel meeting-space listings. | Lincoln restaurants, bars, taprooms and bowling or entertainment spots with private or party rooms, in the neighborhoods earlier passes did not reach: Havelock, University Place, College View, Bethany, the airport and northwest area, North 27th and North 48th, Russell Park and Pine Lake, and South 56th and 70th. Include local chains with party rooms in several Lincoln locations, and breweries named in searches but not added, such as Cosmic Eye.",
+  "Gaps round 2: 34 new candidates, 272 total"
+ ]
+}

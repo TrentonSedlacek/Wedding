@@ -1,0 +1,5 @@
+- v0004: Chatterbox Brews, Tekamah, NE (found as restaurant_bar; address 203 S 13th St, Tekamah, NE; seen at https://startpage.mapquest.com/us/nebraska/chatterbox-brews-375303561)
+- v0006: La Parola al Lago Events Center (Summit Lake Mining Company), Tekamah, NE (found as event_venue; address 2800 County Road G, Tekamah, NE; seen at https://www.theknot.com/marketplace/la-parola-al-lago-events-center-tekamah-ne-2082317)
+- v0008: Pheasant Bonanza, Tekamah, NE (found as barn_farm; address 3097 County Road O, Tekamah, NE; seen at https://www.eventective.com/tekamah-ne/party-event-venues/)
+- v0014: Bliss Barn at Sherwood Forest, Avoca, NE (found as barn_farm; address 13620 A Street, Avoca, NE 68307; seen at https://eventective.com/waverly-ne/wedding-venues https://www.eventective.com/syracuse-ne/wedding-venues/)
+- v0018: Bess Streeter Aldrich House and Gardens, Elmwood, NE (found as museum_garden_zoo_historic; address 204 East F Street, Elmwood, NE 68349; seen at https://eventective.com/waverly-ne/wedding-venues https://visitcasscounty.com/directory-directory/categories/group-facilities/)

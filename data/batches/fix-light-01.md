@@ -1,0 +1,6 @@
+- v1042: Blue Sushi Sake Grill, Omaha, NE (found as restaurant_bar; seen at https://party-request.tripleseat.com/venues/RXyFToYw/)
+- v1048: Husker Bowling Center, Lincoln, NE (found as college; address 1705 Arbor Drive, Lincoln NE; seen at https://unions.unl.edu/private-parties-husker-bowling-center)
+- v1049: The Oven Downtown / Scottish Rite Ballroom, Lincoln, NE (found as restaurant_bar; seen at https://www.partyslate.com/find-venues/near/nebraska-usa/types/restaurant)
+- v1050: Courtyard by Marriott Council Bluffs, Council Bluffs, IA (found as hotel; website https://www.unleashcb.com/venues/courtyard_by_marriott; seen at https://www.unleashcb.com/blog/venues_in_council_bluffs/)
+- v1051: SpringHill Suites by Marriott, Council Bluffs, IA (found as hotel; seen at https://www.unleashcb.com/blog/venues_in_council_bluffs/)
+- v1052: Gretna Crossing Park shelters (West and East) and amphitheater, Gretna, NE (found as park_shelter_lodge; seen at https://gretnane.org/135/Parks)

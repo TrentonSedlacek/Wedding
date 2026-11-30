@@ -1,0 +1,3477 @@
+{
+ "region": "Douglas County, Nebraska (Omaha and its suburbs)",
+ "agents": [
+  {
+   "key": "directories",
+   "candidates": [
+    {
+     "name": "Players Club At Deer Creek",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Hilton Garden Inn Omaha West",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Holiday Inn Omaha Downtown-Airport",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "DoubleTree by Hilton Hotel Omaha Downtown",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Dubliner Pub",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Cambria Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "EVEN Hotels Downtown Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Spare Time Entertainment Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Omaha Marriott at Regency",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Haven150",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Livestock Exchange Ballrooms",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Leo Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Founders ONE | NINE",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Lucile's Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Aspen Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Diamond Room Omaha",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues",
+     "note": "Also described as the.diamond.room, 10,000 sq ft banquet hall"
+    },
+    {
+     "name": "Millard Social Hall & Eddie's Catering",
+     "town": "Millard",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues",
+     "note": "Eventective lists it as Omaha; name suggests Millard, not confirmed"
+    },
+    {
+     "name": "40th Street Theatre",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Happy Hollow Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Lauritzen Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Magnolia Hotel Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "The Garden Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "A View on State",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Vintage Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Hilton Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Oak Hills Country Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Villa Aletta",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Corkscrew Wine & Cheese",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Hotel Deco",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Metoyer's Event Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Joslyn Castle & Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "The Arbor",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-arbor-event-venue-omaha-ne-215282"
+    },
+    {
+     "name": "Scott Conference Center",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Empire Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/empire-room-omaha-ne-2034933"
+    },
+    {
+     "name": "Le Bouillon",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "1316 Jones Street",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues",
+     "note": "Old Market"
+    },
+    {
+     "name": "Granite City Food & Brewery Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Upstream Brewing Company Old Market",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Bob & Willie's Wonderbowl Regency",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Tiburon Golf Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Slowdown",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Arcade33",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Omaha Press Club",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Home2 Suites by Hilton Omaha West",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Orpheum Theater",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "The Thompson Center at UNO",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "DC Centre",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "Blue Sky Patio and Pickleball",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Fleming's Prime Steakhouse & Wine Bar",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "VFW Post 2503",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Charlie's On the Lake",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Omaha Children's Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "CHI Health Center Omaha",
+     "town": "Omaha",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Fairfield Inn & Suites Omaha West",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Paxton Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "The Venue at Highlander",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "District Loft",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "The Royal Grove",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "Simply Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "The Hitch",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2",
+     "note": "Seen in search snippet, not in fetched list"
+    },
+    {
+     "name": "Omaha Design Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-design-center-omaha-ne-961291"
+    },
+    {
+     "name": "The Omar Building",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/omar-building-omaha/922534e246ef0fa9.html"
+    },
+    {
+     "name": "The Woolworth",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-woolworth-omaha-ne-2046335"
+    },
+    {
+     "name": "Venues by Abraham Catering (Old Market Wedding Venues)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://theknot.com/marketplace/old-market-wedding-venues-omaha-ne-740864",
+     "note": "Operates several Omaha venues"
+    },
+    {
+     "name": "Lo Sole Mio Ristorante Italiano",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/lo-sole-mio-ristorante-italiano-omaha-ne-422435"
+    },
+    {
+     "name": "Castle Barrett",
+     "town": "Omaha",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/castle-barrett-omaha-ne-539867"
+    },
+    {
+     "name": "The Durham Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.visitomaha.com/meetings/meeting-planner-faqs/"
+    },
+    {
+     "name": "Joslyn Art Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.visitomaha.com/meetings/meeting-planner-faqs/"
+    },
+    {
+     "name": "Henry Doorly Zoo and Aquarium",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.visitomaha.com/meetings/meeting-planner-faqs/"
+    },
+    {
+     "name": "Hotel Indigo Omaha Downtown",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "DoubleTree Omaha Southwest",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Holiday Inn Express & Suites Omaha Downtown Old Market",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Holiday Inn Express & Suites Cherry Hills Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Spencer's for Steaks and Chops",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Taxi's Grille and Bar",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Stokes Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Stokes West Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Scorz Sports Center",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Pacific Springs Golf Course",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Dave & Buster's Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Saro Event Lounge",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Wilson & Washburn",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Old Market Spaghetti Works",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Sullivan's Steakhouse Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Net Par",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Nosh Restaurant and Wine Lounge",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Johnny's Cafe",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Cascio's Steakhouse & Event Center",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "1415 The Meeting Space",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Hampton Inn Omaha-Midtown Aksarben",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/party-event-venues"
+    },
+    {
+     "name": "Kimpton Cottonwood Hotel",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "German American Society",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2",
+     "note": "Halls up to 450 per Eventective"
+    },
+    {
+     "name": "Omaha Police Union Hall",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Old Mattress Factory",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Barchen Beer Garden",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Hampton Inn Omaha/West Dodge Road (Old Mill)",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Embassy Suites Omaha Downtown/Old Market",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "BW Plus Midwest Inn",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Farnam, Autograph Collection",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Brickway Brewery & Distillery",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Crescent Moon Ale House",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Downtown Omaha Oasis",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Danish Vennelyst Park",
+     "town": "Omaha",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Ralston Arena",
+     "town": "Ralston",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2",
+     "note": "Eventective lists it as Omaha; Ralston Arena is in Ralston, not confirmed on page"
+    },
+    {
+     "name": "The Salvation Army Kroc Center",
+     "town": "Omaha",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Field Club of Omaha",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Creighton University",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Gallery at Capitol District",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Lyle's Pizzeria",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "FOE 38",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Gather in Omaha",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa"
+    },
+    {
+     "name": "Venues at the Granary",
+     "town": "Ralston",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2",
+     "note": "Eventective lists it as Omaha; Zola snippet places it in Ralston"
+    },
+    {
+     "name": "Starlight Chateau",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Clover Leaf House",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Post Event Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Firefighters Union Hall",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "TD Ameritrade Park Omaha (Charles Schwab Field)",
+     "town": "Omaha",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Verdict Bar & Grill",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/meeting-venues/?p=2"
+    },
+    {
+     "name": "Craft Axe Throwing Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/meeting-venues/?p=2"
+    },
+    {
+     "name": "Element Omaha Midtown Crossing",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/meeting-venues/?p=2"
+    },
+    {
+     "name": "Hampton Inn Omaha West-Lakeside",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/meeting-venues/?p=2"
+    },
+    {
+     "name": "Hampton Inn & Suites Omaha-Downtown",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/meeting-venues/?p=2"
+    },
+    {
+     "name": "Valley Venue, LLC",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Countryside Venue",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=3"
+    },
+    {
+     "name": "The Pines Country Club",
+     "town": "Valley",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=3"
+    },
+    {
+     "name": "A View West Shores",
+     "town": "Waterloo",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "The Barn at the Ackerhurst Dairy Farm",
+     "town": "Bennington",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "A Venue on the Ridge",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Aloft Omaha West",
+     "town": "Elkhorn",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/wedding-venues"
+    },
+    {
+     "name": "Zenia Omaha",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Relevant Center",
+     "town": "Elkhorn",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    },
+    {
+     "name": "Indian Creek Golf Course",
+     "town": "Elkhorn",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/omaha-ne/wedding-venues/?p=2"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Searched The Knot, WeddingWire, Visit Omaha/Cvent, PartySlate, Eventective via search. Fetched WeddingWire banquet page, Eventective wedding, party and meeting pages (about 200 listings). Eventective page 3 and Knot/WeddingWire further pages not read.",
+     "found": 103
+    },
+    {
+     "town": "Millard",
+     "how": "No separate search. Only Millard Social Hall surfaced on Eventective, listed under Omaha.",
+     "found": 1
+    },
+    {
+     "town": "Elkhorn",
+     "how": "Read from Eventective wedding listings that name Elkhorn. No town-specific search.",
+     "found": 5
+    },
+    {
+     "town": "Ralston",
+     "how": "No town-specific search. Ralston Arena and Venues at the Granary appeared in lists.",
+     "found": 2
+    },
+    {
+     "town": "Valley",
+     "how": "Eventective wedding pages 1 and 3 name Valley. No town-specific search.",
+     "found": 3
+    },
+    {
+     "town": "Waterloo",
+     "how": "Eventective wedding page 2 lists A View West Shores. No town-specific search.",
+     "found": 1
+    },
+    {
+     "town": "Bennington",
+     "how": "Eventective wedding page 2 lists The Barn at the Ackerhurst Dairy Farm. No town-specific search.",
+     "found": 1
+    },
+    {
+     "town": "Boys Town",
+     "how": "Not searched. Nothing appeared in the directories read.",
+     "found": 0
+    },
+    {
+     "town": "King Lake",
+     "how": "Not searched. Nothing appeared in the directories read.",
+     "found": 0
+    },
+    {
+     "town": "Venice",
+     "how": "Not searched. Nothing appeared in the directories read.",
+     "found": 0
+    }
+   ],
+   "searches_used": 5,
+   "blocked": [
+    "PartySlate (403 on fetch)",
+    "Visit Omaha off-site venue page (venue list loads dynamically, none shown)",
+    "visitomaha.com/meetings/venues (404)",
+    "The Knot and WeddingWire (read from search results and one WeddingWire page fetch)"
+   ],
+   "notes": "Eventective lists many places as \"Omaha\" that may sit in Ralston, Millard or Elkhorn. No addresses were shown, so addresses are blank. markets_weddings is \"yes\" for places on Eventective's wedding venue pages or Knot/WeddingWire; places seen only on party or meeting pages are \"unknown\". The Eventective Omaha wedding list has 128 entries, and I read pages 1 to 3. The Eventective party and meeting pages could hold more. Omaha Magazine and the Chamber directory did not surface and were not checked. Out-of-county places on the pages (Bellevue, Papillion, La Vista, Council Bluffs, Gretna, etc.) were left out. Zola names (Lauritzen, Granary, Woolworth) overlap other sources."
+  },
+  {
+   "key": "public",
+   "candidates": [
+    {
+     "name": "Lauritzen Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/lauritzen-gardens",
+     "address": "100 Bancroft St, Omaha, NE 68108",
+     "website": "https://www.lauritzengardens.org/Rent",
+     "note": "Own rental FAQ says evening ceremonies and receptions; exclusive caterer."
+    },
+    {
+     "name": "The Durham Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://durhammuseum.org/rentals/",
+     "address": "801 S 10th St, Omaha, NE 68108",
+     "website": "https://durhammuseum.org/rentals/",
+     "note": "Great Hall, Swanson Gallery, Trackside Gallery, Trulsen Lecture Hall, Criss Conference Room. Page says available for receptions and ceremonies."
+    },
+    {
+     "name": "Joslyn Art Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://joslyn.org/visit/host-an-event/",
+     "address": "2200 Dodge St, Omaha, NE 68102",
+     "website": "https://joslyn.org/visit/host-an-event/",
+     "note": "Spaces: Entry Atrium, Cafe Atrium, Bridge and Overlook, Fountain Court, Community Room, Founder's Room, Witherspoon Hall, Abbott Hall, Sculpture Garden."
+    },
+    {
+     "name": "Joslyn Castle and Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://joslyncastle.com/weddings-rentals",
+     "address": "3902 Davenport St, Omaha, NE 68131",
+     "website": "https://joslyncastle.com/weddings-rentals",
+     "note": "Historic mansion and gardens; weddings and elopements on its own site."
+    },
+    {
+     "name": "Omaha's Henry Doorly Zoo and Aquarium",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.omahazoo.com/private-events",
+     "address": "3701 S 10th St, Omaha, NE 68107",
+     "website": "https://www.omahazoo.com/private-events",
+     "note": "Truhlsen African Lodge, venue rentals, buyouts. Zoo page does not say weddings; third-party listings (The Knot, a planner blog) describe receptions."
+    },
+    {
+     "name": "Kiewit Luminarium",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://kiewitluminarium.org/visit/host/",
+     "note": "Hosts private events and evening exclusive rentals per search summary; Fig Omaha restaurant inside takes private events. No wedding statement seen. Address not seen."
+    },
+    {
+     "name": "Hot Shops Art Center",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/omaha/gallery-museum/hot-shops-art-center/venue-bf5ec020-a7bc-4f9e-9645-373c67df69fc",
+     "note": "Cvent profile lists it as a gallery/museum event venue. Possibly the same building as The Old Mattress Factory (not confirmed)."
+    },
+    {
+     "name": "Kaneko",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/de-DE/omaha/special-event-venue/kaneko/venue-7880f40a-9b75-4ffb-98ef-21e6344f336e",
+     "address": "1111 Jones St, Omaha",
+     "note": "Cvent lists it as special event venue. No wedding statement seen."
+    },
+    {
+     "name": "Mormon Trail Center at Historic Winter Quarters",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.lonelyplanet.com/points-of-interest/mormon-trail-center-at-historic-winter-quarters/1626668",
+     "note": "Visitor center on State Street, Missouri River bank. No rental info seen."
+    },
+    {
+     "name": "Fontenelle Forest (Forest Room and Camp Brewster)",
+     "town": "Bellevue (outside Douglas County, near Omaha)",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://fontenelleforest.org/facility-rentals",
+     "address": "1111 Bellevue Blvd N, Bellevue, NE 68005",
+     "website": "https://fontenelleforest.org/facility-rentals",
+     "note": "Forest Room (3,000 sq ft) and Camp Brewster log cabin; plaza after 5pm. Rental page lists no weddings, but a wedding rental brochure is linked and WeddingWire lists it. Sarpy County, so for the Sarpy agent too."
+    },
+    {
+     "name": "Creighton University (Mutual of Omaha Ballroom, Ahmanson Ballroom, St. John's Church, Jesuit Gardens, Skinner Mall)",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://creighton.edu/reservations/weddingreceptionsandsocialgatherings",
+     "address": "2500 California Plaza, Omaha, NE 68178",
+     "website": "https://www.creighton.edu/centralized-reservations",
+     "note": "Own page markets wedding receptions; Sodexo exclusive caterer."
+    },
+    {
+     "name": "UNO Thompson Alumni Center",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.unomaha.edu/thompson-center/available-spaces/wedding-rates.php",
+     "website": "https://www.unomaha.edu/thompson-center/weddings-and-events/weddings.php",
+     "note": "Wedding rate page and wedding pages on UNO site seen in search results; address not seen."
+    },
+    {
+     "name": "UNO Milo Bail Student Center",
+     "town": "Omaha",
+     "category": "college",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.unomaha.edu/milo-bail-student-center/about/mbsc-rental-information.php",
+     "note": "Search snippet says it can handle wedding receptions; page itself blocked (403). Address not seen."
+    },
+    {
+     "name": "Holland Performing Arts Center",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "address": "1200 Douglas St, Omaha, NE 68102",
+     "website": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "note": "Skyview Terrace, Scott Hall, Mammel Courtyard, lobbies. Weddings allowed per O-pa page."
+    },
+    {
+     "name": "Orpheum Theater",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "address": "409 S 16th St, Omaha, NE 68102",
+     "website": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "note": "Slosburg Hall and lobbies."
+    },
+    {
+     "name": "Tenaska Center for Arts Engagement",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "address": "12th and Douglas St, Omaha, NE 68102",
+     "website": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "note": "Event Hall and Garden."
+    },
+    {
+     "name": "Steelhouse Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "no",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "address": "1100 Dodge St, Omaha, NE 68102",
+     "website": "https://steelhouseomaha.com",
+     "note": "O-pa says rented only for private parties and corporate events, not listed for weddings."
+    },
+    {
+     "name": "Omaha Community Playhouse",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/omaha/",
+     "note": "Listed on Wedding Spot as an Omaha wedding venue. Address not seen."
+    },
+    {
+     "name": "Meadows Community Center",
+     "town": "Omaha",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/7430/meadows-community-center",
+     "address": "13937 Meadow Ridge Rd, Omaha, NE 68138",
+     "note": "Address from a MapQuest directory listing."
+    },
+    {
+     "name": "Ralston Arena (Liberty First Credit Union Arena banquet hall)",
+     "town": "Ralston",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/7432/ralston-arena",
+     "address": "7300 Q St, Ralston, NE",
+     "note": "Banquet hall rented for weddings per Wedding Spot and WeddingWire listings."
+    },
+    {
+     "name": "Danish Vennelyst Park",
+     "town": "Omaha (Florence)",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/13060/danish-vennelyst-park",
+     "address": "9100 N 31st St, Omaha, NE 68112",
+     "note": "Private park owned by the Danish American Society of Omaha with a climate-controlled pavilion. Not in Waterloo."
+    },
+    {
+     "name": "Chalco Hills Recreation Area (group shelter, Wehrspann Lake)",
+     "town": "Omaha (Papio-Missouri River NRD)",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://en.wikipedia.org/wiki/Chalco_Hills_Recreation_Area",
+     "note": "NRD park map lists a group shelter with electricity; a travel listing says pavilions hold up to 100. Address not seen."
+    },
+    {
+     "name": "Memorial Park",
+     "town": "Omaha",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.redfin.com/blog/parks-in-omaha-ne/",
+     "address": "6005 Underwood Ave, Omaha",
+     "note": "A couple's wedding page describes a ceremony beside the rose garden; no city rental policy seen."
+    },
+    {
+     "name": "Elmwood Park",
+     "town": "Omaha",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.redfin.com/blog/parks-in-omaha-ne/",
+     "address": "808 S 60th St, Omaha",
+     "note": "City park; no shelter or wedding policy seen."
+    },
+    {
+     "name": "Hanscom Park",
+     "town": "Omaha",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.redfin.com/blog/parks-in-omaha-ne/",
+     "address": "3201 Woolworth Ave, Omaha",
+     "note": "A Knot forum poster says they held a ceremony here; no city policy seen."
+    },
+    {
+     "name": "Heartland of America Park",
+     "town": "Omaha",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://concerts.consequence.net/venues/heartland-of-america-park-tickets",
+     "address": "800 Douglas St, Omaha",
+     "note": "Downtown riverfront park with lawn; no rental policy seen."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Searched park shelters, Lauritzen, museums, colleges, arts venues, community centers; fetched Durham, Joslyn, Zoo, Creighton, O-pa, Fontenelle and Wedding Spot lists. City of Omaha parks site (parks.omaha.gov) returned 403, so no shelter or lodge list was read. Lauritzen, Joslyn Art Museum rental pages partly 404.",
+     "found": 24
+    },
+    {
+     "town": "Boys Town",
+     "how": "One search for the chapel and Hall of History rentals; only wedding directories came back, nothing about Boys Town's own spaces.",
+     "found": 0
+    },
+    {
+     "town": "Ralston",
+     "how": "One park and community center search plus one on Ralston Arena. Found the arena banquet hall; city park shelters (Adams, Ponderosa, Oak Park) had no rental pages in results.",
+     "found": 1
+    },
+    {
+     "town": "Waterloo",
+     "how": "One search on village park and community building rentals; nothing found for the Nebraska village. Danish Vennelyst Park turned out to be in North Omaha, not Waterloo.",
+     "found": 0
+    },
+    {
+     "town": "Bennington",
+     "how": "One search for city park shelter and community center rentals; only a 2008 master plan mentioning a community center, no rental page.",
+     "found": 0
+    },
+    {
+     "town": "King Lake",
+     "how": "Not searched by itself (budget spent on larger towns); no results incidentally.",
+     "found": 0
+    },
+    {
+     "town": "Valley",
+     "how": "One search for community building and park shelter rentals; only directory listings, no village page. A private venue just outside Valley (Countryside Venue on The Knot) is for the private-venue agents.",
+     "found": 0
+    },
+    {
+     "town": "Venice",
+     "how": "Not searched by itself; no results incidentally.",
+     "found": 0
+    },
+    {
+     "town": "Elkhorn",
+     "how": "One search on community center, library and park shelter rentals; only private venues (Zenia Omaha, The Relevant Center, Elkhorn Shores, AVOR, Site-1 Brewery), which belong to other slices. No public facility found.",
+     "found": 0
+    },
+    {
+     "town": "Millard",
+     "how": "Not searched by itself; no Millard-specific public venue surfaced (Meadows Community Center is in the 68138 area).",
+     "found": 0
+    }
+   ],
+   "searches_used": 26,
+   "blocked": [
+    "parks.omaha.gov (403)",
+    "unomaha.edu pages (403 on direct fetch)",
+    "papionrd.org park map (403)",
+    "omahazoo.com weddings page, lauritzengardens.org Rent pages, joslyn.org/rent, fontenelleforest.org/rentals, kiewitluminarium.org/private-events (404 on guessed paths)",
+    "omahachamber.org (404)"
+   ],
+   "notes": "The city park shelter and lodge list for Omaha was not reached because the parks site returned 403 and searches only returned Lincoln pages, so Omaha park shelters, Standing Bear, Zorinsky, Glenn Cunningham, Fontenelle Park and community recreation centers are unconfirmed and need another pass (a phone call or the parks site from another route). Metro Community College, UNMC and College of Saint Mary were not found with event rental info. Douglas County has no county fairgrounds facility found. Fontenelle Forest is in Bellevue (Sarpy County). Many details come from third-party listings (Wedding Spot, Zola, Knot), not the venue's own page."
+  },
+  {
+   "key": "halls",
+   "candidates": [
+    {
+     "name": "VFW Post 2503 (Benson)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/vfw-post-2503-546737.html",
+     "address": "8904 Military Rd, Omaha, NE",
+     "note": "Two banquet rooms for special events and meetings; weddings not stated on the page I fetched."
+    },
+    {
+     "name": "Omaha Police Officers Association (Cryer and Buffalo Halls)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/omaha-police-union-hall-590993.html",
+     "address": "13445 Cryer Ave, Omaha, NE",
+     "note": "Listing says hosts wedding, birthday and anniversary parties; seats 300 or more."
+    },
+    {
+     "name": "German-American Society",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://germanamericansociety.org/rental-info",
+     "address": "3717 S 120th St, Omaha, NE 68144",
+     "website": "https://germanamericansociety.org/rental-info",
+     "note": "North Hall, South Hall and Ratskeller; wedding setups listed."
+    },
+    {
+     "name": "Omaha Scottish Rite (Masonic)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.scottishriteomaha.org/wedding-venue-omaha",
+     "address": "202 S 20th St, Omaha, NE 68102",
+     "website": "https://www.scottishriteomaha.org/wedding-venue-omaha",
+     "note": "Ballroom listed as 300+ guests."
+    },
+    {
+     "name": "Tangier Shrine Center",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://tangiershrine.wildapricot.org/page-18158",
+     "note": "Has a hall rental page with deposit and linen terms; weddings not mentioned in what I saw. Address not seen (page later returned 404 on fetch)."
+    },
+    {
+     "name": "Danish Vennelyst Park",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/13060/danish-vennelyst-park",
+     "address": "9100 N 31st St, Omaha, NE",
+     "note": "Wedding-Spot listing; heated and air-conditioned facilities, up to about 200 per listing."
+    },
+    {
+     "name": "Bohemian Gardens (former Czech dance hall)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wowt.com/2026/10/13/behind-brick-wall-historic-venue-revitalizes-czech-landmark-omaha/",
+     "address": "1424 S 13th St, Omaha",
+     "note": "Bridal and groom suites, commercial kitchen, courtyard."
+    },
+    {
+     "name": "Santa Lucia Hall (Little Italy)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.santaluciafestival.com/the-hall",
+     "note": "Near 7th and Pierce; small hall, about 77 people per a Wanderlog snippet. Rentable per search snippet."
+    },
+    {
+     "name": "Cristoforo Colombo Lodge (Sons and Daughters of Italy)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.wowt.com/2026/11/02/omaha-italian-lodge-celebrates-100-years/",
+     "note": "Hall rebuilt after 2017 fire; article does not say it is rentable. Needs a call."
+    },
+    {
+     "name": "Scandinavian American Society",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "7575 Crown Point Ave, Omaha, NE 68134",
+     "note": "Listed under Halls, Auditoriums & Ballrooms."
+    },
+    {
+     "name": "Lake Point Center (Elks Iroquois Lodge 92 area)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "2401 Lake St, Omaha, NE 68111",
+     "note": "Listed as Halls, Auditoriums & Ballrooms. Separate fraternal finder entry gives Elks Hall and Iroquois Lodge 92 at 2420 Lake St."
+    },
+    {
+     "name": "Elks Lodge (96th St)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "6410 S 96th St, Omaha, NE 68127",
+     "note": "Directory listing only; rental not checked."
+    },
+    {
+     "name": "Elks Hall and Iroquois Lodge 92",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "2420 Lake St, Omaha, NE 68111",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "Fraternal Order of Eagles F.O.E. #38",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "201 S 24th St, Omaha, NE 68102",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "South Omaha Eagles Club",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "6607 Sunshine Dr, Omaha, NE 68107",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "Eagles 154",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "6698 S 42nd St, Omaha, NE 68107",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "Knights of Columbus (Washington St)",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "4323 Washington St, Omaha, NE 68107",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "Knights of Columbus 10909",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ne/omaha",
+     "address": "15353 Pacific St, Omaha, NE 68154",
+     "note": "Directory listing only."
+    },
+    {
+     "name": "Millard Social Hall & Eddie's Catering",
+     "town": "Millard",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/millard-social-hall-eddie-s-catering-641486.html",
+     "note": "Eventective shows weddings and parties; address not seen."
+    },
+    {
+     "name": "Ralston Arena (Wiebe Banquet Hall)",
+     "town": "Ralston",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/7432/ralston-arena",
+     "address": "7300 Q St, Ralston, NE 68127",
+     "note": "Banquet hall and event center listed on Knot and Wedding-Spot."
+    },
+    {
+     "name": "Field Club of Omaha",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://theknot.com/marketplace/the-field-club-of-omaha-omaha-ne-624652",
+     "note": "Books member and non-member events per listing."
+    },
+    {
+     "name": "The Players Club Golf and Country Club (Deer Creek)",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://theknot.com/marketplace/the-players-club-golf-and-country-club-omaha-ne-228026",
+     "note": "Bridal packages and exclusive clubhouse rental per listing."
+    },
+    {
+     "name": "Tiburon Golf Club & Banquet",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/tiburon-golf-club-outdoor-wedding-ceremony-site-omaha-ne-244176",
+     "note": "Ballroom, covered patio, outdoor ceremony site."
+    },
+    {
+     "name": "Oak Hills Country Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/oak-hills-country-club-omaha-ne-624775",
+     "note": "Banquet menu lists room fees for non-members (Linden Terrace)."
+    },
+    {
+     "name": "Happy Hollow Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://loverly.com/vendors/happy-hollow-club-15",
+     "address": "1701 S 105th St, Omaha",
+     "note": "Listings say events and weddings; unclear if non-members may book."
+    },
+    {
+     "name": "Champions Run",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/champions-run",
+     "note": "Ballroom overlooking the course per Zola. Town not confirmed from the page."
+    },
+    {
+     "name": "Hidden Valley Golf Club (Valley Oak Room)",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/the-valley-oak-room-at-hidden-valley-golf-club/45a79cf59d100107.html",
+     "note": "Seats up to 180 per listing. Exact town not confirmed from what I saw."
+    },
+    {
+     "name": "Pacific Springs Golf Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/golf-course-weddings/nebraska/omaha/",
+     "note": "Clubhouse dining room seats about 100 per snippet; not confirmed as a wedding venue."
+    },
+    {
+     "name": "The Club at Indian Creek",
+     "town": "Elkhorn",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/the-club-at-indian-creek-elkhorn/643abe632c6f51b4.html",
+     "address": "3825 N 202nd, Elkhorn, NE"
+    },
+    {
+     "name": "A View in Fontenelle Hills",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/country-club-weddings/502-vendors.html",
+     "note": "Listed under country club weddings; not otherwise checked."
+    },
+    {
+     "name": "Omaha Press Club",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/omaha-ne/omaha-press-club-94798.html",
+     "note": "Listed on Eventective."
+    },
+    {
+     "name": "St. Peter Parish Hall (Holy Spirit Family)",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.holyspiritfamily.org/st-peter-church/spn-hall-rental",
+     "note": "Hall rental for family events and weddings; $125 parishioners, $250 others per page; ceremony only in the church."
+    },
+    {
+     "name": "St. Mary Parish Center (Holy Spirit Family)",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://holyspiritfamily.org/st-mary-church/smo-hall-rental",
+     "note": "School basement hall for family gatherings and weddings."
+    },
+    {
+     "name": "Mainelli Center, St. Robert Bellarmine",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.stroberts.com/images/stories/documents/2026%20Mainelli%20Rental%20and%20Use%20Agreement_VF.pdf",
+     "address": "11802 Pacific St, Omaha",
+     "note": "Rental agreement; wedding receptions priced for parishioners."
+    },
+    {
+     "name": "First Central Congregational Church",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://firstcentral.org/contact-us/wedding",
+     "address": "421 S 36th St, Omaha",
+     "note": "Non-members welcome."
+    },
+    {
+     "name": "First Unitarian Universalist Church of Omaha",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://firstuuomaha.org/weddings",
+     "note": "Non-member weddings welcome."
+    },
+    {
+     "name": "First Christian Church Omaha",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/first-christian-church-omaha-omaha/7ca780b5fee20042.html",
+     "note": "On Dodge St; up to 350 per listing."
+    },
+    {
+     "name": "Omaha Wedding Chapel",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/12257/omaha-wedding-chapel",
+     "address": "4501 S 96th St, Omaha",
+     "note": "Up to 75 guests per listing."
+    },
+    {
+     "name": "Olive Crest United Methodist Church",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://assets.punchbowl.com/vendors/ne-nebraska/omaha/6791344/olive-crest-umc",
+     "address": "7180 N 60th St, Omaha",
+     "note": "Social hall about 1,700 sq ft rents from $40 an hour per listing."
+    },
+    {
+     "name": "Dowd Memorial Chapel, Boys Town",
+     "town": "Boys Town",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.boystown.org/marydowdsociety/dowd-chapel-restoration",
+     "note": "Chapel exists; wedding use not stated."
+    },
+    {
+     "name": "Immaculate Conception Parish (Boys Town)",
+     "town": "Boys Town",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://archomaha.org/find-a-parish/",
+     "note": "On Archdiocese parish finder."
+    },
+    {
+     "name": "St. Gerald Parish",
+     "town": "Ralston",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://archomaha.org/find-a-parish/",
+     "note": "On Archdiocese parish finder."
+    },
+    {
+     "name": "St. Patrick Parish",
+     "town": "Elkhorn",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://archomaha.org/find-a-parish/",
+     "note": "On Archdiocese parish finder."
+    },
+    {
+     "name": "St. John the Evangelist Parish",
+     "town": "Valley",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://archomaha.org/find-a-parish/",
+     "note": "On Archdiocese parish finder."
+    },
+    {
+     "name": "Jewish Community Center of Omaha (Staenberg Kooper Fellman Campus)",
+     "town": "Omaha",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.jccomaha.org/wp-content/uploads/2023/09/Rental-Booklet23-web.pdf",
+     "note": "Has a published rental booklet; wedding use not checked."
+    },
+    {
+     "name": "Castle Barrett Reception Hall",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "4330 Leavenworth St, Omaha, NE 68105"
+    },
+    {
+     "name": "Tip Top Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "1502 Cuming St, Omaha, NE 68102"
+    },
+    {
+     "name": "Hall 31",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "3602 S 31st St, Omaha, NE 68105"
+    },
+    {
+     "name": "It's An Event! Social Hall",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "8061 Blondo St, Omaha, NE 68134"
+    },
+    {
+     "name": "Millard Plaza Ballroom & Catering Service",
+     "town": "Millard",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "5339 S 139th Plz, Omaha, NE 68137"
+    },
+    {
+     "name": "Bel Air Banquet Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "address": "12100 W Center Rd Ste 520, Omaha, NE 68144"
+    },
+    {
+     "name": "Arbor Hall (The Arbor)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/arbor-hall-omaha-ne-215282",
+     "address": "14040 Arbor St, Omaha, NE 68144"
+    },
+    {
+     "name": "The Barn at Ackerhurst Dairy Farm",
+     "town": "Bennington",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/the-barn-at-the-ackerhurst-dairy-farm",
+     "address": "15220 Military Road, Bennington, NE 68007"
+    },
+    {
+     "name": "Countryside Venue",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/countryside-venue/388494d32c99183d.html",
+     "note": "Described as just outside Valley; up to 200 guests per listing."
+    },
+    {
+     "name": "A View West Shores",
+     "town": "Waterloo",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/country-club-weddings/502-vendors.html",
+     "note": "Listed in Waterloo, NE on WeddingWire's country club list."
+    },
+    {
+     "name": "Elkhorn Shores",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/elkhorn-shores/bf6b24ffdc5f51ff.html",
+     "note": "Outdoor wedding and event location per listing."
+    },
+    {
+     "name": "A Venue on the Ridge",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/a-venue-on-the-ridge-elkhorn-ne-236588"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Topic searches (Legion/VFW, K of C, ethnic halls, country clubs, church halls, lodges, union halls, Scottish Rite/Shrine, municipal golf, clubs); fetched Archdiocese parish finder, fraternal lodge directory, WeddingWire, Eventective and Yellow Pages lists.",
+     "found": 47
+    },
+    {
+     "town": "Boys Town",
+     "how": "One search on Dowd Chapel and Boys Town venues; Archdiocese finder shows Immaculate Conception parish.",
+     "found": 2
+    },
+    {
+     "town": "Ralston",
+     "how": "One search for Legion/VFW/hall rentals; found Ralston Arena only. St. Gerald parish from the Archdiocese finder.",
+     "found": 2
+    },
+    {
+     "town": "Waterloo",
+     "how": "Combined Valley/Waterloo hall search plus a Waterloo Elks search; the Elks results were all Waterloo, Iowa, so none counted.",
+     "found": 1
+    },
+    {
+     "town": "Bennington",
+     "how": "One town search; the Zola, WeddingWire and Eventective results led to the Ackerhurst barn. No hall, Legion or fire hall seen.",
+     "found": 1
+    },
+    {
+     "town": "King Lake",
+     "how": "Not searched on its own because of the budget; nothing turned up in county-wide results.",
+     "found": 0
+    },
+    {
+     "town": "Valley",
+     "how": "Combined Valley/Waterloo search for halls and fire halls; Countryside Venue found, no hall seen. St. John the Evangelist parish from the Archdiocese finder.",
+     "found": 2
+    },
+    {
+     "town": "Venice",
+     "how": "Not searched on its own because of the budget; nothing turned up in county-wide results.",
+     "found": 0
+    },
+    {
+     "town": "Elkhorn",
+     "how": "One golf search and one Legion search; Elkhorn Legion post has only a MapQuest listing with no rental info. St. Patrick parish from the Archdiocese finder.",
+     "found": 4
+    },
+    {
+     "town": "Millard",
+     "how": "Covered through Omaha and Eventective, Yellow Pages and Millard-named searches (Millard Social Hall, Millard Plaza Ballroom). No separate Millard fire or Legion hall seen.",
+     "found": 2
+    }
+   ],
+   "searches_used": 22,
+   "blocked": [
+    "growomaha.com (403)",
+    "hearnebraska.org page (500)",
+    "sokolomaha.org (loaded, but no rental info; Sokol sold its auditorium in 2020)",
+    "tangiershrine.wildapricot.org (404 on direct fetch, though it appeared in search results)"
+   ],
+   "notes": "The Archdiocese finder lists 39 Omaha parishes plus Boys Town, Ralston, Elkhorn and Valley. I added only the four small-town ones and the Catholic halls with published rental pages, since a per-parish rental check did not fit the budget. Sokol Omaha sold its auditorium in 2020, so it was left out. Papillion, Bellevue and Council Bluffs places that came up (Legion Post 32, Falconwood Park) are outside Douglas County and left out. Unchecked: Polish and Lithuanian halls (none found), Omaha fire halls, trade union halls, AMVETS, Moose, American Legion posts in Omaha, and Danish Brotherhood. Directory-only fraternal entries have unknown wedding use. Yellow Pages and fraternal finder listings are third-party and may be out of date."
+  },
+  {
+   "key": "commercial",
+   "candidates": [
+    {
+     "name": "Leo Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up",
+     "note": "Omaha Event Group, North Downtown; listed up to 200 guests"
+    },
+    {
+     "name": "The Vintage Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up"
+    },
+    {
+     "name": "FOE 38 Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up",
+     "note": "Historic downtown ballroom"
+    },
+    {
+     "name": "Simply Ballroom",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2"
+    },
+    {
+     "name": "Founders One Nine",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up",
+     "note": "Industrial-style, downtown"
+    },
+    {
+     "name": "Venues at The Granary",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-at-the-granary",
+     "note": "Venues by Abraham Catering. Zola lists it in Ralston, other listings say Omaha; address not seen"
+    },
+    {
+     "name": "The Diamond Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/"
+    },
+    {
+     "name": "Il Palazzo (Omaha Palazzo)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "5110 N 132nd St, Omaha, NE",
+     "evidence_url": "https://wedding-spot.com/venue/7431/il-palazzo",
+     "note": "Banquet hall/restaurant; West Omaha"
+    },
+    {
+     "name": "The Woolworth",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-woolworth-omaha-ne-2046335",
+     "note": "Old Market, Omaha Event Group"
+    },
+    {
+     "name": "The Garden Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-garden-room-omaha-ne-1084965",
+     "note": "Downtown; Omaha Event Group"
+    },
+    {
+     "name": "Omaha Design Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/omaha-design-center-omaha/d8f8eb441e0a002f.html"
+    },
+    {
+     "name": "Empire Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/empire-room-omaha-ne-2034933",
+     "note": "Midtown"
+    },
+    {
+     "name": "DC Centre Banquet Facility",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/dc-centre-banquet-facility-omaha-ne-278232"
+    },
+    {
+     "name": "The Post Event Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/the-post-event-center/c7f787fab144d4f8.html"
+    },
+    {
+     "name": "1316 Jones Street",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "1316 Jones Street, Omaha, NE",
+     "evidence_url": "https://www.theknot.com/marketplace/1316-jones-street-omaha-ne-798477",
+     "note": "Old Market; outdoor deck"
+    },
+    {
+     "name": "Gather in Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/gather-in-omaha-omaha-ne-2067352",
+     "note": "Old Market restaurant and special event venue"
+    },
+    {
+     "name": "JAMS Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://venues.tripleseat.com/venues/omaha/jams-old-market",
+     "note": "Has private event space (Loft 204)"
+    },
+    {
+     "name": "Lucile's Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/lucile-s-old-market-581405.html",
+     "note": "Courtyard and dining rooms; private events"
+    },
+    {
+     "name": "Dubliner Pub",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.theknot.com/marketplace/the-omar-omaha-ne-598310",
+     "note": "Old Market event space listed in search summary; source page for Dubliner not seen directly"
+    },
+    {
+     "name": "The Blackstone Meatball",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa",
+     "note": "Indoor and outdoor private space, listed up to 130"
+    },
+    {
+     "name": "Blue Sushi Sake Grill",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://party-request.tripleseat.com/venues/RXyFToYw/",
+     "note": "Private event lead form seen; location in Omaha not confirmed"
+    },
+    {
+     "name": "Fig Omaha (Kiewit Luminarium)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/site-1-brewery",
+     "note": "Riverfront, private rentals per search summary"
+    },
+    {
+     "name": "The Omar",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-omar-omaha-ne-598310",
+     "note": "Midtown"
+    },
+    {
+     "name": "The Scene Event Space",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://theknot.com/marketplace/the-scene-event-space-omaha-ne-2099918"
+    },
+    {
+     "name": "The Pella at Blackstone",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/1316-jones-street-omaha-ne-798477",
+     "note": "Restored chapel, Blackstone District; seats about 200; seen only in a search summary"
+    },
+    {
+     "name": "The Old Mattress Factory",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/",
+     "note": "North Downtown"
+    },
+    {
+     "name": "Slowdown",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/",
+     "note": "North Downtown; music venue listed on Wedding Spot"
+    },
+    {
+     "name": "Omaha Wedding Chapel",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/"
+    },
+    {
+     "name": "Charlie's on the Lake",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/",
+     "note": "Lakeside"
+    },
+    {
+     "name": "Site-1 Brewing / Site 1 Brewery",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/site-1-brewery",
+     "note": "Downtown, Farnam St."
+    },
+    {
+     "name": "Big Grove Brewery & Taproom Omaha",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://biggrove.com/pages/omaha-private-events",
+     "note": "Edge District; private events page, cocktail capacity 120 with patio"
+    },
+    {
+     "name": "Upstream Brewing Company",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/upstream-brewing-company-omaha-ne-992073",
+     "note": "Party room and rooftop; small receptions and rehearsal dinners"
+    },
+    {
+     "name": "Benovia Winery",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "address": "1017 Howard St, Omaha, NE",
+     "evidence_url": "https://www.exploretock.com/benoviawinery/event/567133",
+     "note": "Hosts events; private rentals not confirmed"
+    },
+    {
+     "name": "Omaha Marriott Downtown at the Capitol District",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-marriott-downtown-at-the-capitol-district-omaha-ne-1019962",
+     "note": "Capitol Ballroom"
+    },
+    {
+     "name": "DoubleTree by Hilton Omaha Downtown",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.hilton.com/en/hotels/omah-dt-doubletree-omaha-downtown/events"
+    },
+    {
+     "name": "The Farnam, Autograph Collection",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.thefarnamhotel.com/omaha-wedding-venues",
+     "note": "Rosewater Ballroom"
+    },
+    {
+     "name": "Omaha Marriott (West)",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/hotels/event-planning/wedding-planning/omawe-omaha-marriott/",
+     "note": "West Omaha; Walnut Grand Ballroom"
+    },
+    {
+     "name": "Hilton Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/hilton-omaha-omaha-ne-222582",
+     "note": "Grand Central and Blackstone ballrooms"
+    },
+    {
+     "name": "Wyndham Omaha West Dodge",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wyndhamhotels.com/wyndham/omaha-nebraska/wyndham-omaha-west-dodge/meetings-and-events/weddings"
+    },
+    {
+     "name": "Aloft Omaha West",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omaal-aloft-omaha-west/events/"
+    },
+    {
+     "name": "Hotel Deco Omaha, Tapestry Collection by Hilton",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/"
+    },
+    {
+     "name": "The Magnolia Hotel Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-magnolia-hotel-omaha-omaha-ne-489475",
+     "note": "Magnolia Ballroom and Lavender Room"
+    },
+    {
+     "name": "Kimpton Cottonwood Hotel",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "address": "302 South 36th Street, Omaha, NE",
+     "evidence_url": "https://www.theknot.com/marketplace/kimpton-cottonwood-hotel-omaha-ne-2030712",
+     "note": "Schimmel Ballroom"
+    },
+    {
+     "name": "Omaha Marriott Regency",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "address": "10220 Regency Circle, Omaha, NE",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-marriott-regency-omaha-ne-248327",
+     "note": "Listed on The Knot"
+    },
+    {
+     "name": "Courtyard by Marriott Omaha Downtown/Old Market Area",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omacy-courtyard-omaha-downtown-old-market-area/events",
+     "note": "Event page seen"
+    },
+    {
+     "name": "Even Hotel Omaha Downtown",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.ihg.com/evenhotels/hotels/jp/ja/omaha/omadt/hoteldetail/meetings-events",
+     "note": "Meetings and events page seen"
+    },
+    {
+     "name": "Hilton Garden Inn Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha",
+     "note": "Zola listing; which Omaha property not confirmed"
+    },
+    {
+     "name": "Holiday Inn Downtown Omaha Waterpark",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up",
+     "note": "Hotel ballroom per Zola"
+    },
+    {
+     "name": "Scott Conference Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/search/bennington-ne--wedding-venues",
+     "note": "Spaces for 500 to 700; one search summary only, address not seen"
+    },
+    {
+     "name": "Joslyn Castle & Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "address": "3902 Davenport Street, Omaha, NE 68131",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/joslyn-castle-gardens"
+    },
+    {
+     "name": "The Bohemian Gardens",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "1424 S 13th Street, Omaha, NE 68108",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/the-bohemian-gardens"
+    },
+    {
+     "name": "Lauritzen Gardens",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/lauritzen-gardens-omaha-ne-264187",
+     "note": "Public garden; likely overlaps public slice"
+    },
+    {
+     "name": "The Durham Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa",
+     "note": "Likely overlaps public slice"
+    },
+    {
+     "name": "Omaha Performing Arts (Orpheum, Holland Center, Steelhouse)",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/"
+    },
+    {
+     "name": "The Players Club (Deer Creek)",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/",
+     "note": "Likely overlaps halls/clubs slice"
+    },
+    {
+     "name": "The Club at Indian Creek",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/wedding-venues/nebraska/omaha/",
+     "note": "Likely overlaps halls/clubs slice"
+    },
+    {
+     "name": "Villa Aletta",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa",
+     "note": "Outdoor-oriented; location in Omaha not confirmed"
+    },
+    {
+     "name": "Eclectic Artist's Loft & Studio (The Ostie)",
+     "town": "Omaha",
+     "category": "private_estate_rental",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.peerspace.com/pages/listings/67856a1b900991d10f1eee9f",
+     "note": "Peerspace, Jefferson Square, up to 50; also on Airbnb"
+    },
+    {
+     "name": "Junction Room",
+     "town": "Omaha",
+     "category": "private_estate_rental",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.peerspace.com/venues/omaha--ne/event-venue",
+     "note": "Peerspace, downtown, up to 64"
+    },
+    {
+     "name": "The Downtown Omaha Oasis",
+     "town": "Omaha",
+     "category": "private_estate_rental",
+     "markets_weddings": "unknown",
+     "address": "1402 Leavenworth, Omaha, NE",
+     "evidence_url": "https://venues.expopass.com/venues/the-downtown-omaha-oasis-omaha-uMJvwx64HN",
+     "note": "Vacation rental with 6,000 sq ft rooftop event space"
+    },
+    {
+     "name": "Midtown/downtown entire-home rental allowing weddings up to 80 (listing name not captured)",
+     "town": "Omaha",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.vrbo.com/en-gb/p869384vb",
+     "note": "Which of the VRBO listings shows the 80-guest wedding allowance was not confirmed; name is a placeholder"
+    },
+    {
+     "name": "Millard Social Hall (Eddie's Catering)",
+     "town": "Millard",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "10508 S 144th St, Omaha, NE",
+     "evidence_url": "https://eventective.com/omaha-ne/millard-social-hall-eddie-s-catering-641486.html"
+    },
+    {
+     "name": "Millard Plaza Ballroom & Catering",
+     "town": "Millard",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "address": "5339 S 139th Plz, Omaha, NE",
+     "evidence_url": "https://www.yellowpages.com/omaha-ne/banquet-facility",
+     "note": "Yellow Pages listing; current operation not confirmed"
+    },
+    {
+     "name": "Hiro 88 Millard",
+     "town": "Millard",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "address": "17664 Welch Plz, Omaha, NE",
+     "evidence_url": "https://bridebook.com/us-en/wedding-venues/hiro-88-millard-omaha-nebraska-usqgnpwz8N"
+    },
+    {
+     "name": "Courtyard by Marriott Omaha La Vista (Windsor Ballroom)",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omalv-courtyard-omaha-la-vista/events",
+     "note": "Name says La Vista (Sarpy County); likely outside Douglas County, flag for other run"
+    },
+    {
+     "name": "Zenia Omaha",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "450 S 193rd St, Elkhorn, NE",
+     "evidence_url": "https://www.theknot.com/marketplace/zenia-omaha-elkhorn-ne-2095713",
+     "note": "A BBB listing gives 4550 N 216th St; address conflicts"
+    },
+    {
+     "name": "A Venue on the Ridge",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/a-venue-on-the-ridge-elkhorn-ne-236588",
+     "note": "On-site accommodations"
+    },
+    {
+     "name": "Elkhorn Shores",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/elkhorn-shores-elkhorn-ne-2064643",
+     "note": "Outdoor venue, 300+ guests"
+    },
+    {
+     "name": "A View West Shores",
+     "town": "Waterloo",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/search/elkhorn-ne--wedding-venues--limited-services",
+     "note": "Up to 900 guests per Zola; address not seen"
+    },
+    {
+     "name": "The Barn at the Ackerhurst Dairy Farm",
+     "town": "Bennington",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "address": "15220 Military Road, Bennington, NE 68007",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/the-barn-at-the-ackerhurst-dairy-farm"
+    },
+    {
+     "name": "Countryside Venue",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/waterloo-ne/wedding-venues",
+     "note": "Described as just outside Valley; about 4,000 sq ft indoor, up to 200; address not seen"
+    },
+    {
+     "name": "Wiebe Ralston Banquet Hall (Ralston Arena)",
+     "town": "Ralston",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "7300 Q Street, Ralston, NE",
+     "evidence_url": "https://wedding-spot.com/venue/7432/ralston-arena"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Five searches (ballrooms, barns, breweries/wineries, hotels, Old Market, Peerspace, B&B, midtown, Airbnb) plus one Wedding Spot list fetch; results are mostly Zola, Knot, WeddingWire and Cvent search snippets",
+     "found": 62
+    },
+    {
+     "town": "Boys Town",
+     "how": "One search; only directory pages for nearby venues, no Boys Town rental found",
+     "found": 0
+    },
+    {
+     "town": "Ralston",
+     "how": "One search on banquet halls and event venues",
+     "found": 1
+    },
+    {
+     "town": "Waterloo",
+     "how": "One combined Waterloo/Valley search plus Elkhorn search results",
+     "found": 1
+    },
+    {
+     "town": "Bennington",
+     "how": "One search on Bennington venues",
+     "found": 1
+    },
+    {
+     "town": "King Lake",
+     "how": "One combined King Lake/Venice search; nothing found",
+     "found": 0
+    },
+    {
+     "town": "Valley",
+     "how": "Combined Waterloo/Valley search",
+     "found": 1
+    },
+    {
+     "town": "Venice",
+     "how": "Combined King Lake/Venice search; nothing found",
+     "found": 0
+    },
+    {
+     "town": "Elkhorn",
+     "how": "Two searches (Elkhorn venues, West Omaha/168th)",
+     "found": 3
+    },
+    {
+     "town": "Millard",
+     "how": "One search on Millard banquet and reception venues",
+     "found": 3
+    }
+   ],
+   "searches_used": 14,
+   "notes": "Searches were directory snippets, so few addresses were seen directly. No pages were fetched except Wedding Spot's Omaha list (no addresses). Seen but left out as outside Douglas County: Northern Lights Venue (Fort Calhoun), Bellevue Berry Farm and Karen's Fireside (Papillion), Rock Hill Windmill and Venue 1883 (Plattsmouth), Wishing Hills Barn, Beardmore Event Center (Bellevue), Cellar 426 (Ashland), Soaring Wings (Springfield), Bella Terre (Glenwood IA), Castle Unicorn, WaConDa Woods (Union), Fox Creek Landing (Dunbar). The Courtyard La Vista entry is probably Sarpy County. The Granary's town is conflicting (Zola says Ralston). No Omaha distillery or standalone B&B with event rentals was found. Dubliner Pub and Blue Sushi evidence is thin. The VRBO placeholder entry needs a later pass to identify the actual listing.",
+   "blocked": [
+    "The Knot and WeddingWire (read from search results only)",
+    "Wedding Spot filter page showed no addresses"
+   ]
+  },
+  {
+   "key": "rooms-east",
+   "candidates": [
+    {
+     "name": "The Dubliner",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/the-dubliner",
+     "note": "Old Market pub with private room, stage, dance floor; Zola wedding listing"
+    },
+    {
+     "name": "Lucile's Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/lucile-s-old-market-581405.html",
+     "address": "1316 Jones Street"
+    },
+    {
+     "name": "Gather Omaha",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/gather-in-omaha-omaha-ne-2067352",
+     "note": "Old Market restaurant and event venue, multiple spaces"
+    },
+    {
+     "name": "Le Bouillon",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/le-bouillon-641108.html",
+     "note": "Several private event spaces, Old Market"
+    },
+    {
+     "name": "Blue Sushi Sake Grill (Old Market)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://venues.tripleseat.com/venues/omaha/blue-sushi-sake-grill",
+     "note": "Third floor private event space"
+    },
+    {
+     "name": "Jams Old Market",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://venues.tripleseat.com/venues/omaha/jams-old-market",
+     "address": "1101 Harney Street"
+    },
+    {
+     "name": "Upstream Brewing Company (Old Market)",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/upstream-brewing-company-omaha-ne-992073",
+     "note": "Old Market Party Room 1,500+ sq ft"
+    },
+    {
+     "name": "The Woolworth",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-woolworth-omaha-ne-2046335",
+     "note": "Historic Old Market venue"
+    },
+    {
+     "name": "The Farnam Hotel (Rosewater Ballroom)",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.thefarnamhotel.com/omaha-wedding-venues"
+    },
+    {
+     "name": "Courtyard by Marriott Omaha Downtown/Old Market",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omacy-courtyard-omaha-downtown-old-market-area/events"
+    },
+    {
+     "name": "Residence Inn by Marriott Omaha Downtown/Old Market",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omart-residence-inn-omaha-downtown-old-market-area/events"
+    },
+    {
+     "name": "Hotel Deco Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/"
+    },
+    {
+     "name": "The Gallery at The Capitol District",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-gallery-at-the-capitol-district-omaha-ne-2030578",
+     "note": "Run by Omaha Marriott Downtown"
+    },
+    {
+     "name": "Omaha Marriott Downtown at the Capitol District",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.marriott.com/hotels/event-planning/business-meeting/omawe-omaha-marriott/"
+    },
+    {
+     "name": "Omaha Design Center",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-design-center-omaha-ne-961291"
+    },
+    {
+     "name": "Omaha Performing Arts: Holland Center, Orpheum Theater, Tenaska Center",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://o-pa.org/visit-our-venues/event-rentals/",
+     "note": "Theaters and halls; Skyview Terrace at Holland Center"
+    },
+    {
+     "name": "Slowdown",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://ws-render-wspr.us-west-2.lb.cvent.com/venue/12249/slowdown",
+     "address": "729 North 14th Street",
+     "note": "Music venue, North Downtown"
+    },
+    {
+     "name": "The Matt Omaha",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa",
+     "address": "13th and Cass Streets",
+     "note": "Former Old Mattress Factory; search summary cited it hosting weddings, listing page itself not fetched"
+    },
+    {
+     "name": "The Downtown Omaha Oasis",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://venues.expopass.com/venues/the-downtown-omaha-oasis-omaha-uMJvwx64HN",
+     "note": "Private rooftop and theater, small groups"
+    },
+    {
+     "name": "Downtown Omaha Brewery & Distillery (Giggster listing)",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://giggster.com/find/omaha--ne/private-dining-rooms",
+     "note": "Possibly Brickway; listing unnamed"
+    },
+    {
+     "name": "Brickway Brewery & Distillery",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/brickway-brewery-distillery-771455.html"
+    },
+    {
+     "name": "Site-1 Brewing",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/site1-brewing-venue-omaha-ne-2073598"
+    },
+    {
+     "name": "Scriptown Brewing Company (Kaufmann Room)",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://thevendry.com/venue/238845/scriptown-brewing-company-omaha-ne/space/127754"
+    },
+    {
+     "name": "Big Grove Brewery and Taproom (Omaha)",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://biggrove.com/pages/omaha-private-events"
+    },
+    {
+     "name": "Corkscrew Wine & Cheese (Blackstone)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://prod.thevendry.com/venue/233637/corkscrew-wine-cheese-blackstone-district-omaha-ne"
+    },
+    {
+     "name": "Little Ricky's (Blackstone)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://growomaha.com/party-rooms",
+     "note": "Rooftop and indoor bar up to 75"
+    },
+    {
+     "name": "Bob & Willie's Wonderbowl (Blackstone)",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/bob-willie-s-wonderbowl-blackstone-763200.html",
+     "note": "Bowling and entertainment venue"
+    },
+    {
+     "name": "District Loft Benson",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091",
+     "address": "6121 Maple Street"
+    },
+    {
+     "name": "Sundee Event Venue",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/sundee-event-venue-omaha-ne-2076200",
+     "address": "6007 Maple Street"
+    },
+    {
+     "name": "Benson Theatre",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www-eur.cvent.com/venues/omaha/movie-theatre/benson-theatre/venue-4f0f23fb-a3e8-4031-9674-15b5fb84396c",
+     "address": "6054 Maple Street"
+    },
+    {
+     "name": "Infusion Brewing Co. Benson",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://thevendry.com/venue/238847/infusion-brewing-co.-benson-omaha-ne",
+     "address": "6115 Maple Street"
+    },
+    {
+     "name": "Radial Arts Center",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.artscouncil.nebraska.gov/explore/certified-creative-districts/creative-district-benson/",
+     "note": "4,300 sq ft gallery and multi-use space, Benson"
+    },
+    {
+     "name": "The Scene Event Space",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://theknot.com/marketplace/the-scene-event-space-omaha-ne-2099918",
+     "note": "Neighborhood not confirmed"
+    },
+    {
+     "name": "Founders One Nine",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/founders-one-nine-omaha-ne-2037124",
+     "note": "Location not confirmed"
+    },
+    {
+     "name": "The Omar (Omar Building)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-omar-omaha-ne-598310",
+     "note": "Midtown"
+    },
+    {
+     "name": "Empire Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/empire-room-omaha-ne-2034933",
+     "note": "Midtown"
+    },
+    {
+     "name": "The Living Room",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-living-room-omaha-ne-611514",
+     "note": "Location not confirmed"
+    },
+    {
+     "name": "The Venue at Highlander",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-venue-at-highlander-omaha-ne-2008626",
+     "note": "North Omaha area, not confirmed"
+    },
+    {
+     "name": "Sullivan's Steakhouse Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.sullivanssteakhouse.com/omaha-private-dining",
+     "note": "Midtown, wine cellar room and smaller room"
+    },
+    {
+     "name": "Smokin' Oak Wood-Fired Pizza & Taproom",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://midtowncrossing.com/private-dining-at-midtown-crossing",
+     "note": "Midtown Crossing; party room, wine room, patio"
+    },
+    {
+     "name": "Graze Craze (Midtown Crossing)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://midtowncrossing.com/private-dining-at-midtown-crossing",
+     "note": "Indoor space 40+ and patio"
+    },
+    {
+     "name": "Baela Rose",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.opentable.com/r/baela-rose-omaha",
+     "address": "4919 Underwood Ave",
+     "note": "Dundee; listing says rentable for weddings"
+    },
+    {
+     "name": "Dario's Brasserie",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.opentable.com.au/r/darios-brasserie-omaha",
+     "address": "4920 Underwood Ave",
+     "note": "Dundee; party room"
+    },
+    {
+     "name": "Pitch Pizzeria Dundee",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.opentable.com/pitch-pizzeria-dundee?scpref=111",
+     "address": "5021 Underwood Ave",
+     "note": "Private dining tag"
+    },
+    {
+     "name": "Courtyard by Marriott Omaha Aksarben Village",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.marriott.com/en-us/hotels/omawt-courtyard-omaha-aksarben-village/events"
+    },
+    {
+     "name": "Regus Aksarben Village (meeting rooms)",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "no",
+     "evidence_url": "https://www.regus.com/en-us/united-states/nebraska/omaha/aksarben-village-4-3749",
+     "address": "2111 S 67th St, Suite 300",
+     "note": "Coworking, conference rooms only; likely not a wedding fit"
+    },
+    {
+     "name": "Cafe Postale",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/cafe-postale-omaha-ne-2067837",
+     "note": "Little Italy, Rail and Commerce Building"
+    },
+    {
+     "name": "Sheelytown Market",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.peerspace.com/pages/listings/6ada2fdc5fef278c83e8bd33",
+     "note": "Little Italy, rentable on Peerspace"
+    },
+    {
+     "name": "Santa Lucia Hall",
+     "town": "Omaha",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.santaluciafestival.com/the-hall",
+     "note": "Near 7th and Pierce, Little Italy"
+    },
+    {
+     "name": "Venues by Abraham Catering",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/venues-by-abraham-catering-omaha-ne-740864"
+    },
+    {
+     "name": "Charles Schwab Field Omaha (Club Lounge)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://charlesschwabfieldomaha.com/book-your-event/",
+     "note": "Site markets Club Level for weddings"
+    },
+    {
+     "name": "CHI Health Center Omaha (Lexus Club, suites)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://chihealthcenteromaha.com/?p=854"
+    },
+    {
+     "name": "Spare Time Omaha (Lakeside Hills Plaza)",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.sparetimeentertainment.com/omaha/events/",
+     "note": "West of 72nd likely; advertised weddings"
+    },
+    {
+     "name": "Scorz Sports Center",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/scorz-sports-center-168571.html",
+     "address": "7602 Main St",
+     "note": "Near 72nd; borderline slice"
+    },
+    {
+     "name": "ICC Rec Center bowling",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://latinmassomaha.org/?p=115",
+     "address": "2701 S. 25th St",
+     "note": "South Omaha; from search snippet only"
+    },
+    {
+     "name": "Magnolia Hotel Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/wedding-venues/magnolia-hotel-omaha"
+    },
+    {
+     "name": "The Durham Museum",
+     "town": "Omaha",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/the-durham-museum-omaha-ne-578379"
+    },
+    {
+     "name": "Hilton Omaha",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.hilton.com/en/hotels/omacvhh-hilton-omaha/events"
+    },
+    {
+     "name": "1912 Benson",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://thevendry.com/venue/214800/1912-benson-omaha-ne"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Neighborhood searches (Old Market, Capitol District, Benson, Blackstone, Dundee, Midtown, Aksarben, Little Italy, North Omaha, bowling, stadiums) plus Peerspace, Giggster and Midtown Crossing page fetches",
+     "found": 58
+    },
+    {
+     "town": "Boys Town",
+     "how": "Not searched; outside my east-of-72nd urban slice",
+     "found": 0
+    },
+    {
+     "town": "Ralston",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "Waterloo",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "Bennington",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "King Lake",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "Valley",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "Venice",
+     "how": "Not searched; outside my slice",
+     "found": 0
+    },
+    {
+     "town": "Elkhorn",
+     "how": "Not searched; west of 72nd, rooms-west slice",
+     "found": 0
+    },
+    {
+     "town": "Millard",
+     "how": "Not searched; west of 72nd, rooms-west slice",
+     "found": 0
+    }
+   ],
+   "searches_used": 10,
+   "blocked": [
+    "partyslate.com (403 on fetch)"
+   ],
+   "notes": "Fetches: Midtown Crossing private dining, Peerspace, Giggster, plus partyslate (blocked). Several Knot-only listings have unconfirmed neighborhoods. Spare Time and Scorz may sit west of or near 72nd and could duplicate rooms-west. The Matt Omaha, ICC Rec Center, Hilton and Magnolia are from search snippets only, so treat their evidence as thin."
+  },
+  {
+   "key": "rooms-west",
+   "candidates": [
+    {
+     "name": "Fleming's Prime Steakhouse & Wine Bar",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.flemingssteakhouse.com/locations/ne/omaha/private-dining",
+     "note": "Regency area; Regency Room private dining"
+    },
+    {
+     "name": "Timber Woodfire Bistro",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.opentable.com/private-dining?m=70",
+     "note": "Regency Court, south of Westroads; private room details not seen"
+    },
+    {
+     "name": "Millard Social Hall & Eddie's Catering",
+     "town": "Omaha",
+     "address": "10508 S 144th St",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/omaha-ne/millard-social-hall-eddie-s-catering-641486.html",
+     "note": "Millard; rental hall for weddings and parties per listing"
+    },
+    {
+     "name": "St. John Vianney Social Hall",
+     "town": "Omaha",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://sjvomaha.org/rental/",
+     "note": "Millard; rents for receptions per listing. Belongs to halls slice"
+    },
+    {
+     "name": "Local Beer Patio and Kitchen (Millard)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://prod.thevendry.com/venue/233647/local-beer-patio-and-kitchen-millard-omaha-ne",
+     "note": "Millard; listed as a venue on The Vendry"
+    },
+    {
+     "name": "Kona Grill (Omaha)",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.theknot.com/marketplace/kona-grill-omaha-ne-437023",
+     "note": "Listed on The Knot marketplace; location within Omaha not confirmed"
+    },
+    {
+     "name": "The Palazzo (Il Palazzo)",
+     "town": "Omaha",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-palazzo-omaha-ne-647877",
+     "note": "West Omaha near 132nd and Fort per listing; likely commercial slice"
+    },
+    {
+     "name": "Zenia Omaha",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/zenia-omaha-elkhorn-ne-2095713",
+     "note": "Ballroom, ceremonies and receptions"
+    },
+    {
+     "name": "A Venue on the Ridge",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/a-venue-on-the-ridge-elkhorn-ne-236588"
+    },
+    {
+     "name": "Elkhorn Shores",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/elkhorn-shores/bf6b24ffdc5f51ff.html",
+     "note": "Outdoor weddings and special events per listing"
+    },
+    {
+     "name": "Relevant Center",
+     "town": "Elkhorn",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Aloft Omaha West",
+     "town": "Elkhorn",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Ballroom listed for up to 260 per a search result; commercial slice"
+    },
+    {
+     "name": "Omaha Sports and Games Company",
+     "town": "Elkhorn",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Games venue with golf simulator; whole-venue rental per search snippet"
+    },
+    {
+     "name": "Elkhorn Esports Academy",
+     "town": "Elkhorn",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Gaming facility listed for party events"
+    },
+    {
+     "name": "The MARK (bowling/entertainment)",
+     "town": "Elkhorn",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Lucky Strike Elkhorn",
+     "town": "Elkhorn",
+     "address": "20902 Cumberland Dr",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://omahaguide.com/things-to-do/bowling-alleys/",
+     "note": "Formerly Bowlero Elkhorn; private event areas per search result. May be same business as The MARK; not confirmed"
+    },
+    {
+     "name": "Indian Creek Golf Course",
+     "town": "Elkhorn",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Blue Sky Patio and Pickleball",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Patio/event venue per listing"
+    },
+    {
+     "name": "Bob & Willie's Wonderbowl Regency",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Bowling, Regency area"
+    },
+    {
+     "name": "Spare Time Entertainment Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.sparetimeentertainment.com/omaha/lanes/",
+     "note": "Private bar suite and full-facility rental per search result"
+    },
+    {
+     "name": "Dave & Buster's Omaha",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Taxi's Grille and Bar",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Granite City Food & Brewery",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Lazlo's Brewery & Grill (Omaha)",
+     "town": "Omaha",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Which Omaha location not confirmed"
+    },
+    {
+     "name": "Charlie's On the Lake",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "Listed as restaurant/event venue"
+    },
+    {
+     "name": "Stokes West Omaha",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Blackstone Meatball",
+     "town": "Omaha",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/waterloo-ne/party-event-venues",
+     "note": "Private and semi-private indoor and outdoor space, parties up to 130 per search snippet; two locations, addresses not seen. Midtown location is east slice"
+    },
+    {
+     "name": "Lucky Bucket Brewing Company",
+     "town": "La Vista",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "La Vista is Sarpy County, outside this county; Barrel Room per search snippet"
+    },
+    {
+     "name": "Tiburon Golf Club",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Pacific Springs Golf Course",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Players Club at Deer Creek",
+     "town": "Omaha",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues",
+     "note": "All-inclusive bridal packages per a Bennington-area search result"
+    },
+    {
+     "name": "Scorz Sports Center",
+     "town": "Omaha",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/omaha-ne/scorz-sports-center-168571.html",
+     "note": "Party room over 12-lane bowling center"
+    },
+    {
+     "name": "Western Bowl",
+     "town": "Millard",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://omahaguide.com/things-to-do/bowling-alleys/",
+     "note": "Bowling alley; private room not confirmed"
+    },
+    {
+     "name": "Ralston Arena (Wiebe Ralston Banquet Hall)",
+     "town": "Ralston",
+     "address": "7300 Q St",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://cvent.com/venues/ralston/special-event-venue/the-wiebe-ralston-banquet-hall/venue-772b2d7e-670c-475a-8750-d15853eb1cc3",
+     "note": "Banquet hall inside the arena"
+    },
+    {
+     "name": "Venues at the Granary",
+     "town": "Ralston",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://visitnebraska.com/ralston/venues-granary",
+     "note": "Converted granary; Corbel Room for smaller events per search result"
+    },
+    {
+     "name": "The Barn at the Ackerhurst Dairy Farm",
+     "town": "Bennington",
+     "address": "15220 Military Road",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/the-barn-at-the-ackerhurst-dairy-farm"
+    },
+    {
+     "name": "VFW Post 2503",
+     "town": "Bennington",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/bennington-ne/wedding-venues",
+     "note": "Two banquet rooms per search result; exact town not confirmed (about 7 miles from Bennington)"
+    },
+    {
+     "name": "Countryside Venue",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/valley-ne/countryside-venue-743360.html",
+     "note": "Just outside Valley"
+    },
+    {
+     "name": "Valley Venue, LLC",
+     "town": "Valley",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "The Pines Country Club",
+     "town": "Valley",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "A View West Shores",
+     "town": "Waterloo",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/a-view-west-shores",
+     "note": "Lakefront wedding venue"
+    },
+    {
+     "name": "Farmer Browns Steak House",
+     "town": "Waterloo",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/elkhorn-ne/party-event-venues"
+    },
+    {
+     "name": "Robber's Cave",
+     "town": "Waterloo",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/waterloo-ne/party-event-venues",
+     "note": "Search result says weddings downstairs. Zola lists it in Lincoln, so town conflicts; verify"
+    },
+    {
+     "name": "Hampton Inn Omaha West Lakeside",
+     "town": "Omaha",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/omaha-palazzo-omaha-ne-647877",
+     "note": "Small wedding reception plans per search snippet; evidence page is a search-adjacent listing, commercial slice should verify"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Omaha",
+     "how": "Searched Westroads, Regency and Village Pointe private dining; fetched Eventective's Elkhorn-area party venue list (60 venues); searched rooftops, galleries, theaters (none found) and bowling or sports venues",
+     "found": 28
+    },
+    {
+     "town": "Boys Town",
+     "how": "One search; only generic Omaha-area directory results, no venue located in Boys Town",
+     "found": 0
+    },
+    {
+     "town": "Ralston",
+     "how": "One search plus directory results",
+     "found": 2
+    },
+    {
+     "town": "Waterloo",
+     "how": "One search plus Eventective list",
+     "found": 3
+    },
+    {
+     "town": "Bennington",
+     "how": "One search",
+     "found": 2
+    },
+    {
+     "town": "King Lake",
+     "how": "Not searched on its own; no results surfaced in any other search",
+     "found": 0
+    },
+    {
+     "town": "Valley",
+     "how": "One search",
+     "found": 3
+    },
+    {
+     "town": "Venice",
+     "how": "Not searched on its own; no results surfaced in any other search",
+     "found": 0
+    },
+    {
+     "town": "Elkhorn",
+     "how": "One search plus fetched Eventective and Zola lists",
+     "found": 9
+    },
+    {
+     "town": "Millard",
+     "how": "One search for private event space plus bowling search",
+     "found": 4
+    }
+   ],
+   "searches_used": 10,
+   "blocked": [
+    "visitomaha.com restaurants-with-party-rooms returned no usable listings (page content did not load)"
+   ],
+   "notes": "Most candidates come from the Eventective Elkhorn-area party venue list and Zola and Knot search results. Many are marked unknown for weddings because the list showed only a name and town. Addresses were left blank unless seen. No rooftops, galleries, theaters or coworking spaces turned up, and Village Pointe produced nothing. Only 10 of 30 searches were used. Boys Town, King Lake and Venice are likely empty but King Lake and Venice were not searched individually. Some entries (Palazzo, Aloft, Hampton Inn, Granary, Ralston Arena, church and VFW halls) fall into other agents' slices."
+  }
+ ],
+ "gaps": [
+  {
+   "scope": "Houses of worship that host ceremonies or rent a chapel or social hall: Catholic, Protestant, Orthodox, Jewish, Hindu and other congregations, especially the well-known wedding churches in Omaha proper, Elkhorn and Millard",
+   "towns": [
+    "Omaha",
+    "Elkhorn (part of Omaha)",
+    "Millard (part of Omaha)"
+   ],
+   "why": "Only about 15 church entries for a metro of hundreds of congregations, and most came from the Archdiocese finder. Well-known ceremony sites are absent, including St. Cecilia Cathedral, Trinity Cathedral (Episcopal), St. Mary Magdalene, St. Margaret Mary, St. Frances Cabrini, Christ the King, St. Wenceslaus, St. Vincent de Paul, Kountze Memorial Lutheran, First Presbyterian, Dundee Presbyterian, Countryside Community Church and the Tri-Faith campus, Temple Israel, Beth El Synagogue, St. John Greek Orthodox, the College of Saint Mary chapel and Mount Michael Abbey in Elkhorn. These are leads from memory, so each needs checking."
+  },
+  {
+   "scope": "City of Omaha public rentals: park pavilions and lodges, lakes, plazas, the riverfront, city community centers and municipal golf clubhouses",
+   "towns": [
+    "Omaha",
+    "Elkhorn (part of Omaha)",
+    "Millard (part of Omaha)"
+   ],
+   "why": "parks.omaha.gov returned 403, so no shelter, lodge or community center list was read. Only Elmwood, Memorial, Hanscom and Heartland of America parks appear. Missing leads: The RiverFront (Gene Leahy Mall, Lewis & Clark Landing), Turner Park at Midtown Crossing, Stinson Park at Aksarben Village, Zorinsky, Standing Bear and Glenn Cunningham lakes, Hummel, Fontenelle, Miller, Benson and Levi Carter parks, Neale Woods, community centers such as Montclair, Camelot, Adams Park and Christie Heights, and municipal course clubhouses such as Benson Park, Elmwood Park, Johnny Goodman and Applewood. Rental terms are unknown."
+  },
+  {
+   "scope": "Arts, history and cultural sites, theaters, music venues, arenas and college spaces in Omaha that rent for private events",
+   "towns": [
+    "Omaha"
+   ],
+   "why": "The big institutions are listed (Durham, Joslyn, Zoo, Lauritzen, O-pa, Kaneko), but many smaller cultural and historic spaces are not. Missing leads: Bemis Center for Contemporary Arts, Rose Theater, Film Streams (Dundee Theater and Ruth Sokolof Theater), Blue Barn Theatre, The Admiral (the former Sokol Auditorium), The Jewell, The Waiting Room, El Museo Latino, Love's Jazz & Arts Center, Great Plains Black History Museum, General Crook House and the Fort Omaha campus of Metropolitan Community College (including its Institute for the Culinary Arts), Florence Mill, Gerald R. Ford Birthsite and Gardens, Baxter Arena and UNO's Strauss Performing Arts Center."
+  },
+  {
+   "scope": "Veterans posts, fraternal lodges, ethnic and gymnastic halls, union halls and private member or country clubs in the Omaha city limits",
+   "towns": [
+    "Omaha",
+    "Elkhorn (part of Omaha)",
+    "Millard (part of Omaha)"
+   ],
+   "why": "No American Legion post, Moose lodge or AMVETS post appears anywhere in the county, and only two Knights of Columbus councils do. Ethnic halls stop at the Italian, Danish, German and Scandinavian ones. Sokol South Omaha and any Polish, Croatian, Greek, Mexican-American or Irish halls are not listed. Union halls show only firefighters and police. Two major private clubs are missing, Omaha Country Club and Shadow Ridge Country Club, along with Miracle Hill and Stone Creek golf courses. These are leads to confirm."
+  },
+  {
+   "scope": "Small-town and village public, civic and church spaces: community buildings, volunteer fire halls, Legion and VFW posts, village parks, churches beyond the Catholic parish, state and NRD recreation areas, and the Boys Town campus",
+   "towns": [
+    "Bennington",
+    "Valley",
+    "Waterloo",
+    "King Lake",
+    "Venice",
+    "Boys Town",
+    "Ralston"
+   ],
+   "why": "Each of these towns has 0 to 3 entries, and most came incidentally from directory lists. King Lake and Venice were never searched by themselves. In Boys Town only Dowd Chapel and the parish appear. Chambers Chapel, the Hall of History, the Visitor Center and the Father Flanagan House were not checked for rentals. Two Rivers State Recreation Area near Venice and Waterloo and the Papio NRD's Elkhorn Crossing Recreation Area are absent. Each town's own Legion post, fire hall and community building is unknown, and Ralston's city park shelters had no rental pages."
+  },
+  {
+   "scope": "Private rural and residential rentals: barns, farms, ranches, orchards, pumpkin patches, lake houses, acreages, and whole-home Airbnb, VRBO or Peerspace listings that allow events",
+   "towns": [
+    "Bennington",
+    "Valley",
+    "Waterloo",
+    "King Lake",
+    "Venice",
+    "Elkhorn (part of Omaha)",
+    "Omaha"
+   ],
+   "why": "The barn and farm category has only Ackerhurst in Bennington, plus Countryside Venue and Valley Venue in Valley, even though rural northern and western Douglas County is mostly acreage and river land. Lake communities like King Lake and the Valley and Waterloo lakes (for example, Ginger Cove) were not looked at for lake houses. The private estate category has 4 entries for the whole county, one without a captured listing name. No search targeted farms, orchards or vacation rentals outside Omaha proper."
+  }
+ ],
+ "logs": [
+  "Find: 297 distinct candidates from 6 of 6 agents; 87 searches reported"
+ ]
+}

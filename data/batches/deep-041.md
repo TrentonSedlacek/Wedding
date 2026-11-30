@@ -1,0 +1,5 @@
+- v0386: The Royal Grove, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0387: The Salvation Army Kroc Center, Omaha, NE (found as community_center_fairground_civic; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0388: The Scene Event Space, Omaha, NE (found as event_venue; seen at https://theknot.com/marketplace/the-scene-event-space-omaha-ne-2099918)
+- v0389: The Thompson Center at UNO, Omaha, NE (found as college; website https://www.unomaha.edu/thompson-center/weddings-and-events/weddings.php; seen at https://eventective.com/omaha-ne/wedding-venues https://www.unomaha.edu/thompson-center/available-spaces/wedding-rates.php)
+- v0390: The Venue, Omaha, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/the-venue--6)

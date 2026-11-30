@@ -1,0 +1,5 @@
+- v0200: FOE 38 Ballroom, Omaha, NE (found as hall_fraternal; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up)
+- v0204: Founders ONE | NINE, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/founders-one-nine-omaha-ne-2037124)
+- v0205: Four Oaks United Methodist Church, Omaha, NE (found as church_chapel; website https://sites.google.com/view/four-oaks-umc/resources/facilities; seen at https://sites.google.com/view/four-oaks-umc/resources/facilities)
+- v0207: Gather in Omaha, Omaha, NE (found as event_venue; seen at https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa https://www.theknot.com/marketplace/gather-in-omaha-omaha-ne-2067352)
+- v0208: Gather Omaha, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/gather-in-omaha-omaha-ne-2067352)

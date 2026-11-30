@@ -1,0 +1,8 @@
+- v0148: Castle Barrett Reception Hall, Omaha, NE; address 4330 Leavenworth St, Omaha, NE 68105; listed at https://www.theknot.com/marketplace/castle-barrett-omaha-ne-539867 https://www.yellowpages.com/omaha-ne/banquet-facility
+- v0169: District Loft Benson, Omaha, NE; address 6121 Maple St, Omaha, NE 68104; listed at https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091 https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2
+- v0195: First Christian Church Omaha, Omaha, NE; address 6630 Dodge St., Omaha, NE 68132; listed at https://www.weddingwire.com/biz/first-christian-church-omaha-omaha/7ca780b5fee20042.html
+- v0242: It's An Event! Social Hall, Omaha, NE; address 8061 Blondo St, Omaha, NE 68134; listed at https://www.yellowpages.com/omaha-ne/banquet-facility
+- v0282: Miracle Hill Golf & Tennis Center (Legacy Room), Omaha, NE; address 1401 North 120th Street, Omaha, NE 68154; listed at https://www.cvent.com/venues/omaha/golf-course/miracle-hill-golf-tennis-center/venue-e1bdee04-1bd9-4f0a-b80b-e3cf9183835f
+- v0292: Omaha Country Club, Omaha, NE; address 6900 Country Club Rd., Omaha, NE 68152; listed at https://wezoree.com/vendors/profile/19156-omaha-country-club
+- v0301: Omaha Police Union Hall (Buffalo Hall and Cryer Hall), Omaha, NE; address 13445 Cryer Avenue, Omaha, NE 68144; listed at https://www-eur.cvent.com/venues/omaha/special-event-venue/omaha-police-union/venue-c2d1bf0b-b15b-47e6-8d94-eef78052b4f5 https://www.eventective.com/omaha-ne/wedding-venues/?p=2
+- v0305: Omaha Wedding Chapel, Omaha, NE; address 4501 South 96th Street, Omaha, NE 68127; listed at https://wedding-spot.com/venue/12257/omaha-wedding-chapel https://www.wedding-spot.com/wedding-venues/nebraska/omaha/
