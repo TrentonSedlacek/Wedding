@@ -30,7 +30,12 @@ def geocode(address, cache):
         time.sleep(0.3)
         u = ("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address="
              + urllib.parse.quote(address))
-        m = get(u)["result"]["addressMatches"]
+        try:
+            m = get(u)["result"]["addressMatches"]
+        except urllib.error.HTTPError as e:
+            if e.code != 400:
+                raise
+            m = []  # the geocoder refuses some free-form addresses; the venue falls back to Zola or its town
         cache[key] = [m[0]["coordinates"]["y"], m[0]["coordinates"]["x"]] if m else None
     return cache[key]
 
