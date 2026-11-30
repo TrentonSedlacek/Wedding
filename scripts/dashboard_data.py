@@ -113,7 +113,7 @@ def main():
     for r in rows:
         if not r["read"] or r["status"] != "operating":
             continue
-        keys = []
+        keys = [("n", " ".join(sorted(core(r["name"], r["town"]))), r["town"])] if core(r["name"], r["town"]) else []
         d = domain(r["website"])
         if d:
             keys.append(("d", d, r["town"]))
