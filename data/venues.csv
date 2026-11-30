@@ -639,71 +639,71 @@ v0637,Saro Cider,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0638,The Scottish Rite Ballroom by Venue,Lincoln,NE,Lancaster County,deep,yes,operating,hall_fraternal,yes,https://yourvenue.net/scottish-rite-ballroom-lincoln-ne/,"332 Centennial Mall S, Lincoln, NE 68508",525,800,400,,50,in_house_only,venue_bar,900,3000,25,50,,,7,5,9,Google,2,wf_aa0e33fe-3ce
 v0639,Screamers Family Restaurant / Show Stoppers Events Lounge,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0640,Seng Park Open Shelter (Seng Park at University Place),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0641,Seven Willows,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0642,Sheldon Museum of Art rentals,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0641,Seven Willows,Lincoln,NE,Lancaster County,deep,yes,operating,barn_farm,yes,https://sevenwillowsvenue.com/,"7600 Panama Rd, Hickman, NE 68372",400,400,400,400,,outside_allowed,venue_bar,5500,6000,5,25,,,22,,,,5,wf_0e049bee-2a2
+v0642,Sheldon Museum of Art,Lincoln,NE,Lancaster County,deep,yes,operating,museum_garden_zoo_historic,yes,https://sheldonartmuseum.org/rentals/,"451 North 12th Street, Lincoln, NE",,100,294,75,,approved_list,licensed_outside,,,,,,,1,,,,1,wf_0e049bee-2a2
 v0643,Sheridan Lutheran Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0644,Shildneck Bandshell (Antelope Park),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0645,Show Stoppers Dining & Entertainment,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0645,Show Stoppers Dining & Entertainment,Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,unknown,https://showstoppersdining.com/,"2077 N Street, Ste 100, Lincoln, NE 68510",,,,170,,in_house_only,venue_bar,,,,,,,2,,,,5,wf_0e049bee-2a2
 v0646,Sideshow Speakeasy,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0647,Sideshow Spirits (upper loft event space),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0648,Sleep Inn & Suites (north Lincoln),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0649,Sleep Inn & Suites Lincoln University Area,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0650,South Street Temple (Temple of Congregation B'nai Jeshurun),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0651,Southwood Lutheran Church,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0651,Southwood Lutheran Church,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,yes,https://www.southwoodlutheran.church/,"4301 Wilderness Hills Blvd, Lincoln, NE 68516",,,,150,,outside_allowed,none,200,250,,,,,6,,,,5,wf_0e049bee-2a2
 v0652,St. James United Methodist Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0653,St. Luke's Lutheran Church family life center,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0653,"St. Luke's Lutheran Church family life center (Lincoln, NE not confirmed)",Lincoln,NE,Lancaster County,deep,yes,not_found,church_chapel,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_0e049bee-2a2
 v0654,St. Mark's on the Campus Episcopal Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0655,St. Mark's United Methodist Church (Pioneers Blvd),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0656,St. Mary's Catholic Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0657,St. Paul United Methodist Church,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0658,St. Peter Catholic Church (Lincoln),Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0659,St. Thomas Aquinas Church and Newman Center,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0657,St. Paul United Methodist Church,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,unknown,unknown (own site not found; listing at https://www.weddingwire.com/biz/st-pauls-united-methodist-church-lincoln/1b979a5d41f6b9f3.html),"1144 M St, Lincoln, NE 68508",,,,,,not_stated,not_stated,,,,,,,1,3,1,WeddingWire,2,wf_0e049bee-2a2
+v0658,St. Peter Catholic Church,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,yes,https://www.saintpeterlincoln.com,"4500 Duxhall Drive, Lincoln, NE 68516",,,800,,,none_provided,none,600,600,,,,,6,,,,2,wf_0e049bee-2a2
+v0659,St. Thomas Aquinas Church (Newman Center),Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,unknown,unknown (own site not found),"320 N 16th St, Lincoln, NE 68508",,,,,,outside_allowed,not_stated,200,200,,,,,5,,,,2,wf_0e049bee-2a2
 v0660,Staybridge Suites Lincoln I-80,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0661,Stransky Park,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0662,Stransky Park (wedding site),Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0663,Suite Events,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0664,Suite One Eleven Event Venue,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0661,Stransky Park,Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Stransky-Park/Weddings-at-Stransky-Park,"1724 Harrison Ave, Lincoln, NE 68502",,,,52,,not_stated,none,180,180,,,,,5,,,,2,wf_0e049bee-2a2
+v0662,Stransky Park (wedding site),Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Stransky-Park/Weddings-at-Stransky-Park,"1724 Harrison Ave, Lincoln, NE 68502",,,,52,,not_stated,none,180,180,,,,,5,,,,2,wf_0e049bee-2a2
+v0663,Suite Events,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,,"2200 Fletcher Ave, Lincoln, NE 68521",,,,200,5,outside_allowed,not_stated,500,750,,,,,5,5,3,Birdeye,1,wf_0e049bee-2a2
+v0664,Suite One Eleven Event Venue,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.suiteoneeleven.com,"6891 A St, Suite 111, Lincoln, NE 68510",450,700,,700,,approved_list,venue_bar,3500,4000,,,,,7,,,WeddingWire,4,wf_0e049bee-2a2
 v0665,Sun Valley Lanes,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0666,Sunken Gardens (wedding site),Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0667,The Apothecary Lofts & Ridnour Room,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0668,The Barred Owl @ The Scarlet Hotel,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0666,Sunken Gardens,Lincoln,NE,Lancaster County,deep,yes,operating,museum_garden_zoo_historic,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Sunken-Gardens,"27th and Capitol Pkwy area, Lincoln, NE (address not confirmed on pages read)",,,,56,,none_provided,none,200,200,,,,,4,,,,2,wf_0e049bee-2a2
+v0667,The Apothecary Lofts & Ridnour Room,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://lincolnhaymarket.com,"140 N 8th St, Lincoln, NE 68508",300,300,,,,outside_allowed,byob,475,4575,,,,,9,5,2,Zola,4,wf_0e049bee-2a2
+v0668,The Barred Owl @ The Scarlet Hotel,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.scarlethotelnebraska.com/event-venue/weddings,"2101 Transformation Dr, 6th floor, Lincoln, NE 68508",149,200,,,,in_house_only,venue_bar,,,,,,,3,5,1,Zola,3,wf_0e049bee-2a2
 v0669,The Bourbon Theatre,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0670,The Confetti Corner,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0671,The Gala - Lincoln,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0672,The Jasmine Room by Venue,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0670,The Confetti Corner,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://theconfetticorner.com,"8211 Yankee Woods Dr, Lincoln, NE",,,,50,,outside_allowed,byob,,,,,,,7,,,,3,wf_0e049bee-2a2
+v0671,The Gala - Lincoln,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.galalincoln.com/,"2602 Park Blvd, Lincoln, NE 68502",300,,,400,,outside_allowed,venue_bar,750,5500,,,,,2,3.7,7,WeddingWire,4,wf_0e049bee-2a2
+v0672,The Jasmine Room by Venue,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://yourvenue.net/the-jasmine-room-lincoln-ne,"129 N 10th St, Lincoln, NE 68508",400,,,400,50,in_house_only,venue_bar,,,,,,,2,4.9,2,WeddingWire,1,wf_0e049bee-2a2
 v0673,The Kindler Hotel,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0674,The Lincoln Marriott Cornhusker Hotel,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0675,The Nebraska Club,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0676,The Nook at Escape Lincoln,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0674,The Lincoln Marriott Cornhusker Hotel,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/,"333 S 13th St, Lincoln, NE 68508",760,1000,1100,,,in_house_only,venue_bar,,,15,50,,,6,5,1,Zola,2,wf_0e049bee-2a2
+v0675,The Nebraska Club,Lincoln,NE,Lancaster County,deep,yes,closed,restaurant_bar,unknown,https://en.wikipedia.org/wiki/The_Nebraska_Club,"233 S 13th St, 20th floor, Lincoln, NE 68508",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
+v0676,The Nook at Escape Lincoln,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.thenooklincoln.com,"815 O St Ste 1, Lincoln, NE 68508",100,150,,,,outside_allowed,not_stated,1400,1400,,,,,1,,,,2,wf_0e049bee-2a2
 v0677,The Original Misty's Restaurant & Lounge,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0678,The Rococo Theatre,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0679,The Royal Grove,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0680,"The Scarlet, Lincoln (Tribute Portfolio)",Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0681,The Social Room,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0682,The Talon Room,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0683,The Urban Farmhouse Room,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0684,The Valley Oak Room at Hidden Valley Golf Club,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0678,The Rococo Theatre,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://rococotheatre.com,"140 N 13th St, Lincoln, NE 68508",500,1028,,928,,approved_list,venue_bar,1750,2500,,,,,13,,,,4,wf_0e049bee-2a2
+v0679,The Royal Grove,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,unknown,https://www.theroyalgrove.com/,"340 W Cornhusker Hwy, Lincoln, NE 68521",400,600,,,,not_stated,venue_bar,4000,4000,12,12,1000,1000,4,,,,6,wf_0e049bee-2a2
+v0680,"The Scarlet, Lincoln, a Tribute Portfolio Hotel",Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/lnktx-the-scarlet-lincoln-a-tribute-portfolio-hotel/events,"2101 Transformation Drive, Lincoln, NE 68508",60,150,120,,,in_house_only,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
+v0681,The Social Room,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,unknown,https://thesocialroomspace.com/,"5721 Johanna Rd, Lincoln, NE",100,,,100,20,outside_allowed,not_stated,480,1500,,,,,1,,,,3,wf_0e049bee-2a2
+v0682,The Talon Room,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,http://www.talonroom.com/,"230 N 12th St Ste 1, Lincoln, NE 68508",,,,250,,approved_list,venue_bar,1500,3500,9,11,,,15,,,,8,wf_0e049bee-2a2
+v0683,The Urban Farmhouse Room,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://theurbanfarmhouseroom.com/,"3900 Yankee Hill Road, Suite 127, Lincoln, NE",50,,,50,,outside_allowed,byob,1500,1500,,,,,13,,,,3,wf_0e049bee-2a2
+v0684,The Valley Oak Room at Hidden Valley Golf Club,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://thevalleyoakroom.com/,"10501 Pine Lake Rd #200, Lincoln, NE 68526",180,,,150,50,approved_list,venue_bar,700,3100,,,,,10,5,2,WeddingWire,7,wf_0e049bee-2a2
 v0685,Thomas P. Kennard House (Nebraska Statehood Memorial),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0686,Tierra Open Shelter (Tierra/Briarhurst Park),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0687,Tomahawks Axe Throwing Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0688,Tower Square,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0689,TownePlace Suites Lincoln North,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0690,Union Plaza Amphitheater,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0690,Union Plaza Amphitheater,Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Union-Plaza/Union-Plaza-Amphitheater,"250 N 21st St, Lincoln, NE 68503",,,112,249,,not_stated,not_stated,200,200,,,,,3,,,,2,wf_0e049bee-2a2
 v0691,University of Nebraska State Museum - Morrill Hall,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0692,Van Dorn Enclosed Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0693,Vega,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0694,Venue 5 Twenty-Two,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0695,Venue Restaurant & Lounge,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0693,Vega,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.vegalincoln.com,"350 Canopy Street, Ste. 220, Lincoln, NE",,,,350,,outside_allowed,venue_bar,500,1500,,,,,2,,,,1,wf_0e049bee-2a2
+v0694,Venue 5 Twenty-Two,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.venue5twenty-two.com,"1525 Yankee Hill Road, Lincoln, NE (from a search-result summary; not seen on the venue's own pages)",500,,,500,,approved_list,venue_bar,6500,8500,,,,,14,,,,6,wf_0e049bee-2a2
+v0695,Venue Restaurant & Lounge,Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,,"4111 Pioneer Woods Drive, Suite 100, Lincoln, NE 68506",90,150,,80,,in_house_only,venue_bar,100,150,,,,,3,,,,1,wf_0e049bee-2a2
 v0696,Veterans Memorial Garden (Antelope Park),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0697,Vincenzo's private room,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0698,WarHorse Casino Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0699,Wellington Greens Home Association Clubhouse,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0700,Westview B&B,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0699,Wellington Greens Home Association Clubhouse,Lincoln,NE,Lancaster County,deep,yes,operating,community_center_fairground_civic,unknown,,"Wellington Greens neighborhood, Lincoln, NE 68506 (street address not found)",,,,40,,not_stated,not_stated,20,250,,,,,5,,,,1,wf_0e049bee-2a2
+v0700,Westview B&B,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.westviewbb.com,"7000 N.W. 27th St, Lincoln, NE 68524",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v0701,White Elm Brewing Company,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0702,Wick Alumni Center and Nebraska Champions Club (UNL),Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0703,Wilderness Ridge Club & Resort,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0704,WSI Banquet Hall,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0705,Yes Chef at Robber's Cave,Lincoln,NE,Lancaster County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0702,Wick Alumni Center and Nebraska Champions Club (UNL),Lincoln,NE,Lancaster County,deep,yes,operating,college,yes,https://nebraskaalumni.org/venues/,"Wick Alumni Center, 1520 R Street, Lincoln, NE 68508; Nebraska Champions Club, 707 Stadium Drive, Lincoln, NE 68501",,,350,350,,approved_list,venue_bar,1500,2800,,,,,3,,,,3,wf_0e049bee-2a2
+v0703,Wilderness Ridge Club & Resort,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://wildernessridgegolf.com,"1800 Wilderness Woods Place, Lincoln, NE 68512",300,500,250,300,90,in_house_only,venue_bar,1600,3000,29,29,,,8,,,,7,wf_0e049bee-2a2
+v0704,WSI Banquet Hall,Lincoln,NE,Lancaster County,deep,yes,not_found,hall_fraternal,unknown,,"1430 N 10th St, Lincoln, NE 68505",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_0e049bee-2a2
+v0705,Yes Chef at Robber's Cave (Robber's Cave event venue),Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://robberscavelincoln.com/,"925 Robbers Cave Rd, Lincoln, NE",300,150,,380,,in_house_only,venue_bar,300,4500,13,19,,,23,,,,6,wf_0e049bee-2a2
 v0706,Zipline Tap & Grill (Fiddlesticks lounge),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0707,City of Waverly Community Meeting Hall,Waverly,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0708,Knights of the Holy Eucharist (Anglican Catholic congregation),Waverly,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -715,25 +715,25 @@ v0713,Waverly Community Foundation Community Center (Jaycee Park),Waverly,NE,Lan
 v0714,Waverly Fire/Rescue station,Waverly,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0715,Waverly First United Methodist Church,Waverly,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0716,American Legion Harvey T. Rimel Post 141,Glenwood,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0717,Bella Terre Reception Hall & Vineyard,Glenwood,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0717,Bella Terre Vineyard & Reception Hall,Glenwood,IA,Mills County,deep,yes,operating,brewery_winery_distillery,yes,https://www.bellaterre.com/,"23375 Barrus Road, Glenwood, IA 51534",300,300,300,400,,approved_list,venue_bar,1000,7500,28,38,500,2500,22,4.8,219,"Google (shown on Green Bowtie, from search result)",8,wf_0e049bee-2a2
 v0718,"Davies Amphitheatre, Glenwood Lake Park",Glenwood,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0719,Glenwood Golf Club,Glenwood,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0719,Glenwood Golf Club,Glenwood,IA,Mills County,deep,yes,not_found,country_golf_club,unknown,,"57073 240th St, Glenwood, IA",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_0e049bee-2a2
 v0720,"Glenwood Lake Park shelters (A, B, C) and Museum Shelter",Glenwood,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0721,Keg Creek Brewing Company,Glenwood,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0722,Mills County Historical Museum,Glenwood,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0723,The Fountains Ballroom & Vineyard,Glenwood,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0723,The Fountains Ballroom & Vineyard,Glenwood,IA,Mills County,deep,yes,operating,brewery_winery_distillery,yes,https://www.thefountainsweddings.com/,"51496 230th Street, Glenwood, IA 51534",450,450,450,,,approved_list,venue_bar,5950,5950,,,2500,2500,10,4.8,160,WeddingWire,4,wf_0e049bee-2a2
 v0724,East Mills Elementary,Hastings,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0725,"Hastings Community Building (WPA, shares building with fire station)",Hastings,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0726,Indian Creek Museum,Hastings,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0727,Henderson Town Hall Council Room,Henderson,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0728,Art Church Iowa,Malvern,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0728,Art Church Weddings (Art Church Iowa),Malvern,IA,Mills County,deep,yes,operating,church_chapel,yes,https://www.zjpaintings.com,"Malvern, IA (street address not found)",75,75,80,48,,not_stated,not_stated,,,,,,,1,,0,Zola,3,wf_0e049bee-2a2
 v0729,Lakin Community Center,Malvern,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0730,Liberty Memorial Community Building,Malvern,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0730,Liberty Memorial Community Building,Malvern,IA,Mills County,deep,yes,operating,community_center_fairground_civic,no,https://www.malvernia.gov/reservations,"Malvern, IA (street address not found; City Hall is 100 W 5th Street, Malvern, IA 51551)",,,,,,not_stated,not_stated,,,,,,,1,,,,3,wf_0e049bee-2a2
 v0731,Mills County Fairgrounds,Malvern,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0732,St. John Lutheran Church,Mineola,IA,Mills County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0733,Castle Unicorn,Pacific Junction,IA,Mills County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0733,Castle Unicorn,Pacific Junction,IA,Mills County,deep,yes,operating,private_estate_rental,yes,https://www.castleunicorn.com,"57034 Deacon Rd, Pacific Junction, IA 51561",250,250,,250,75,in_house_only,venue_bar,,,,,,,7,4.8,153,Google,6,wf_0e049bee-2a2
 v0734,Blencoe Community Building,Blencoe,IA,Monona County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0735,Fox Creek Landing,Dunbar,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0735,Fox Creek Landing,Dunbar,NE,Otoe County,deep,yes,operating,barn_farm,yes,https://www.theknot.com/marketplace/fox-creek-landing-dunbar-ne-2086254,"5101 I Rd, Dunbar, NE 68346",,,,250,25,approved_list,venue_bar,4500,8000,,,,,11,2.8,46,Google,1,wf_0e049bee-2a2
 v0736,Arbor Lanes Bowling,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0737,Arbor Lodge State Historical Park,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0738,Bethel Church Nebraska City,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -751,7 +751,7 @@ v0749,Holiday Inn Express,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,
 v0750,Kimmel Harding Nelson Center for the Arts,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0751,Kimmel Orchard & Vineyard,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0752,Knights of Columbus 3152,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0753,Lied Lodge at Arbor Day Farm,Nebraska City,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0753,Lied Lodge at Arbor Day Farm,Nebraska City,NE,Otoe County,deep,yes,operating,hotel,yes,https://www.arbordayfarm.org/weddings,"2700 Sylvan Road, Nebraska City, NE 68410",350,,250,,,in_house_only,venue_bar,,,8,55,800,6000,24,,,,7,wf_0e049bee-2a2
 v0754,Little Ted's Pub & Grill,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0755,Lorton Lounge,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0756,Mayhew Cabin with John Brown's Cave,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -759,65 +759,65 @@ v0757,Missouri River Basin Lewis & Clark Center,Nebraska City,NE,Otoe County,lig
 v0758,Nebraska City Eagles FOE #968,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0759,"Nebraska City Museum Association (Nelson House, Taylor-Wessell-Bickel)",Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0760,Porter's and Timber's (Arbor Day Farm restaurants),Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0761,Red Gala,Nebraska City,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0761,Red Gala,Nebraska City,NE,Otoe County,deep,yes,operating,event_venue,yes,https://www.redgalaevents.com/,"424 Central Avenue, Nebraska City, NE 68410",,,,250,,outside_allowed,venue_bar,1500,2500,,,,,3,,,,6,wf_0e049bee-2a2
 v0762,Riverview Marina State Recreation Area,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0763,Sapp Bros./Apple Barrel Restaurant,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0764,Scottish Rite Ballroom,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0765,Steinhart Park / Steinhart Aquatic Center,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0766,The Golf Club at Table Creek,Nebraska City,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0766,The Golf Club at Table Creek,Nebraska City,NE,Otoe County,deep,yes,operating,country_golf_club,unknown,https://www.tablecreek.com/,"5633 I Road, Nebraska City, NE 68410",,,,200,,not_stated,not_stated,,,,,,,0,,,,4,wf_0e049bee-2a2
 v0767,The Keeping Room Cafe,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0768,Union Orchard,Nebraska City,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0768,Union Orchard,Nebraska City,NE,Otoe County,deep,yes,operating,barn_farm,unknown,https://www.unionorchard.com/,"2405 South Hwy 75, Union, NE 68455",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0769,Valentino's,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0770,Whispering Pines Bed & Breakfast,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0771,Wildwood Golf Course,Nebraska City,NE,Otoe County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0771,Wildwood Golf Course,Nebraska City,NE,Otoe County,deep,yes,operating,country_golf_club,no,https://golfnebraskacity.com/,"1101 Wildwood Ln., Nebraska City, NE 68410",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0772,Wildwood Historic Center,Nebraska City,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0773,Otoe County Fairgrounds (Otoe County Agricultural Society),Syracuse,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0774,Williams Park (Syracuse),Syracuse,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0775,Williams Park shelter building,Syracuse,NE,Otoe County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0776,Avoca American Legion Hall / Avoca Veterans Community Center,Avoca,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0777,Avoca CountryView Golf & Grille,Avoca,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0777,Avoca CountryView Golf and Grille,Avoca,IA,Pottawattamie County,deep,yes,operating,country_golf_club,no,https://avocagolf.wixsite.com/countryview,"1701 N Willow, Box 712, Avoca, Iowa 51521",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0778,City of Avoca park shelters (seven shelters),Avoca,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0779,Pottawattamie County Fairgrounds,Avoca,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0780,Judge Richard Distillery,Carson,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0781,Carter Lake Community Center and Library,Carter Lake,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0782,Cascio's Steakhouse event hall,Carter Lake,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0783,Shoreline Golf Course (dining room),Carter Lake,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0782,Cascio's Steakhouse (event center),Carter Lake,IA,Pottawattamie County,deep,yes,operating,restaurant_bar,yes,https://www.casciossteakhouse.com/,"1620 S 10th St, Omaha, NE 68108",,,,450,,in_house_only,venue_bar,1000,3000,,,,,2,,,,3,wf_0e049bee-2a2
+v0783,Shoreline Golf Course,Carter Lake,IA,Pottawattamie County,deep,yes,operating,country_golf_club,yes,https://www.golfshoreline.com/,"210 Locust St, Carter Lake, IA 51510",140,,,175,,in_house_only,venue_bar,350,350,,,,,4,,,,3,wf_0e049bee-2a2
 v0784,American Legion - Rainbow Post 2,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0785,Ameristar Casino Hotel Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0786,Barley's,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0787,Bayliss Park Hall,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0788,Bent Tree Golf Club,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0789,Big Grove Village chapel,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0787,Bayliss Park Hall,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,hall_fraternal,yes,https://baylissparkhall.com/,"530 First Avenue, Council Bluffs, IA 51503",,,,200,,outside_allowed,byob,250,2500,,,,,6,,,,9,wf_0e049bee-2a2
+v0788,Bent Tree Golf Club,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,country_golf_club,unknown,https://www.benttreegolfcb.com/,"23579 Hwy 6, Council Bluffs, IA 51503",,,,,32,not_stated,not_stated,,,,,,,1,,,,2,wf_0e049bee-2a2
+v0789,Big Grove Village,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,church_chapel,yes,https://www.unleashcb.com/venues/big_grove_village/,"18807 450th Street, Oakland, IA 51560",,,70,,,not_stated,not_stated,,,,,,,0,4.3,4,Google (as stated on Unleash CB listing),1,wf_0e049bee-2a2
 v0790,Big Lake Park,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0791,Boxer BBQ Banquet Hall & Event Space,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0791,Boxer BBQ Banquet Hall & Event Space,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,restaurant_bar,yes,https://www.boxerbbq.com/,"513 South Main Street, Council Bluffs, IA 51503",,,,120,20,in_house_only,venue_bar,,,,,,,0,,,,3,wf_0e049bee-2a2
 v0792,Breezy Lodge at Arrowhead Park,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0793,Caddy's Brunch Bar,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0794,Caddy's Kitchen & Cocktails,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0795,Council Bluffs Country Club,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0795,Council Bluffs Country Club,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,country_golf_club,yes,http://cbcountryclub.com/,"4500 Piute Street, Council Bluffs, IA 51501",,,,250,10,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0796,"Council Bluffs Public Library meeting rooms (A, B, B-1, B-2)",Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0797,Council Bluffs Recreation Complex,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0798,Country Inn & Suites,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0799,Courtyard by Marriott Omaha East/Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0800,Ditmars Orchard and Vineyard,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0801,Dodge Riverside Golf Club,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0802,Elks Lodge (Council Bluffs),Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0800,Ditmars Orchard & Vineyard,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,barn_farm,unknown,https://www.ditmarsorchard.com/,"19475 225th Street, Council Bluffs, IA 51503",,,,,,not_stated,venue_bar,,,,,,,1,,,,4,wf_0e049bee-2a2
+v0801,Dodge Riverside Golf Club,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,country_golf_club,yes,https://www.dodgeriversidegolf.com/,"2 Harrahs Blvd, Council Bluffs, IA 51501",,,,150,,in_house_only,venue_bar,500,1000,15,56,,,4,,,,5,wf_0e049bee-2a2
+v0802,Elks Lodge 531,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,hall_fraternal,yes,https://www.elks.org/lodges/home.cfm?LodgeNumber=531,"380 McKenzie Ave, Council Bluffs, IA 51503",,,,225,,outside_allowed,venue_bar,,,,,,,0,,,,3,wf_0e049bee-2a2
 v0803,Fairmount Park picnic shelters,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0804,Fox Run Golf Course,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0804,Fox Run Golf Club,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,country_golf_club,unknown,https://www.golfpass.com/travel-advisor/courses/6080-fox-run-golf-club,"3001 Macineery Dr, Council Bluffs, IA 51501",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0805,Fraternal Order of Eagles (Iowa State Eagles aerie),Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0806,Full Fledged Brewing Co. - The Flight Deck Event Room,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0807,Glory Days Sports Bar & Grill,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0808,Grand Venue,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0808,Grand Venue,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://grandvenue.net/,"4040 S Expressway St, Council Bluffs, IA 51501",,,,300,,outside_allowed,venue_bar,1000,5500,,,,,7,,0,WeddingWire,6,wf_0e049bee-2a2
 v0809,Hampton Inn Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0810,Harrah's Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0811,Hilton Garden Inn Omaha East/Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0812,Historic General Dodge House,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0813,Hoff Family Arts & Culture Center (PACE),Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0812,General Dodge House,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,museum_garden_zoo_historic,yes,https://dodgehouse.org,,60,80,,,,approved_list,not_stated,200,600,,,,,2,,,,3,wf_0e049bee-2a2
+v0813,Hoff Family Arts & Culture Center (PACE),Council Bluffs,IA,Pottawattamie County,deep,yes,operating,museum_garden_zoo_historic,yes,https://paceartsiowa.org/rentals,"1001 South 6th Street, Council Bluffs, IA 51501",,,,294,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0814,Holiday Inn Express & Suites Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0815,Holiday Inn Hotel & Suites / Hampton Inn & Suites at Ameristar,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0816,Holiday Inn Hotel & Suites Council Bluffs I-29,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0816,Holiday Inn Hotel & Suites Council Bluffs I-29,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,hotel,yes,https://www.ihg.com/holidayinn/hotels/us/en/council-bluffs/cbfrb/hoteldetail,"2202 River Road, Council Bluffs, IA 51501",220,190,280,200,,in_house_only,venue_bar,,,,,,,0,4.8,8,WeddingWire,4,wf_0e049bee-2a2
 v0817,Holy Family Church (Corpus Christi Parish),Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0818,Horseshoe Casino Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0819,Hoy Kilnoski Reception Center,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0819,Hoy Kilnoski Reception Center (Hoy Event Center),Council Bluffs,IA,Pottawattamie County,deep,yes,operating,hall_fraternal,no,https://www.hoyfuneral.com/about-us/our-facility,"1414 W Broadway, Council Bluffs, IA",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0820,Iowa West Field House / Sports Plex / Pickleball,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0821,Iowa West Sports Plex,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0822,Lake Manawa State Park shelters,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -827,28 +827,28 @@ v0825,Main Street Cafe,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,
 v0826,Mid-America Center,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0827,Narrows River Park Cottonwood Shelter,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0828,Narrows River Park Missouri River Overlook Shelter,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0829,Palace Event Center,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0829,Palace Event Center,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,barn_farm,yes,https://palacebarn.com,"33153 Highway 92, Treynor, IA 51575",275,,325,300,,not_stated,venue_bar,1500,6500,,,,,7,,,,4,wf_0e049bee-2a2
 v0830,Pizza King,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0831,Pottawattamie Conservation Bluestem Room at Loess Hills Lodge,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0832,Quality Inn & Suites Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0833,Queen of Apostles Church (Corpus Christi Parish),Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0834,Remnant Fellowship of Iowa,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0835,River's Edge Pavilion / Tom Hanafan River's Edge Park,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0835,Tom Hanafan River's Edge Pavilion,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,park_shelter_lodge,unknown,https://www.unleashcb.com/venues/rivers_edge_pavilion,"4250 River's Edge Parkway, Council Bluffs, IA 51501",52,,,315,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0836,SpringHill Suites by Marriott Omaha East/Council Bluffs,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0837,St. Patrick Catholic Church (reception hall),Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0837,St. Patrick Catholic Church (reception hall),Council Bluffs,IA,Pottawattamie County,deep,yes,operating,church_chapel,yes,https://www.stpatrickcb.org,"4 Valley View Drive, Council Bluffs, IA 51503",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v0838,St. Peter's Catholic Church,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0839,Stir Cove,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0840,The Acres,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0839,Stir Cove,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,other,no,https://www.caesars.com/harrahs-council-bluffs/shows/stir-cove,"1 Harrah's Boulevard, Council Bluffs, IA 51501",,,,4000,,not_stated,not_stated,,,,,,,0,,,,3,wf_0e049bee-2a2
+v0840,The Acres,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://www.theacresvenue.com/,"21264 Homestead Avenue, Council Bluffs, IA 51503",,,,150,,outside_allowed,byob,4500,8500,,,,,6,,,,4,wf_0e049bee-2a2
 v0841,The Arts Center at Iowa Western Community College,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0842,The Backyard Event Room at The Olive Branch,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0842,The Backyard Event Room at The Olive Branch,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,other,no,https://olivebranch.store/book-the-backyard-event-space,"19278 Conifer Lane Suite B, Council Bluffs, IA 51503",,,,25,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v0843,The Gathering Room at Bowlero,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0844,The Gathering Room at Thunderbowl,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0845,The Grass Wagon,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0846,The Greenhouse Event Space,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0847,The Landing Event Venue,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0848,The Mile Away Hall and Tavern,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0844,The Gathering Room at Bowlero (Thunderbowl),Council Bluffs,IA,Pottawattamie County,deep,yes,operating,other,unknown,https://www.unleashcb.com/venues/mccoys_event_room_at_thunderbowl/,"1900 Madison Avenue, Council Bluffs, IA 51503",,,,140,,in_house_only,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
+v0845,The Grass Wagon,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,http://www.grasswagon.com/,"110 South 29th Street, Suite B, Council Bluffs, IA 51501",,,,300,,outside_allowed,venue_bar,800,3200,12,18,,,22,,,,5,wf_0e049bee-2a2
+v0846,The Greenhouse Event Space,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,no,https://www.thegreenhouseia.com/,"131 3rd Street Building C, Underwood, IA 51576",,,,49,,not_stated,not_stated,200,450,,,,,6,5,5,Google (via CVB listing link),3,wf_0e049bee-2a2
+v0847,The Landing Event Venue,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://www.cbvenues.com/the-landing,"6865 Gifford Road, Council Bluffs, IA 51501",,,,,,not_stated,not_stated,,,,,,,0,4.4,33,CVB listing (source not labeled; a Google link is on the page),2,wf_0e049bee-2a2
+v0848,The Mile Away Hall and Tavern,Council Bluffs,IA,Pottawattamie County,deep,yes,no_private_events,restaurant_bar,no,https://themileaway.com/,"20270 Old Lincoln Highway, Council Bluffs, IA 51503",,,,,,outside_allowed,venue_bar,200,500,4.5,8.25,,,2,4.5,300,Google (per CVB listing),4,wf_0e049bee-2a2
 v0849,The Spillway Grill & Bar,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0850,The Warehouse Event Venue,Council Bluffs,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0850,The Warehouse Event Venue,Council Bluffs,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://www.cbvenues.com/the-warehouse,"1414 West Broadway, Council Bluffs, IA 51501",,,,,,not_stated,not_stated,,,,,,,0,4.9,14,CVB listing (source not labeled),2,wf_0e049bee-2a2
 v0851,Thunderbowl,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0852,Tish's Restaurant (banquet room),Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0853,Tom Hanafan River's Edge Park,Council Bluffs,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -864,58 +864,58 @@ v0862,Breezy Hills Vineyard and Winery,Minden,IA,Pottawattamie County,light,no,,
 v0863,Arrowhead Park Breezy Lodge,Neola,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0864,Arrowhead Park Delbert's Den,Neola,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0865,Arrowhead Park Overlook Shelter,Neola,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0866,Neola Area Community Center,Neola,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0867,Quail Run Country Club,Neola,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0868,Big Grove Village,Oakland,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0866,Neola Area Community Center,Neola,IA,Pottawattamie County,deep,yes,operating,community_center_fairground_civic,unknown,https://www.unleashcb.com/venues/neola_area_community_center/,"110 4th Street, Neola, IA 51559",,,120,,,not_stated,not_stated,,,,,,,0,4.8,25,Google (per CVB listing),2,wf_0e049bee-2a2
+v0867,Quail Run Country Club,Neola,IA,Pottawattamie County,deep,yes,operating,country_golf_club,unknown,https://quailrun-ia.com,"29512 285th St., Neola, IA 51559",,,,,,not_stated,venue_bar,,,,,,,0,,,,3,wf_0e049bee-2a2
+v0868,Big Grove Village,Oakland,IA,Pottawattamie County,deep,yes,operating,barn_farm,unknown,https://www.unleashcb.com/venues/big_grove_village,"18807 450th Street, Oakland, IA 51560",,,70,70,,not_stated,not_stated,,,,,,,0,4.3,4,Google,1,wf_0e049bee-2a2
 v0869,Oakland Community Center,Oakland,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0870,"Oakland golf course (9-hole, 714 N Highway St)",Oakland,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0871,Bella Terre Vineyard & Reception Hall,Shelby,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0870,Oakland-Riverside Golf Course (formerly Oakland Country Club),Oakland,IA,Pottawattamie County,deep,yes,operating,country_golf_club,unknown,https://oaklandriversidegolfcourse.com,"714 N Highway St, Oakland, IA 51560",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
+v0871,Bella Terre Vineyard & Reception Hall,Shelby,IA,Pottawattamie County,deep,yes,operating,brewery_winery_distillery,yes,https://bellaterre.squarespace.com,"23375 Barrus Road, Glenwood, IA 51534",300,300,300,300,,approved_list,venue_bar,5000,5000,,,,,1,,,,1,wf_0e049bee-2a2
 v0872,Shelby Community Building,Shelby,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0873,Shelby Depot,Shelby,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0874,Shelby Fire Station,Shelby,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0875,Willow Creek (Barn and Glass Chapel),Shelby,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0876,Art Church Iowa,Treynor,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0877,Palace Events Center,Treynor,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0878,Prairie Crossing Vineyard and Winery,Treynor,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0879,Treynor Community Center,Treynor,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0880,Northern Lights Venue,Underwood,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0881,The Greenhouse Event Space,Underwood,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0875,Willow Creek (Barn and Glass Chapel),Shelby,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://www.willowcreekglasschapel.com,"4066 325th St, Shelby, IA 51570",275,,220,250,,outside_allowed,venue_bar,6800,6800,,,,,4,,,,7,wf_0e049bee-2a2
+v0876,Art Church Weddings (Art Church Iowa),Treynor,IA,Pottawattamie County,deep,yes,operating,church_chapel,yes,https://www.zjpaintings.com,"201 E 4th St, Malvern, IA 51551",75,75,80,80,20,not_stated,not_stated,,,,,,,2,,,,4,wf_0e049bee-2a2
+v0877,Palace Event Center,Treynor,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://www.palacebarn.com/,"33153 Highway 92, Treynor, IA 51575",300,300,300,,,outside_allowed,venue_bar,1500,6500,,,,,10,,,,5,wf_0e049bee-2a2
+v0878,Prairie Crossing Vineyard and Winery,Treynor,IA,Pottawattamie County,deep,yes,operating,brewery_winery_distillery,yes,https://prairiecrossingwine.com,"31506 Pioneer Trail, Treynor, IA 51575",200,200,,200,,not_stated,not_stated,,,,,,,0,5,9,WeddingWire,1,wf_0e049bee-2a2
+v0879,Treynor Community Center,Treynor,IA,Pottawattamie County,deep,yes,operating,community_center_fairground_civic,yes,,"11 West Main, Treynor, IA 51575",,,,600,50,approved_list,licensed_outside,200,700,,,,,3,,,,1,wf_0e049bee-2a2
+v0880,Northern Lights Venue,Underwood,IA,Pottawattamie County,deep,yes,not_found,barn_farm,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_0e049bee-2a2
+v0881,The Greenhouse (Sprout Marketing Solutions),Underwood,IA,Pottawattamie County,deep,yes,operating,event_venue,no,https://www.thegreenhouseia.com/,"131 3rd Street Building C, Underwood, IA 51576",,,,49,,not_stated,not_stated,200,450,,,,,11,,,,2,wf_0e049bee-2a2
 v0882,UMBA Hall,Underwood,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0883,UMBA Hall (Underwood Memorial Building Association),Underwood,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0884,Underwood City Offices community center room,Underwood,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0885,Venues At The Granary,Underwood,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0885,Venues at The Granary,Underwood,IA,Pottawattamie County,deep,yes,operating,event_venue,yes,https://atthegranary.com/,"7401 Main Street, Ralston, NE 68127",300,500,500,350,,in_house_only,venue_bar,750,5500,,,,,10,5,1,Zola,5,wf_0e049bee-2a2
 v0886,Walnut Community Center,Walnut,IA,Pottawattamie County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0887,Walnut Community Center (Cardinal Hall),Walnut,IA,Pottawattamie County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0888,A View in Fontenelle Hills,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0887,Walnut Community Center (Walnut Community Center Foundation),Walnut,IA,Pottawattamie County,deep,yes,operating,community_center_fairground_civic,yes,https://www.walnutcommunitycenterfoundation.com/,"415 Antique City Drive, Walnut, IA 51577",450,600,,1000,,not_stated,venue_bar,200,550,,,,,9,4.9,37,Google,3,wf_0e049bee-2a2
+v0888,A View in Fontenelle Hills,Bellevue,NE,Sarpy County,deep,yes,operating,event_venue,yes,https://aviewvenues.com/omaha-wedding-venues/a-view-fontenelle-hills/,"1102 Country Club Ct, Bellevue, NE",,,,200,,approved_list,venue_bar,4995,5495,,,,,8,,,,5,wf_0e049bee-2a2
 v0889,American Heroes Park (WoodmenLife Pavilion picnic shelter),Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0890,Bellevue Masonic Temple / Lodge dining hall,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0891,Bellevue Public Library meeting room,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0892,Bellevue Volunteer Firefighters Hall,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0893,Bodega Victoriana,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0894,Courtyard by Marriott Omaha Bellevue at Beardmore Event Center,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0892,Bellevue Volunteer Firefighter's Hall,Bellevue,NE,Sarpy County,deep,yes,operating,hall_fraternal,yes,https://www.cvent.com/venues/bellevue/banquet-facility/bellevue-volunteer-firefighters-hall/venue-31269986-1d8d-4c02-b7a8-bb2e10a9aea6,"2108 Franklin Street, Bellevue, NE 68005",235,265,,300,50,not_stated,venue_bar,500,800,,,,,7,3.8,4,WeddingWire,2,wf_0e049bee-2a2
+v0893,Bodega Victoriana Winery and Wedding Barn,Bellevue,NE,Sarpy County,deep,yes,operating,barn_farm,yes,,"60397 Kidd Rd, Glenwood, IA 51534",,,,250,,not_stated,not_stated,5500,5500,,,,,3,4.7,22,WeddingWire,3,wf_0e049bee-2a2
+v0894,Courtyard by Marriott Omaha Bellevue at Beardmore Event Center,Bellevue,NE,Sarpy County,deep,yes,operating,hotel,yes,https://www.beardmoreeventcenter.com/,"3750 Raynor Parkway, Bellevue, NE 68123",650,700,930,300,,in_house_only,venue_bar,150,500,25.95,39.95,,,11,4.2,8,WeddingWire,4,wf_0e049bee-2a2
 v0895,Courtyard Omaha Bellevue at Beardmore Event Center,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0896,Falconwood Park,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0897,Fontenelle Forest (Forest Room and Camp Brewster),Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0896,Falconwood Park,Bellevue,NE,Sarpy County,deep,yes,operating,park_shelter_lodge,yes,https://www.falconwoodpark.com/,"905 Allied Road, Bellevue, NE 68123",300,,,,25,outside_allowed,venue_bar,1200,1500,,,,,7,4.6,679,Google,5,wf_0e049bee-2a2
+v0897,Fontenelle Forest (Forest Room and Camp Brewster),Bellevue,NE,Sarpy County,deep,yes,operating,museum_garden_zoo_historic,no,https://fontenelleforest.org/facility-rentals,"1111 Bellevue Blvd N, Bellevue, NE 68005",150,,150,,,outside_allowed,licensed_outside,400,2000,,,,,5,,,,4,wf_0e049bee-2a2
 v0898,Fraternal Order of Eagles Aerie 3912,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0899,Haworth Park,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0900,Knights Event Center,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0901,Knights Event Center (listed now as Industrial Social Hall),Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0902,Marcus Twin Creek Cinema,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0903,Olde Presbyterian Church (city of Bellevue),Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0904,Platteview Country Club,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0903,Olde Presbyterian Church (City of Bellevue),Bellevue,NE,Sarpy County,deep,yes,operating,church_chapel,unknown,https://bellevue.net/recreation-living/facilities,"2002 Franklin Street, Bellevue, NE",,,,,,not_stated,not_stated,400,450,,,,,1,,,,0,wf_0e049bee-2a2
+v0904,Platteview Golf Club (Platteview Country Club),Bellevue,NE,Sarpy County,deep,yes,operating,country_golf_club,yes,http://www.platteviewgc.com/,"4215 Platteview Rd, Bellevue, NE 68123",,,,180,,in_house_only,not_stated,,,,,,,0,,,,5,wf_0e049bee-2a2
 v0905,Sarpy County Museum,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0906,Scott Conference Center,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0907,St. Bernadette Catholic Church (Bellevue),Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0908,St. Mary Catholic Church (Bellevue),Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0909,The Light House,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0906,Scott Conference Center (University of Nebraska Omaha),Bellevue,NE,Sarpy County,deep,yes,operating,college,yes,https://www.zola.com/wedding-vendors/wedding-venues/scott-conference-center,"6450 Pine St, Omaha, NE 68106",500,700,700,,,in_house_only,licensed_outside,1000,4500,12,29,3500,5000,17,5,2,Zola,2,wf_0e049bee-2a2
+v0907,"St. Bernadette Catholic Church (Bellevue, NE)",Bellevue,NE,Sarpy County,deep,yes,operating,church_chapel,unknown,https://www.saintbernadette.com,"7600 South 42nd St, Bellevue, NE 68147",,,,,,none_provided,not_stated,5000,5000,,,,,3,,,,1,wf_0e049bee-2a2
+v0908,St. Mary Catholic Church (Bellevue),Bellevue,NE,Sarpy County,deep,yes,operating,church_chapel,yes,https://stmarysbellevue.com,"2302 Crawford St, Bellevue, NE",,,,,,none_provided,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
+v0909,The Light House (Olde Towne Bellevue),Bellevue,NE,Sarpy County,deep,yes,operating,event_venue,no,https://thelh.org/,"119 W Mission Avenue, Bellevue, NE",,,,45,,in_house_only,not_stated,,,16,21,100,100,8,,,,3,wf_0e049bee-2a2
 v0910,The Light House Coffee,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0911,Tregaron Golf Course,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0912,Venues at The Granary,Bellevue,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0911,Tregaron Golf Course,Bellevue,NE,Sarpy County,deep,yes,operating,country_golf_club,yes,https://tregarongolf.com/,"13909 Glen Garry Cir, Bellevue, NE 68123",,150,,175,,in_house_only,venue_bar,,,13,18.95,,,2,3.8,187,"GolfPass (golf course rating, not wedding)",6,wf_0e049bee-2a2
+v0912,Venues at The Granary,Bellevue,NE,Sarpy County,deep,yes,operating,event_venue,yes,https://atthegranary.com,"5555 Granary Plz Ste 101, Ralston, NE 68127",300,500,500,350,,in_house_only,venue_bar,750,5500,,,,,6,5,1,Zola,7,wf_0e049bee-2a2
 v0913,VFW Post 10727,Bellevue,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0914,Chalco Hills Recreation Area (Wehrspann Lake) Group Shelter,Chalco,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0915,Chalco Hills Recreation Area picnic shelters,Chalco,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0916,Papio NRD Natural Resources Center meeting rooms,Chalco,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0917,D'Elegance Chapel and Reception Hall,Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0917,D'Elegance Chapel and Reception Hall,Gretna,NE,Sarpy County,deep,yes,not_found,event_venue,unknown,,"Gretna, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v0918,"Gretna Community Complex (new library, community space, City Hall)",Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0919,Gretna Crossing Park shelters (West and East) and amphitheater,Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0920,"Gretna Peterson Park, Lincoln Place Park, Forest City Recreation Area shelters",Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -927,68 +927,68 @@ v0925,Net Par (Gretna),Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0926,North Park shelter,Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0927,Peterson Park shelters (3),Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0928,Schramm Park State Recreation Area and Education Center,Gretna,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0929,St. Patrick Church and Parish Center (Gretna),Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0930,Stories Coffee Company (private events),Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0931,Tiburon Golf Club & Banquet,Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0932,Vala's Pumpkin Patch (party barns),Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0933,Venues at The Granary,Gretna,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0929,St. Patrick Church and Parish Center (Gretna),Gretna,NE,Sarpy County,deep,yes,operating,church_chapel,yes,https://stpatricksgretna.org/,"508 Angus St, Gretna, NE 68028",,,,,,approved_list,licensed_outside,400,1150,,,,,4,,,,2,wf_0e049bee-2a2
+v0930,Stories Coffee Company (Gretna),Gretna,NE,Sarpy County,deep,yes,operating,restaurant_bar,unknown,https://www.storiescoffeecompany.com/,"10520 S 204th Street, Gretna, NE",,,,85,,outside_allowed,venue_bar,700,700,,,,,2,,,,4,wf_0e049bee-2a2
+v0931,Tiburon Golf Club & Banquet Facility,Gretna,NE,Sarpy County,deep,yes,operating,country_golf_club,yes,https://tiburongolf.com,"10302 S 168th St, Omaha, NE 68136",400,,300,,20,not_stated,venue_bar,1175,2125,15.5,50,6500,9500,16,4.8,28,The Knot,5,wf_0e049bee-2a2
+v0932,Vala's Pumpkin Patch & Apple Orchard (party barns),Gretna,NE,Sarpy County,deep,yes,operating,barn_farm,unknown,http://www.valaspumpkinpatch.com,"12102 S 180th St, Gretna, NE 68028",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
+v0933,Venues at The Granary,Gretna,NE,Sarpy County,deep,yes,operating,event_venue,yes,https://atthegranary.com/,"7401 Main Street, Ralston, NE 68127",300,500,500,350,50,in_house_only,venue_bar,750,5500,,,,,8,5,1,Zola,6,wf_0e049bee-2a2
 v0934,Comfort Suites La Vista,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0935,Courtyard by Marriott Omaha La Vista,La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0936,Embassy Suites by Hilton Omaha La Vista Hotel & Conference Center,La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0935,Courtyard by Marriott Omaha La Vista,La Vista,NE,Sarpy County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omalv-courtyard-omaha-la-vista/events,"12560 Westport Parkway, La Vista, NE 68128",2000,,3200,,,not_stated,not_stated,,,14,38,,,3,,,,3,wf_0e049bee-2a2
+v0936,Embassy Suites by Hilton Omaha La Vista Hotel & Conference Center,La Vista,NE,Sarpy County,deep,yes,operating,hotel,yes,https://www.eventective.com/la-vista-ne/wedding-venues,"La Vista, NE (street address not confirmed from a page read)",,,,3360,,in_house_only,not_stated,,,38,125,,,2,,,,2,wf_0e049bee-2a2
 v0937,Hampton Inn & Suites La Vista,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0938,Kros Strain Brewing,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0939,La Vista Church of Christ,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0940,"La Vista Community Center (meeting rooms, gymnasium, stage, kitchen, game room)",La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0941,La Vista Community Center and Central Park Clubhouse,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0942,Lucky Bucket Brewing Company (Barrel Room),La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0942,Lucky Bucket Brewing Company (Barrel Room),La Vista,NE,Sarpy County,deep,yes,operating,brewery_winery_distillery,unknown,https://luckybucket.beer/,"11941 Centennial Rd, La Vista, NE",100,140,,250,,outside_allowed,venue_bar,100,250,,,,,1,,,,3,wf_0e049bee-2a2
 v0943,Nebraska Brewing Company Tap Room,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0944,Smash Park La Vista,La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0945,The Astro,La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0944,Smash Park La Vista,La Vista,NE,Sarpy County,deep,yes,operating,restaurant_bar,no,https://smashpark.com/la-vista/,"8121 S 125th St, La Vista, NE",150,,,1200,10,in_house_only,venue_bar,300,700,35,35,,,5,,,,3,wf_0e049bee-2a2
+v0945,The Astro,La Vista,NE,Sarpy County,deep,yes,operating,event_venue,unknown,https://theastrotheater.com/,"8302 City Centre Dr, La Vista, NE",,,,5000,,not_stated,venue_bar,,,,,,,0,,,,3,wf_0e049bee-2a2
 v0946,The City Pub (private room),La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0947,The Steppe Center,La Vista,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0947,The Steppe Center,La Vista,NE,Sarpy County,deep,yes,operating,event_venue,yes,https://www.steppecenter.com/,"11730 Peel Circle, La Vista, NE",,,,400,,outside_allowed,venue_bar,1700,3050,,,,,7,,,,5,wf_0e049bee-2a2
 v0948,VFW Post 2503,La Vista,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0949,Offutt AFB 55th Wing Chapel (SAC Memorial Chapel and Capehart Chapel),Offutt AFB,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0949,Offutt AFB 55th Wing Chapel (SAC Memorial Chapel and Capehart Chapel),Offutt AFB,NE,Sarpy County,deep,yes,operating,church_chapel,unknown,https://www.offutt.af.mil/Units/55th-Wing/55th-Wing-Staff-Agencies/55th-Wing-Chapel,"SAC Memorial Chapel: corner of Custer Drive and Lincoln Highway; Capehart Chapel: Capehart Road and 25th Street (Bldg 1226), Offutt AFB, NE",,,425,,,none_provided,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v0950,Warhawk Community Center (formerly Patriot Club),Offutt AFB,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0951,Willow Lakes Golf Course,Offutt AFB,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0952,American Legion Post 32 (Papillion),Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0953,"Bellevue Berry Farm and Pumpkin Ranch (banquet hall, Western Barn)",Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0951,Willow Lakes Golf Course,Offutt AFB,NE,Sarpy County,deep,yes,operating,country_golf_club,unknown,https://www.golfnow.com/courses/1033472-willow-lakes-golf-course-dev-details,"12301 S 25th St, Bellevue, NE 68123",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
+v0952,American Legion Post 32 (Hall 32),Papillion,NE,Sarpy County,deep,yes,operating,hall_fraternal,no,https://www.americanlegionpost32.com/,"230 W Lincoln St, Suite 201, Papillion, NE 68046",,,,179,,outside_allowed,venue_bar,750,1120,,,,,11,,,,5,wf_0e049bee-2a2
+v0953,Bellevue Berry Farm and Pumpkin Ranch (Western Barn),Papillion,NE,Sarpy County,deep,yes,operating,barn_farm,yes,https://www.bellevueberryfarm.com/,"11001 S 48th Street, Papillion, NE 68133",,,350,400,,in_house_only,venue_bar,,,25,31,,,7,,,,3,wf_0e049bee-2a2
 v0954,Book Nook bookstore event space,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0955,Eagle Hills Golf Course,Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0955,Eagle Hills Golf Course,Papillion,NE,Sarpy County,deep,yes,operating,country_golf_club,unknown,https://www.papillion.org/154/Eagle-Hills,"501 Eagle Hills Dr, Papillion, NE 68133",200,264,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v0956,Halleck Park pavilion,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0957,Hungry Moose Lodge (Bellevue Berry Farm),Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0957,Bellevue Berry Farm Hungry Moose Lodge,Papillion,NE,Sarpy County,deep,yes,operating,barn_farm,yes,https://www.wedding-spot.com/venue/7247/Bellevue-Berry-Farm-Hungry-Moose/,"11001 S 48th Street, Papillion, NE 68133",,,160,300,,in_house_only,venue_bar,,,25,25,,,5,,,,2,wf_0e049bee-2a2
 v0958,Papillion Landing Community Recreation Center and Field House,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0959,Prairie Queen Recreation Area,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0960,"St. Columbkille Catholic Church and Parish (Social Hall, Sacred Heart Center)",Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0960,St. Columbkille Catholic Church and Parish,Papillion,NE,Sarpy County,deep,yes,operating,church_chapel,yes,http://www.saintcolumbkille.org/,"200 E 6th St, Papillion, NE 68046",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_0e049bee-2a2
 v0961,Sump Memorial Library meeting rooms,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0962,Talus Spirits & Sustenance,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0963,Tara Hills Golf Course,Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0964,The Fireside Banquet Room,Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0965,The Social Studio by CJ's Events,Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0963,Tara Hills Golf Course,Papillion,NE,Sarpy County,deep,yes,operating,country_golf_club,unknown,,"1410 Western Hills Drive, Papillion, NE 68046",100,170,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
+v0964,The Fireside Banquet Room (now The Social Studio by CJ's Events),Papillion,NE,Sarpy County,deep,yes,operating,restaurant_bar,yes,https://www.thesocialstudiobycjsevents.com/,"841 Tara Plaza, Papillion, NE 68046",100,100,,100,,outside_allowed,venue_bar,,,,,,,9,4.8,18,"Zola (and Google, per listing)",5,wf_0e049bee-2a2
+v0965,The Social Studio by CJ's Events,Papillion,NE,Sarpy County,deep,yes,operating,event_venue,yes,https://www.thesocialstudiobycjsevents.com/,"841 Tara Plaza, Papillion, NE 68046",100,100,,100,,outside_allowed,venue_bar,,,,,,,10,4.8,18,"Zola (and Google, per listing)",4,wf_0e049bee-2a2
 v0966,Walnut Creek Lake and Recreation Area,Papillion,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0967,"Werner Park (Hy-Vee Pavilion, covered space, party decks)",Papillion,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0967,Werner Park (Omaha Storm Chasers ballpark),Papillion,NE,Sarpy County,deep,yes,operating,event_venue,unknown,https://www.milb.com/omaha/ballpark/special-events,"12356 Ballpark Way, Papillion, NE 68046",,800,,225,,not_stated,not_stated,150,150,,,,,1,,,,2,wf_0e049bee-2a2
 v0968,First United Methodist Church (Springfield),Springfield,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0969,Mickey's Tavern and Event Center,Springfield,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0969,Mickey's Tavern and Event Center,Springfield,NE,Sarpy County,deep,yes,operating,restaurant_bar,yes,https://mickeystavern.net/,"166 S 2nd St, Springfield, NE 68059",,,,145,,outside_allowed,venue_bar,100,4000,,,,,4,,,,5,wf_0e049bee-2a2
 v0970,Our Redeemer Lutheran Church (Springfield),Springfield,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0971,Sarpy County Fairgrounds,Springfield,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0972,Soaring Wings Vineyard and Brewing,Springfield,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0973,Soaring Wings Vineyards,Springfield,NE,Sarpy County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0972,Soaring Wings Vineyard and Brewing,Springfield,NE,Sarpy County,deep,yes,operating,brewery_winery_distillery,yes,https://soaringwings.com/,"17111 S 138th Street, Springfield, NE 68059",125,2000,300,300,,approved_list,venue_bar,400,2000,,,,,8,,,,4,wf_0e049bee-2a2
+v0973,Soaring Wings Vineyards,Springfield,NE,Sarpy County,deep,yes,operating,brewery_winery_distillery,yes,https://soaringwings.com/,"17111 S 138th Street, Springfield, NE 68059",125,2000,300,300,,approved_list,venue_bar,400,2000,,,,,4,,,,2,wf_0e049bee-2a2
 v0974,Springfield Community Hall (Community Building),Springfield,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0975,St. Joseph Church (Springfield),Springfield,NE,Sarpy County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0976,Ashland Brewing Company,Ashland,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0977,Ashland Community Resource Center (library community rooms),Ashland,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0978,Ashland Golf Club,Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0979,"Camp Ashland pavilion, Bldg 50 banquet hall (Nebraska National Guard)",Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0980,"Crete Carrier Riverview Lodge, Mahoney State Park",Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0981,"Eugene T. Mahoney State Park (Crete Carrier Riverview Lodge, Peter Kiewit Lodge)",Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0978,Ashland Golf Club,Ashland,NE,Saunders County,deep,yes,operating,country_golf_club,unknown,,"16119 Hwy 6, Ashland, NE",,,,,,in_house_only,not_stated,,,,,,,2,,,,2,wf_0e049bee-2a2
+v0979,Camp Ashland pavilion and Bldg 50 banquet hall (Nebraska National Guard),Ashland,NE,Saunders County,deep,yes,operating,other,yes,https://ne.ng.mil/MWR/,"220 County Road A, Ashland, NE 68003",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_0e049bee-2a2
+v0980,Crete Carrier Riverview Lodge (Eugene T. Mahoney State Park),Ashland,NE,Saunders County,deep,yes,operating,park_shelter_lodge,yes,https://outdoornebraska.gov/mahoney/,"Eugene T. Mahoney State Park, Ashland, NE",,,,126,,not_stated,not_stated,,,,,,,1,,,,0,wf_0e049bee-2a2
+v0981,"Eugene T. Mahoney State Park (Crete Carrier Riverview Lodge, Peter Kiewit Lodge)",Ashland,NE,Saunders County,deep,yes,operating,park_shelter_lodge,yes,https://outdoornebraska.gov/mahoney/,"Ashland, NE",,,,126,,not_stated,not_stated,,,,,,,2,,,,0,wf_0e049bee-2a2
 v0982,Glacial Till Cider House & Tasting Room,Ashland,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0983,Iron Horse Golf Club,Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0983,Iron Horse Golf Club,Ashland,NE,Saunders County,deep,yes,operating,country_golf_club,unknown,https://golfironhorse.com/,"900 Clubhouse Drive, Ashland, NE 68003",,200,,,,in_house_only,not_stated,,,,,,,1,,,,3,wf_0e049bee-2a2
 v0984,Mahoney State Park group picnic shelters,Ashland,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0985,Quarry Oaks Golf Club,Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0986,Strategic Air Command and Aerospace Museum,Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0987,The Ball Room at Round The Bend Steakhouse,Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0988,The Ball Room at RTB (Round The Bend),Ashland,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0985,Quarry Oaks Golf Club,Ashland,NE,Saunders County,deep,yes,operating,country_golf_club,yes,https://quarryoaks.com/,"16600 Quarry Oaks Dr, Ashland, NE",,,,230,,not_stated,not_stated,115,2375,,,,,3,,,,4,wf_0e049bee-2a2
+v0986,Strategic Air Command and Aerospace Museum,Ashland,NE,Saunders County,deep,yes,operating,museum_garden_zoo_historic,unknown,https://www.sacmuseum.org/,"28210 West Park Highway, Ashland, NE",,,,200,,approved_list,venue_bar,500,3000,,,,,6,,,,1,wf_0e049bee-2a2
+v0987,The Ball Room at Round The Bend Steakhouse,Ashland,NE,Saunders County,deep,yes,operating,restaurant_bar,yes,https://roundthebendsteakhouse.com/theballroomaboutpage,"30801 E Park Hwy, Ashland, NE 68003",400,400,,450,100,in_house_only,venue_bar,2500,2500,,,,,3,5,26,Zola (listing says Zola and Google combined),1,wf_0e049bee-2a2
+v0988,The Ball Room at RTB (Round The Bend),Ashland,NE,Saunders County,deep,yes,operating,restaurant_bar,yes,https://roundthebendsteakhouse.com/theballroomaboutpage,"30801 E Park Hwy, Ashland, NE 68003",400,400,,450,100,in_house_only,venue_bar,2500,2500,,,,,2,5,26,Zola (listing says Zola and Google combined),1,wf_0e049bee-2a2
 v0989,Cedar Bluffs Auditorium,Cedar Bluffs,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0990,The Elm,Ceresco,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0990,The Elm,Ceresco,NE,Saunders County,deep,yes,operating,event_venue,yes,https://www.booktheelm.com/,"440 E. Elm St, Ceresco, NE 68017",,,,145,,outside_allowed,byob,600,750,,,,,8,,,,5,wf_0e049bee-2a2
 v0991,Colon Fire Hall-Community Building,Colon,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0992,Woodcliff Community Center,Leshara,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0993,Malmo Legion Hall,Malmo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -998,12 +998,12 @@ v0996,Czechland Lake Recreation Area,Prague,NE,Saunders County,light,no,,,,,,,,,
 v0997,Prague Parish Hall,Prague,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0998,American Legion Club (Wahoo),Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0999,"Clint Johannes Education Building, Lake Wanahoo",Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1000,FarmHouse Event Center,Wahoo,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1001,Hilltop Country Club,Wahoo,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1002,Robber's Cave (Wahoo),Wahoo,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1000,FarmHouse Event Center,Wahoo,NE,Saunders County,deep,yes,operating,barn_farm,yes,,"995 County Road 20, Wahoo, NE",,,,200,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
+v1001,Hilltop Country Club,Wahoo,NE,Saunders County,deep,yes,operating,country_golf_club,unknown,https://golflink.com/golf-courses/ne/wahoo/hilltop-country-club,"1740 County Road J, Wahoo, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
+v1002,"Robber's Cave (Lincoln, NE; listed as Wahoo on Zola search)",Wahoo,NE,Saunders County,deep,yes,operating,event_venue,yes,https://robberscavelincoln.com/,"925 Robbers Cave Dr, Lincoln, NE 68502",330,,,400,,in_house_only,venue_bar,400,4800,,,,,4,5,3,WeddingWire,3,wf_0e049bee-2a2
 v1003,"Saunders County Fair Grounds, Russell Shanks 4-H Exhibition Hall",Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1004,Saunders County Fairgrounds,Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1005,Saunders County Historical Society Museum campus (church building),Wahoo,NE,Saunders County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1005,Saunders County Historical Society Museum campus (Weston Presbyterian Church building),Wahoo,NE,Saunders County,deep,yes,operating,museum_garden_zoo_historic,yes,https://www.saunderscomuseum.org/campus,"240 North Walnut, Wahoo, NE 68066",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_0e049bee-2a2
 v1006,The Back Room,Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1007,Wahoo Civic Center,Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1008,Wahoo Heritage Inn,Wahoo,NE,Saunders County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1020,11 +1020,11 @@ v1018,Depot in the Park (Lions Park),Blair,NE,Washington County,light,no,,,,,,,,
 v1019,Generations Park Amphitheater,Blair,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1020,Holiday Inn Express Blair,Blair,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1021,Lions Park large shelter,Blair,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1022,Red Barn Chapel,Blair,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1022,Red Barn Chapel,Blair,NE,Washington County,deep,yes,operating,barn_farm,yes,https://redbarnchapelhistory.com/,"16512 County Road 18, Blair, NE 68008",150,,150,150,,outside_allowed,not_stated,2800,5800,,,,,4,4.9,34,Google (via Green Bowtie search snippet),2,wf_0e049bee-2a2
 v1023,Rodeway Inn Blair,Blair,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1024,South Creek Wedding and Events,Blair,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1024,South Creek Wedding and Events,Blair,NE,Washington County,deep,yes,operating,event_venue,yes,https://southcreekwe.com/,"715 Grant St., Blair, NE 68008",550,1100,350,,,in_house_only,venue_bar,,,,,,,0,,,,1,wf_0e049bee-2a2
 v1025,Steyer Park large shelter,Blair,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1026,The River Wilds Golf Club,Blair,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1026,River Wilds Golf Club,Blair,NE,Washington County,deep,yes,operating,country_golf_club,unknown,https://www.riverwilds.com/,"14002 N. US Hwy 75, Blair, NE 68008",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_0e049bee-2a2
 v1027,American Legion (Fort Calhoun),Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1028,Autumn Point (meeting rooms),Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1029,Fort Atkinson State Historical Park (Theater Room),Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
@@ -1032,11 +1032,11 @@ v1030,Fort Calhoun city pavilion,Fort Calhoun,NE,Washington County,light,no,,,,,
 v1031,Fort Calhoun Community Building,Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1032,Fort Calhoun Fire Hall,Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1033,"Fort Calhoun High School (auxiliary gym, library)",Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1034,Harvest Design Co. Boutique & Event Space,Fort Calhoun,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1035,Northern Lights Venue,Fort Calhoun,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1034,Harvest Design Co. Boutique & Event Space,Fort Calhoun,NE,Washington County,deep,yes,operating,other,no,https://harvestdesignco.shop,"925 N. 13th Street, Fort Calhoun, NE 68023",40,50,,,,outside_allowed,byob,250,500,,,,,5,,,,4,wf_0e049bee-2a2
+v1035,Northern Lights Venue,Fort Calhoun,NE,Washington County,deep,yes,operating,event_venue,yes,https://www.northernlightsvenue.com/,"310 North 14th Street, Fort Calhoun, NE 68023",230,,,230,,outside_allowed,venue_bar,3000,6100,,,,,8,,,,6,wf_0e049bee-2a2
 v1036,Schwertley Hall (St. John's),Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1037,Washington County Museum,Fort Calhoun,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v1038,ANBE Events,Herman,NE,Washington County,deep,no,,,,,,,,,,,,,,,,,,,,,,,,
+v1038,ANBE Events (ANBE Event Center),Herman,NE,Washington County,deep,yes,operating,event_venue,yes,https://anbeevents.com/,"20051 County Road 25, Herman, NE 68029",,,,550,,outside_allowed,not_stated,500,500,,,,,1,,0,WeddingWire,6,wf_0e049bee-2a2
 v1039,Grace United Methodist Church (Kennard),Kennard,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1040,Kennard Auditorium,Kennard,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v1041,Washington precinct fire station,Washington,NE,Washington County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
