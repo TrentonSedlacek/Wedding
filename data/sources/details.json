@@ -69788,6 +69788,829 @@
     "phone": "402-690-2265"
    },
    "run": "wf_9a879d22-838"
+  },
+  "v1043": {
+   "id": "v1043",
+   "status": "operating",
+   "official_name": "District Loft",
+   "website": "https://venuesbyabrahamcatering.com",
+   "address": "6121 Maple Street, Omaha, NE (per search result summary of The Knot listing; not confirmed on an official page)",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 180,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 180,
+    "min_guests": null,
+    "note": "Seated 180 is for the Lower Level; Rooftop Loft 180 is unlabeled. The Knot shows a 151-200 range. Source is a search-result summary of the Knot page; the Knot page returned 403 and the official site does not list District Loft.",
+    "spaces": [
+     {
+      "name": "Lower Level",
+      "setting": "indoor",
+      "seated": 180,
+      "quote": "The lower level is able to accommodate up to 180 people for a seated dinner.",
+      "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+     },
+     {
+      "name": "Rooftop Loft",
+      "setting": "mixed",
+      "unlabeled_max": 180,
+      "quote": "The Rooftop loft provides an energetic indoor/ outdoor vibe which can accommodate up to 180 people.",
+      "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+     }
+    ]
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Catering and bar service are exclusive to Abraham Catering (search-result summary of The Knot listing)",
+    "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Abraham Catering will provide all alcohol (FAQ on the Abraham venues Zola listing, which covers the company's venues)",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "chad@abrahamcatering.com"
+   },
+   "notes": "Not listed on venuesbyabrahamcatering.com home page (lists 1316 Jones, Aspen Room, Benson Theatre, Granary, Lucile's, Pella, Paxton), and /district-loft returned 404, so it may no longer be run by Abraham. Comparison guide PDF on Google Drive needs sign-in. Current status unverified.",
+   "other": [
+    {
+     "field": "ceremony_on_site",
+     "value": "Interfaith, non-religious and religious ceremonies permitted (search summary)",
+     "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+    }
+   ],
+   "pages_read": [
+    "https://venuesbyabrahamcatering.com",
+    "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering",
+    "https://drive.google.com/file/d/1DBoEeqOFdwyzDAq3uU3wyTmw3J0HuWXL/view?usp=drive_link"
+   ],
+   "pages_failed": [
+    "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091 (403)",
+    "https://venuesbyabrahamcatering.com/district-loft (404)",
+    "https://venuesbyabrahamcatering.com/faq (404)",
+    "https://www.zola.com/wedding-vendors/wedding-venues/district-loft (404)"
+   ],
+   "searches_used": 1,
+   "run": "wf_227c8f9a-f7e"
+  },
+  "v1044": {
+   "id": "v1044",
+   "status": "operating",
+   "official_name": "Hilton Garden Inn Omaha West",
+   "website": "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha",
+   "address": "17879 Chicago St, Omaha, NE 68118",
+   "type": "hotel",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 150,
+    "standing_max": 120,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "note": "The Vendry says max seated 150, standing 120 (Salon A and B combined). Zola says up to 500 seated for a 1,960 sq ft space, which conflicts and is implausible; The Knot reportedly says weddings up to 130.",
+    "spaces": [
+     {
+      "name": "Salon A & B (combined)",
+      "setting": "indoor",
+      "seated": 150,
+      "standing": 120,
+      "quote": "Salon A & B: Max Seated 150; Max Standing 120",
+      "url": "https://prod.thevendry.com/venue/198884/hilton-garden-inn-omaha-west-omaha-ne"
+     },
+     {
+      "name": "Salon A",
+      "setting": "indoor",
+      "seated": 75,
+      "standing": 60,
+      "quote": "Salon A: Max Seated 75; Max Standing 60",
+      "url": "https://prod.thevendry.com/venue/198884/hilton-garden-inn-omaha-west-omaha-ne"
+     },
+     {
+      "name": "Salon B",
+      "setting": "indoor",
+      "seated": 75,
+      "standing": 60,
+      "quote": "Salon B: Max Seated 75; Max Standing 60",
+      "url": "https://prod.thevendry.com/venue/198884/hilton-garden-inn-omaha-west-omaha-ne"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "package_per_person",
+     "low": null,
+     "unit": "flat",
+     "when": "Zola listing, undated",
+     "quote": "Full wedding (ceremony and reception) pricing starts at $4,000",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "The venue takes care of it all - food and beverage, rentals, the works!",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha"
+   },
+   "alcohol": {
+    "policy": "not_stated",
+    "quote": "Zola lists bar services but states no alcohol policy",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-289-9696"
+   },
+   "notes": "The $4,000 is a flat starting price, recorded with unit flat and low null; the dollar figure is only in the quote. Official Hilton page returned 403. Website field is the Zola listing, not an official site. 119 guest rooms per Vendry. Zola shows no reviews.",
+   "other": [
+    {
+     "field": "lodging",
+     "value": "119 guest rooms on site",
+     "url": "https://prod.thevendry.com/venue/198884/hilton-garden-inn-omaha-west-omaha-ne"
+    }
+   ],
+   "pages_read": [
+    "https://www.zola.com/wedding-vendors/wedding-venues/hilton-garden-inn-omaha",
+    "https://prod.thevendry.com/venue/198884/hilton-garden-inn-omaha-west-omaha-ne"
+   ],
+   "pages_failed": [
+    "https://www.hilton.com/en/hotels/omawegi-hilton-garden-inn-omaha-west/events/ (403, URL guessed)"
+   ],
+   "searches_used": 1,
+   "run": "wf_227c8f9a-f7e"
+  },
+  "v1045": {
+   "id": "v1045",
+   "status": "operating",
+   "official_name": "The RiverFront (Gene Leahy Mall, Heartland of America Park, Lewis and Clark Landing)",
+   "website": "https://theriverfrontomaha.com/",
+   "address": "900 Farnam St, Suite 100, Omaha, NE 68102 (office)",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": []
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "",
+    "url": "https://theriverfrontomaha.com/events/"
+   },
+   "alcohol": {
+    "policy": "none",
+    "quote": "Alcohol use is prohibited under the park guidelines (Rules & Regulations: 'Smoking, vaping, alcohol and drug use' prohibited); no permit or exception listed",
+    "url": "https://theriverfrontomaha.com/visit-the-riverfront/"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "theriverfront@omahameca.com",
+    "phone": "402-599-6565",
+    "form_url": "https://theriverfrontomaha.com/events/#reservations"
+   },
+   "notes": "Events page names weddings only in passing ('From birthday parties to weddings') and gives no spaces, capacities or prices; pricing is by inquiry form. Permits via MECA. Amplified sound, structures over 4 feet and attaching items need permits.",
+   "other": [
+    {
+     "field": "other",
+     "value": "Rentals hourly or daily, subject to availability, reserve in advance; commercial photography needs permit and rental fee, amount not listed",
+     "url": "https://theriverfrontomaha.com/visit-the-riverfront/"
+    }
+   ],
+   "pages_read": [
+    "https://theriverfrontomaha.com/events/",
+    "https://theriverfrontomaha.com/visit-the-riverfront/"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "run": "wf_227c8f9a-f7e"
+  },
+  "v1046": {
+   "id": "v1046",
+   "status": "operating",
+   "official_name": "Venues by Abraham Catering",
+   "website": "https://venuesbyabrahamcatering.com",
+   "address": "5520 Miller Ave, Ralston, NE 68127 (per Zola listing)",
+   "type": "event_venue",
+   "markets_weddings": "yes",
+   "capacity": {
+    "seated_max": 300,
+    "standing_max": 500,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": 20,
+    "note": "Company runs seven venues; maxima are the largest single venue (1316 Jones and The Granary seated 300; Pella and Granary standing 500). Zola headline says up to 500 seated, which conflicts with its own table.",
+    "spaces": [
+     {
+      "name": "The Pella at Blackstone",
+      "setting": "not_stated",
+      "seated": 250,
+      "standing": 500,
+      "quote": "The Pella at Blackstone 250 seated / 500 standing",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "Lucile's Old Market",
+      "setting": "not_stated",
+      "seated": 80,
+      "standing": 140,
+      "quote": "Lucile's Old Market 80 / 140",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "Paxton Ballroom",
+      "setting": "indoor",
+      "seated": 200,
+      "standing": 300,
+      "quote": "Paxton Ballroom 200 / 300",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "1316 Jones",
+      "setting": "indoor",
+      "seated": 300,
+      "standing": 400,
+      "quote": "1316 Jones 300 / 400",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "Aspen Room",
+      "setting": "mixed",
+      "seated": 200,
+      "standing": 300,
+      "quote": "Aspen Room 200 / 300 (home page: fenced-in patio)",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "Benson Theatre",
+      "setting": "indoor",
+      "seated": 168,
+      "standing": 300,
+      "quote": "Benson Theatre 168 / 300",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "name": "The Granary",
+      "setting": "not_stated",
+      "seated": 300,
+      "standing": 500,
+      "quote": "The Granary 300 / 500; 9,000 square feet",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     }
+    ]
+   },
+   "prices": [
+    {
+     "item": "package_per_person",
+     "low": 950,
+     "unit": "flat",
+     "when": "Zola listing, undated; full wedding starting price",
+     "quote": "Full wedding (ceremony and reception) pricing Starting at $950",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+    },
+    {
+     "item": "other",
+     "low": null,
+     "unit": "percent",
+     "when": "Remaining 2026 dates (promo)",
+     "quote": "Save 50% on The Granary venue rental fee for any remaining available 2026 dates!",
+     "url": "https://venuesbyabrahamcatering.com"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "Catering is included. The starting rental fee covers setup, cleanup, tables, chairs, china, flatware, glassware, and linens.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "No. Abraham Catering will provide all alcohol.",
+    "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+   },
+   "ratings": [
+    {
+     "source": "Zola",
+     "rating": 5,
+     "count": 2,
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+    },
+    {
+     "source": "The Knot",
+     "rating": 4.7,
+     "count": 35,
+     "url": "https://www.theknot.com/marketplace/venues-by-abraham-catering-omaha-ne-740864"
+    }
+   ],
+   "contact": {
+    "email": "chad@abrahamcatering.com"
+   },
+   "notes": "Per-venue pricing is by email. Comparison guide PDF on Google Drive needs sign-in. Bar-only service via sister company 1316 Beverage Company. The Knot rating comes from a search-result summary. District Loft (v1043) is not on this home page.",
+   "other": [],
+   "pages_read": [
+    "https://venuesbyabrahamcatering.com",
+    "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+   ],
+   "pages_failed": [
+    "https://drive.google.com/file/d/1DBoEeqOFdwyzDAq3uU3wyTmw3J0HuWXL/view?usp=drive_link (sign-in wall)"
+   ],
+   "searches_used": 1,
+   "run": "wf_227c8f9a-f7e"
+  },
+  "v1047": {
+   "id": "v1047",
+   "status": "operating",
+   "official_name": "VFW Post 2503 (Benson VFW)",
+   "website": "https://vfwpost2503.org",
+   "address": "8904 Military Rd, Omaha, NE (per search result; not confirmed on official page)",
+   "type": "hall_fraternal",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 210,
+    "min_guests": null,
+    "note": "Search-result summary of a listing: two rooms seating ten to 210. Not verified on an official page.",
+    "spaces": []
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 700,
+     "unit": "flat",
+     "when": "North Room, 2022 newsletter, likely outdated",
+     "quote": "A 2022 newsletter listed the North Room at $700 and the South Room at $600 (search summary)",
+     "url": "https://vfwpost2503.org/wp-content/uploads/2022/01/2022-01-Newsletter.pdf"
+    },
+    {
+     "item": "rental",
+     "low": 600,
+     "unit": "flat",
+     "when": "South Room, 2022 newsletter, likely outdated",
+     "quote": "South Room at $600 (search summary)",
+     "url": "https://vfwpost2503.org/wp-content/uploads/2022/01/2022-01-Newsletter.pdf"
+    },
+    {
+     "item": "rental",
+     "low": 650,
+     "unit": "flat",
+     "when": "North Room, undated post announcement",
+     "quote": "An undated post announcement gives $650 for the North Room and $450 for the South Room (search summary)",
+     "url": "https://vfwpost2503.org/?p=141"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated",
+    "quote": "Listing mentions a kitchen and bar and an option for catering (search summary)",
+    "url": "https://vfwpost2503.org/?p=141"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Josh Meadows Hall form (unconfirmed to be this post): 'The VFW Canteen has first right of refusal for all beverages served or provided during hall rentals'",
+    "url": "https://form.jotform.com/251675089987074"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-392-0210"
+   },
+   "notes": "Official site vfwpost2503.org returned 503 on all pages, so nothing was read directly. MapQuest marks the post permanently closed, in conflict with the active website. The Josh Meadows Hall jotform ($400 reservation deposit, $1000 damage/cleaning check due 2 weeks before) does not name a post and could not be tied to Post 2503. Phone number is from a 2022 newsletter listing.",
+   "other": [],
+   "pages_read": [
+    "https://form.jotform.com/251675089987074"
+   ],
+   "pages_failed": [
+    "https://vfwpost2503.org/?p=141 (503)",
+    "https://vfwpost2503.org/ (503)",
+    "https://vfwpost2503.org/?p=701 (503)"
+   ],
+   "searches_used": 1,
+   "run": "wf_227c8f9a-f7e"
+  },
+  "v1042": {
+   "id": "v1042",
+   "status": "operating",
+   "official_name": "Blue Sushi Sake Grill (Old Market)",
+   "website": "https://www.bluesushisakegrill.com/locations/old-market",
+   "address": "416 S 12th St, Omaha, NE 68102",
+   "type": "restaurant_bar",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": 112,
+    "standing_max": 112,
+    "ceremony_max": null,
+    "unlabeled_max": 120,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "North Banquet (3rd floor Old Market Event Facility)",
+      "setting": "indoor",
+      "seated": 80,
+      "standing": 80,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "quote": "North Banquet: Seated 80, Standing 80; easily accommodates up to 80 people",
+      "url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+     },
+     {
+      "name": "South Banquet",
+      "setting": "indoor",
+      "seated": 32,
+      "standing": 32,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "quote": "South Banquet: Seated 32, Standing 32; can comfortably seat up to 30 guests",
+      "url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+     },
+     {
+      "name": "Combined banquet rooms",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 120,
+      "quote": "can combine to accommodate your event of up to 120 guests",
+      "url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+     }
+    ],
+    "note": "Seated and standing max of 112 is the sum of the two banquet rooms' listed figures; the page itself states a combined figure of 120 without a layout label. A search snippet from the Power and Light District site mentioned a Blue Sushi lounge/bar area of 250 and mezzanine of 60, but it is unclear if that is this location; not recorded as capacity."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "catering by Flagship Restaurant Group",
+    "url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Full Bar; private bar",
+    "url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(402) 260-8444",
+    "form_url": "https://party-request.tripleseat.com/venues/RXyFToYw/"
+   },
+   "pages_read": [
+    "https://party-request.tripleseat.com/venues/RXyFToYw/"
+   ],
+   "pages_failed": [],
+   "searches_used": 1,
+   "notes": "Restaurant private event rooms on 3rd floor. No prices posted. No ceremony capacity listed. Catering policy is inferred from 'catering by Flagship Restaurant Group'; confirm outside food rules.",
+   "run": "wf_412ec4d1-d98"
+  },
+  "v1048": {
+   "id": "v1048",
+   "status": "operating",
+   "official_name": "Husker Bowling Center (Nebraska East Union)",
+   "website": "https://unions.unl.edu/private-parties-husker-bowling-center",
+   "address": "1705 Arbor Drive, Lincoln, NE",
+   "type": "college",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": 40,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Husker Bowling Center private party (six lanes)",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 40,
+      "quote": "exclusive party for up to 40 guests (as summarized from search result of the official unions.unl.edu page)",
+      "url": "https://unions.unl.edu/private-parties-husker-bowling-center"
+     }
+    ],
+    "note": "Official page returned 403 to fetch; capacity comes from a web search result summarizing that page."
+   },
+   "prices": [
+    {
+     "item": "hourly",
+     "low": 75,
+     "high": null,
+     "unit": "per_hour",
+     "when": "early building opening or late building closing surcharge; as summarized from search result",
+     "quote": "$75 per hour for early building opening or late building closing",
+     "url": "https://unions.unl.edu/private-parties-husker-bowling-center"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "pages_read": [],
+   "pages_failed": [
+    "https://unions.unl.edu/private-parties-husker-bowling-center",
+    "https://unions.unl.edu/husker-bowling-center"
+   ],
+   "searches_used": 1,
+   "notes": "A university bowling alley; private parties for up to 40 only, so not a wedding venue at any realistic size. Both official pages 403; details are from a search summary.",
+   "run": "wf_412ec4d1-d98"
+  },
+  "v1049": {
+   "id": "v1049",
+   "status": "operating",
+   "official_name": "Scottish Rite Ballroom (Scottish Rite Masonic Center; The Oven Downtown name not confirmed)",
+   "website": "https://www.yourvenue.net/scottish-rite-ballroom-lincoln-ne/",
+   "address": "332 Centennial Mall S, Lincoln, NE 68508",
+   "type": "event_venue",
+   "markets_weddings": "unknown",
+   "capacity": {
+    "seated_max": 400,
+    "standing_max": 700,
+    "ceremony_max": null,
+    "unlabeled_max": 525,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Scottish Rite Ballroom",
+      "setting": "indoor",
+      "seated": 400,
+      "standing": 700,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "quote": "Seats up to 400 (or 700 for cocktails).",
+      "url": "https://www.yourvenue.net/scottish-rite-ballroom-lincoln-ne/"
+     },
+     {
+      "name": "Scottish Rite Ballroom (Eventective listing)",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 525,
+      "quote": "525 Capacity; Max Number of People for an Event: 525 (Venue Rental section says 450 people max)",
+      "url": "https://eventective.com/lincoln-ne/the-scottish-rite-ballroom-by-venue-770380.html"
+     }
+    ],
+    "note": "Venue's own site says 400 seated, 700 cocktails. Eventective is inconsistent (525 vs 450)."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 1250,
+     "high": 3000,
+     "unit": "flat",
+     "when": "per event, per Eventective directory listing, year not stated",
+     "quote": "$1,250 - $3,000 per event",
+     "url": "https://eventective.com/lincoln-ne/the-scottish-rite-ballroom-by-venue-770380.html"
+    }
+   ],
+   "catering": {
+    "policy": "in_house_only",
+    "quote": "full catering services available (event catering services team); On-Site Catering Service, Fully Equipped Kitchen",
+    "url": "https://www.yourvenue.net/scottish-rite-ballroom-lincoln-ne/"
+   },
+   "alcohol": {
+    "policy": "venue_bar",
+    "quote": "Full Bar/Lounge (Eventective amenities list); outside alcohol policy not described",
+    "url": "https://eventective.com/lincoln-ne/the-scottish-rite-ballroom-by-venue-770380.html"
+   },
+   "ratings": [],
+   "contact": {
+    "email": "info@yourvenue.net",
+    "phone": "(402) 488-8368"
+   },
+   "pages_read": [
+    "https://www.yourvenue.net/scottish-rite-ballroom-lincoln-ne/",
+    "https://eventective.com/lincoln-ne/the-scottish-rite-ballroom-by-venue-770380.html",
+    "https://downtownlincoln.org/go/scottish-rite-ballroom",
+    "https://scottishritelincoln.org/events"
+   ],
+   "pages_failed": [
+    "https://www.theoven.com (domain parked, no content)"
+   ],
+   "searches_used": 1,
+   "notes": "The listed name 'The Oven Downtown' was not confirmed; the operator appears to be 'yourvenue.net' (catering by 'The Venue' per Scottish Rite events page). Treat as Scottish Rite Ballroom. Whether it markets weddings was not confirmed on the pages read. Capacity numbers are guest counts from the venue site.",
+   "run": "wf_412ec4d1-d98"
+  },
+  "v1050": {
+   "id": "v1050",
+   "status": "operating",
+   "official_name": "Courtyard by Marriott Council Bluffs",
+   "website": "https://www.unleashcb.com/venues/courtyard_by_marriott",
+   "address": "2501 Bass Pro Drive, Council Bluffs, IA 51501",
+   "type": "hotel",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": 56,
+    "standing_max": null,
+    "ceremony_max": 74,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Main meeting room (670 sq ft)",
+      "setting": "indoor",
+      "seated": 56,
+      "standing": null,
+      "ceremony": 74,
+      "unlabeled_max": null,
+      "quote": "Holds up to 74 guests in theater-style seating or 56 in banquet layout",
+      "url": "https://www.unleashcb.com/venues/courtyard_by_marriott"
+     },
+     {
+      "name": "Business library (273 sq ft)",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 30,
+      "quote": "Holds up to 30 attendees",
+      "url": "https://www.unleashcb.com/venues/courtyard_by_marriott"
+     }
+    ],
+    "note": "Small meeting rooms only. Ceremony figure is theater seating."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "(712) 318-3330"
+   },
+   "pages_read": [
+    "https://www.unleashcb.com/venues/courtyard_by_marriott",
+    "https://www.unleashcb.com/blog/venues_in_council_bluffs/"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "notes": "Hotel meeting rooms, not a wedding venue. Phone is the number the page told to contact.",
+   "run": "wf_412ec4d1-d98"
+  },
+  "v1051": {
+   "id": "v1051",
+   "status": "operating",
+   "official_name": "SpringHill Suites by Marriott Council Bluffs",
+   "website": "https://www.unleashcb.com/venues/springhill_suites_by_marriott",
+   "address": "3216 Plaza View Drive, Council Bluffs, IA 51501",
+   "type": "hotel",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": 50,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "Larger meeting room (600 sq ft)",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": 50,
+      "unlabeled_max": null,
+      "quote": "classroom seating for up to 40 guests, theater-style seating for up to 50 guests, and U-shaped seating for up to 25 attendees",
+      "url": "https://www.unleashcb.com/venues/springhill_suites_by_marriott"
+     },
+     {
+      "name": "Boardroom",
+      "setting": "indoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": 10,
+      "quote": "seats up to 10 guests",
+      "url": "https://www.unleashcb.com/venues/springhill_suites_by_marriott"
+     }
+    ],
+    "note": "No banquet or reception capacity listed. Ceremony figure is theater seating."
+   },
+   "prices": [],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "pages_read": [
+    "https://www.unleashcb.com/venues/springhill_suites_by_marriott",
+    "https://www.unleashcb.com/blog/venues_in_council_bluffs/"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "notes": "Small meeting rooms only; not a wedding venue.",
+   "run": "wf_412ec4d1-d98"
+  },
+  "v1052": {
+   "id": "v1052",
+   "status": "operating",
+   "official_name": "Gretna Crossing Park (West and East shelters, amphitheater)",
+   "website": "https://gretnane.org/135/Parks",
+   "address": "Park address not stated on page; City Hall is 204 N McKenna Ave, Gretna, NE 68028",
+   "type": "park_shelter_lodge",
+   "markets_weddings": "no",
+   "capacity": {
+    "seated_max": null,
+    "standing_max": null,
+    "ceremony_max": null,
+    "unlabeled_max": null,
+    "min_guests": null,
+    "spaces": [
+     {
+      "name": "West Shelter and East Shelter",
+      "setting": "outdoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "quote": "Gretna Crossing Park West Shelter & East Shelter with playground and restroom (no capacity listed)",
+      "url": "https://gretnane.org/135/Parks"
+     },
+     {
+      "name": "Amphitheater",
+      "setting": "outdoor",
+      "seated": null,
+      "standing": null,
+      "ceremony": null,
+      "unlabeled_max": null,
+      "quote": "no capacity listed",
+      "url": "https://gretnane.org/135/Parks"
+     }
+    ],
+    "note": "No capacities stated on the page."
+   },
+   "prices": [
+    {
+     "item": "rental",
+     "low": 50,
+     "high": null,
+     "unit": "flat",
+     "when": "West or East shelter, 4 hours (current city page)",
+     "quote": "$50 for 4 hours",
+     "url": "https://gretnane.org/135/Parks"
+    },
+    {
+     "item": "rental",
+     "low": 100,
+     "high": null,
+     "unit": "flat",
+     "when": "West or East shelter, all day",
+     "quote": "$100 for all day",
+     "url": "https://gretnane.org/135/Parks"
+    },
+    {
+     "item": "rental",
+     "low": 500,
+     "high": null,
+     "unit": "flat",
+     "when": "Amphitheater, 4 hours",
+     "quote": "$500 for 4 hours, plus $100 for each additional hour",
+     "url": "https://gretnane.org/135/Parks"
+    },
+    {
+     "item": "hourly",
+     "low": 100,
+     "high": null,
+     "unit": "per_hour",
+     "when": "Amphitheater, each additional hour",
+     "quote": "$100 for each additional hour",
+     "url": "https://gretnane.org/135/Parks"
+    },
+    {
+     "item": "deposit",
+     "low": 125,
+     "high": null,
+     "unit": "flat",
+     "when": "Amphitheater, nonrefundable security deposit",
+     "quote": "$125 nonrefundable security deposit",
+     "url": "https://gretnane.org/135/Parks"
+    }
+   ],
+   "catering": {
+    "policy": "not_stated"
+   },
+   "alcohol": {
+    "policy": "not_stated"
+   },
+   "ratings": [],
+   "contact": {
+    "phone": "402-332-3336 ext. 1201"
+   },
+   "pages_read": [
+    "https://gretnane.org/135/Parks"
+   ],
+   "pages_failed": [],
+   "searches_used": 0,
+   "notes": "City park rentals via online reservation platform or City Hall. Alcohol not mentioned on the page.",
+   "run": "wf_412ec4d1-d98"
   }
  },
  "prices": {
@@ -92901,6 +93724,216 @@
     },
     "run": "wf_0e049bee-2a2"
    }
+  ],
+  "v1043": [
+   {
+    "id": "v1043",
+    "min_guests": null,
+    "pages_read": [
+     "https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2",
+     "https://venuesbyabrahamcatering.com",
+     "https://venuesbyabrahamcatering.com/venues",
+     "https://www.wedding-spot.com/wedding-venues/loft-weddings/nebraska/omaha/",
+     "web search result summary of https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+    ],
+    "prices": [],
+    "catering": {
+     "policy": "in_house_only",
+     "quote": "The District Loft Benson provides exclusive catering and bar services through Abraham Catering. (from web search result summary of the Knot listing; the Knot page itself returned 403)",
+     "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+    },
+    "alcohol": {
+     "policy": "venue_bar",
+     "quote": "The District Loft Benson provides exclusive catering and bar services through Abraham Catering. (from web search result summary; not read directly)",
+     "url": "https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091"
+    },
+    "run": "wf_227c8f9a-f7e"
+   }
+  ],
+  "v1044": [
+   {
+    "id": "v1044",
+    "min_guests": null,
+    "pages_read": [
+     "https://eventective.com/omaha-ne/wedding-venues",
+     "https://www.eventective.com/omaha-ne/hilton-garden-inn-omaha-west-521082.html"
+    ],
+    "prices": [
+     {
+      "item": "rental",
+      "low": 500,
+      "high": 500,
+      "unit": "flat",
+      "when": "Eventective listing, undated; Ballroom Salon A & B, 20 to 120 people",
+      "quote": "$500 per event",
+      "url": "https://www.eventective.com/omaha-ne/hilton-garden-inn-omaha-west-521082.html"
+     },
+     {
+      "item": "rental",
+      "low": 300,
+      "high": 300,
+      "unit": "flat",
+      "when": "Eventective listing, undated; Village Point Boardroom, 2 to 10 people",
+      "quote": "$300 per event",
+      "url": "https://www.eventective.com/omaha-ne/hilton-garden-inn-omaha-west-521082.html"
+     }
+    ],
+    "catering": {
+     "policy": "not_stated",
+     "quote": "Amenities list: On-Site Catering Service and Fully Equipped Kitchen. No outside vendor policy stated (Eventective only; hilton.com returned 403).",
+     "url": "https://www.eventective.com/omaha-ne/hilton-garden-inn-omaha-west-521082.html"
+    },
+    "alcohol": {
+     "policy": "not_stated",
+     "quote": "Amenities list: Full Bar/Lounge; on-site bar and restaurant. No outside alcohol policy stated.",
+     "url": "https://www.eventective.com/omaha-ne/hilton-garden-inn-omaha-west-521082.html"
+    },
+    "run": "wf_227c8f9a-f7e"
+   }
+  ],
+  "v1045": [
+   {
+    "id": "v1045",
+    "min_guests": null,
+    "pages_read": [
+     "https://theriverfrontomaha.com/events/",
+     "https://theriverfrontomaha.com/"
+    ],
+    "prices": [],
+    "catering": {
+     "policy": "not_stated",
+     "quote": "To inquire about pricing, rules and regulations, please complete this form and an Event Coordinator will be directly in touch.",
+     "url": "https://theriverfrontomaha.com/events/"
+    },
+    "alcohol": {
+     "policy": "not_stated",
+     "quote": "To inquire about pricing, rules and regulations, please complete this form and an Event Coordinator will be directly in touch.",
+     "url": "https://theriverfrontomaha.com/events/"
+    },
+    "run": "wf_227c8f9a-f7e"
+   }
+  ],
+  "v1046": [
+   {
+    "id": "v1046",
+    "min_guests": null,
+    "pages_read": [
+     "https://venuesbyabrahamcatering.com",
+     "https://venuesbyabrahamcatering.com/venues",
+     "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering",
+     "https://drive.google.com/file/d/1DBoEeqOFdwyzDAq3uU3wyTmw3J0HuWXL/view (viewer shell only, no content)"
+    ],
+    "prices": [
+     {
+      "item": "package_per_person",
+      "low": 950,
+      "high": 950,
+      "unit": "flat",
+      "when": "Zola listing, undated; full wedding pricing (ceremony and reception) starting price; unit is as shown by Zola, a rental starting fee",
+      "quote": "Starting at $950",
+      "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+     },
+     {
+      "item": "other",
+      "low": null,
+      "high": null,
+      "unit": "percent",
+      "when": "Website promotion, remaining available 2026 dates, The Granary only",
+      "quote": "Save 50% on The Granary venue rental fee for any remaining available 2026 dates!",
+      "url": "https://venuesbyabrahamcatering.com"
+     }
+    ],
+    "catering": {
+     "policy": "in_house_only",
+     "quote": "Catering is included; FAQ: starting rental fee covers set up, clean up, tables, chairs, china, flatware, glassware, and linens (Zola, via page summary)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+    },
+    "alcohol": {
+     "policy": "venue_bar",
+     "quote": "No. Abraham Catering will provide all alcohol. (Zola FAQ; bar via 1316 Beverage Company)",
+     "url": "https://www.zola.com/wedding-vendors/wedding-venues/venues-by-abraham-catering"
+    },
+    "run": "wf_227c8f9a-f7e"
+   }
+  ],
+  "v1047": [
+   {
+    "id": "v1047",
+    "min_guests": null,
+    "pages_read": [
+     "https://form.jotform.com/251675089987074",
+     "https://eventective.com/omaha-ne/wedding-venues",
+     "https://www.eventective.com/omaha-ne/vfw-post-2503-546737.html",
+     "web search result summary of vfwpost2503.org/?p=141 and ?p=701 (pages themselves returned 503)"
+    ],
+    "prices": [
+     {
+      "item": "rental",
+      "low": 550,
+      "high": 550,
+      "unit": "flat",
+      "when": "Eventective listing, undated; South Room",
+      "quote": "$550 per event",
+      "url": "https://www.eventective.com/omaha-ne/vfw-post-2503-546737.html"
+     },
+     {
+      "item": "rental",
+      "low": 650,
+      "high": 650,
+      "unit": "flat",
+      "when": "Eventective listing, undated; North Room",
+      "quote": "$650 per event",
+      "url": "https://www.eventective.com/omaha-ne/vfw-post-2503-546737.html"
+     },
+     {
+      "item": "rental",
+      "low": 650,
+      "high": 650,
+      "unit": "flat",
+      "when": "Post website announcement, undated, via search summary; North Room (South Room $450 there). Conflicts with Eventective South $550",
+      "quote": "Room Rental Rates at VFW Post 2503 will be as follows: North Room: $650; South Room: $450",
+      "url": "https://vfwpost2503.org/?p=141"
+     },
+     {
+      "item": "deposit",
+      "low": 400,
+      "high": 400,
+      "unit": "flat",
+      "when": "Rental request form, undated",
+      "quote": "My date is not held until the $400 reservation deposit is received.",
+      "url": "https://form.jotform.com/251675089987074"
+     },
+     {
+      "item": "deposit",
+      "low": 1000,
+      "high": 1000,
+      "unit": "flat",
+      "when": "Rental request form; damage/cleaning check due 2 weeks before event",
+      "quote": "Remaining balance and $1000 damage/cleaning check are due 2 (two) weeks before event day.",
+      "url": "https://form.jotform.com/251675089987074"
+     },
+     {
+      "item": "fee",
+      "low": null,
+      "high": null,
+      "unit": "flat",
+      "when": "Rental request form; hard liquor extra fee, amount not stated",
+      "quote": "Additional fee applies.",
+      "url": "https://form.jotform.com/251675089987074"
+     }
+    ],
+    "catering": {
+     "policy": "not_stated",
+     "quote": "Cooking onsite is not available. A kitchenette is available for cold storage and reheating. (form); search summary of older site text: full kitchen/bar or we can cater",
+     "url": "https://form.jotform.com/251675089987074"
+    },
+    "alcohol": {
+     "policy": "venue_bar",
+     "quote": "The VFW Canteen has first right of refusal for all beverages served or provided during hall rentals",
+     "url": "https://form.jotform.com/251675089987074"
+    },
+    "run": "wf_227c8f9a-f7e"
+   }
   ]
  },
  "runs": [
@@ -92908,6 +93941,8 @@
   "wf_aa0e33fe-3ce",
   "wf_0e049bee-2a2",
   "wf_8399b114-243",
-  "wf_9a879d22-838"
+  "wf_9a879d22-838",
+  "wf_227c8f9a-f7e",
+  "wf_412ec4d1-d98"
  ]
 }
