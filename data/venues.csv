@@ -1,114 +1,114 @@
 id,name,town,state,county,tier,read,status,type,markets_weddings,website,address,seated_max,standing_max,ceremony_max,unlabeled_max,min_guests,catering,alcohol,rental_low,rental_high,per_person_low,per_person_high,fb_min_low,fb_min_high,price_items,rating,rating_count,rating_source,pages_read,run
-v0001,Burt County Fairgrounds,Oakland,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0002,Swedish Heritage Center,Oakland,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0003,Burt County Museum (E.C. Houston House),Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0001,Burt County Fairgrounds,Oakland,NE,Burt County,light,yes,operating,community_center_fairground_civic,unknown,,"505 W Fulton St, Oakland, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0002,Swedish Heritage Center,Oakland,NE,Burt County,light,yes,operating,museum_garden_zoo_historic,unknown,http://www.swedishheritagecenter.org,"301 N. Charde Ave, Oakland, NE 68045",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0003,Burt County Museum (E.C. Houston House),Tekamah,NE,Burt County,light,yes,operating,museum_garden_zoo_historic,unknown,https://sites.google.com/site/officialburtcountymuseum,"319 N. 13th St, Tekamah, NE 68061",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0004,Chatterbox Brews,Tekamah,NE,Burt County,deep,yes,operating,restaurant_bar,unknown,https://chatterboxbrews.com,"203 S 13th St, Tekamah, NE 68061",,,,,,not_stated,venue_bar,,,,,,,0,,,,2,wf_ca3430da-d71
-v0005,Dubliner Pub (Tekamah),Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0005,Dubliner Pub (Tekamah),Tekamah,NE,Burt County,light,yes,not_found,restaurant_bar,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0006,La Parola al Lago Events Center (Summit Lake Mining Company),Tekamah,NE,Burt County,deep,yes,operating,event_venue,yes,https://www.theknot.com/marketplace/la-parola-al-lago-events-center-tekamah-ne-2082317,"2800 County Road G, Tekamah, NE 68061",,,,400,75,in_house_only,venue_bar,1500,3200,,,,,4,,,,3,wf_ca3430da-d71
-v0007,Pelican Point State Recreation Area,Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0007,Pelican Point State Recreation Area,Tekamah,NE,Burt County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/pelicanpoint/,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0008,Pheasant Bonanza,Tekamah,NE,Burt County,deep,yes,operating,barn_farm,unknown,https://pheasantbonanza.com,"3097 County Road O, Tekamah, NE 68061",,,,,,not_stated,not_stated,400,400,,,,,2,,,,3,wf_ca3430da-d71
-v0009,Summit Lake State Recreation Area,Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0010,Tekamah Auditorium,Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0011,Tekamah City Auditorium,Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0012,Way North Restaurant and Lounge,Tekamah,NE,Burt County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0013,Avoca Town Hall,Avoca,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0009,Summit Lake State Recreation Area,Tekamah,NE,Burt County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/summitlake/,"Tekamah, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0010,Tekamah City Auditorium,Tekamah,NE,Burt County,light,yes,operating,community_center_fairground_civic,unknown,https://www.tekamah.net,"1315 K Street, Tekamah, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
+v0011,Tekamah City Auditorium,Tekamah,NE,Burt County,light,yes,operating,community_center_fairground_civic,unknown,https://www.tekamah.net,"1315 K Street, Tekamah, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0012,Way North Restaurant and Lounge (Visit Nebraska lists it as Summit Lake Mining Company with La Parola al Lago Events),Tekamah,NE,Burt County,light,yes,operating,restaurant_bar,unknown,https://visitnebraska.com/tekamah/way-north-restaurant-and-lounge,"2800 County Road G, Tekamah, NE 68061",,,,,,not_stated,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
+v0013,Avoca Town Hall,Avoca,NE,Cass County,light,yes,operating,community_center_fairground_civic,unknown,https://visitcasscounty.com/directory-directory/categories/group-facilities/,"623 House St, Avoca, NE 68307",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0014,Bliss Barn at Sherwood Forest,Avoca,NE,Cass County,deep,yes,operating,barn_farm,yes,https://blissbarnsherwoodforest.com/,"13620 A Street, Avoca, NE 68307",,,,225,,outside_allowed,venue_bar,4950,7450,,,,,13,5,14,WeddingWire,6,wf_ca3430da-d71
-v0015,Beaver Lake Association Clubhouse,Beaver Lake,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0016,Cedar Creek Inn Bar & Grill,Cedar Creek,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0017,Bailey's Local,Eagle,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0015,Beaver Lake Association Clubhouse,Beaver Lake,NE,Cass County,light,yes,operating,hall_fraternal,no,https://beaverlakene.org,"9410 Clubhouse Cir, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,250,250,,,,,2,,,,3,wf_8399b114-243
+v0016,Cedar Creek Inn Bar & Grill,Cedar Creek,NE,Cass County,light,yes,operating,restaurant_bar,unknown,,"104 East B Street, Cedar Creek, NE 68016",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0017,Bailey's Local,Eagle,NE,Cass County,light,yes,operating,restaurant_bar,unknown,http://www.baileyslocal.com,"540 South 4th Street, Eagle, NE 68347",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
 v0018,Bess Streeter Aldrich House and Gardens,Elmwood,NE,Cass County,deep,yes,operating,museum_garden_zoo_historic,yes,https://bessstreeteraldrich.org/,"204 East F Street, Elmwood, NE 68349",,,,100,,approved_list,not_stated,,,,,,,1,,,,3,wf_ca3430da-d71
-v0019,Elmwood Community Center,Elmwood,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0020,Elmwood G.A.R. Hall Veterans Museum (American Legion Post 247),Elmwood,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0019,Elmwood Community Center,Elmwood,NE,Cass County,light,yes,operating,community_center_fairground_civic,unknown,,"144 1/2 N 4th St, Elmwood, NE 68349",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0020,Elmwood G.A.R. Hall Veterans Museum (American Legion Post 247),Elmwood,NE,Cass County,light,yes,operating,museum_garden_zoo_historic,no,,"124 East D Street, Elmwood, NE 68349",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0021,Grandpa's Woods Golf Course,Elmwood,NE,Cass County,deep,yes,operating,country_golf_club,no,https://www.grandpaswoods.com/,"5505 310th Street, Elmwood, NE 68349",,,,50,,outside_allowed,not_stated,,,,,,,0,,,,4,wf_ca3430da-d71
-v0022,The Quonset Bar & Grill,Elmwood,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0023,E.L. McDonald Community Center,Greenwood,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0024,American Legion Henry A. Newman Post 353,Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0025,Camp Kitaki,Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0026,Good Times Saloon,Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0022,The Quonset Bar & Grill,Elmwood,NE,Cass County,light,yes,operating,restaurant_bar,unknown,https://www.facebook.com/QuonsetBarandGrill/,"126 South 4th Street, Elmwood, NE 68349",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0023,E.L. McDonald Community Center,Greenwood,NE,Cass County,light,yes,operating,community_center_fairground_civic,unknown,,"218 U.S. 6, Greenwood, NE 68366",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0024,American Legion Henry A. Newman Post 353,Louisville,NE,Cass County,light,yes,operating,hall_fraternal,unknown,,"117 Main St, Louisville, NE 68037",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0025,YMCA Camp Kitaki,Louisville,NE,Cass County,light,yes,operating,park_shelter_lodge,unknown,https://www.ymcacampkitaki.org/,"14917 E. Park Hwy 66, Louisville, NE 68037",350,350,350,,,not_stated,byob,,,,,,,0,,,,5,wf_8399b114-243
+v0026,Good Times Saloon,Louisville,NE,Cass County,light,yes,operating,restaurant_bar,no,https://goodtimeslouisville.com/,"225 N Main St, Louisville, NE 68037",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0027,Lilac Hill Wedding and Event Center,Louisville,NE,Cass County,deep,yes,operating,event_venue,yes,https://thelilachill.com/,"14704 156th Street, Louisville, NE 68037",250,250,250,300,,outside_allowed,venue_bar,3100,13500,,,2000,5000,22,,,,5,wf_ca3430da-d71
-v0028,Louisville Community Center,Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0029,Louisville State Recreation Area,Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0030,"Platte River State Park (lodge, cabins, group facilities)",Louisville,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0028,Louisville Community Center,Louisville,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,http://www.louisvillenebraska.com/,"423 Elm St, Louisville, NE 68037",,,,,,not_stated,not_stated,25,125,,,,,3,,,,2,wf_8399b114-243
+v0029,Louisville State Recreation Area,Louisville,NE,Cass County,light,yes,operating,park_shelter_lodge,no,http://www.outdoornebraska.gov/louisville/,"15810 Highway 50, Louisville, NE 68037",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0030,Platte River State Park,Louisville,NE,Cass County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/park/platte-river-state-park/,"14421 346th St., Louisville, NE 68037",125,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0031,Sparks Barn,Louisville,NE,Cass County,deep,yes,operating,barn_farm,yes,https://sparksbarn.com,"13817 108th Street, Louisville, NE 68037",350,,,350,,outside_allowed,venue_bar,,,,,,,1,,0,Zola,5,wf_ca3430da-d71
 v0032,Sparks Barn,Louisville,NE,Cass County,deep,yes,operating,barn_farm,yes,https://sparksbarn.com,"13817 108th Street, Louisville, NE 68037",350,,,350,,outside_allowed,venue_bar,,,,,,,1,,0,Zola,3,wf_ca3430da-d71
-v0033,Lofte Community Theatre,Manley,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0034,Manley Community Center,Manley,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0035,Manley Village Community Center,Manley,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0036,Green Gables Inn at Greatful Acres,Murdock,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0037,MMG - Madsen's Murdock Grill,Murdock,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0038,Murray Bar,Murray,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0039,Murray Town Hall,Murray,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0033,Lofte Community Theatre,Manley,NE,Cass County,light,yes,operating,museum_garden_zoo_historic,yes,https://lofte.org,"15841 Manley Rd, Manley, NE 68403",,,390,390,,not_stated,not_stated,300,2700,,,,,3,,,,4,wf_8399b114-243
+v0034,Manley Community Center,Manley,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,https://www.manleynebraska.com/index.php/village-office,"115 Cherry Street, Manley, NE 68403",,,,,,not_stated,not_stated,50,100,,,,,3,,,,2,wf_8399b114-243
+v0035,Manley Village Community Center,Manley,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,https://www.manleynebraska.com/index.php/village-office,"115 Cherry Street, Manley, NE 68403",,,,,,not_stated,not_stated,50,100,,,,,2,,,,1,wf_8399b114-243
+v0036,Green Gables Inn at Greatful Acres,Murdock,NE,Cass County,light,yes,operating,hotel,unknown,https://onlyinyourstate.com/nebraska/green-gables-at-greatful-acres-ne,"30312 Alvo Rd, Murdock, NE 68407",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0037,MMG - Madsen's Murdock Grill,Murdock,NE,Cass County,light,yes,operating,restaurant_bar,unknown,https://visitcasscounty.com/directory-directory/listing/mmg-madsenss-murdock-grill/,"301 Nebraska St, Murdock, NE 68407",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0038,The Murray Bar,Murray,NE,Cass County,light,yes,operating,restaurant_bar,unknown,https://visitcasscounty.com/directory-directory/listing/murray-bar/,"104 E. Main, Murray, NE 68409",,,,,,not_stated,venue_bar,,,,,,,0,4.5,3,Yelp,1,wf_8399b114-243
+v0039,Murray Town Hall,Murray,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,https://murraynebraska.com/,"106 Main Street, Murray, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0040,Slattery Vintage Estates and Heritage Hall,Nehawka,NE,Cass County,deep,yes,operating,brewery_winery_distillery,yes,https://svevineyards.com,"8925 Adams Street, Nehawka, NE 68413",,,295,200,,in_house_only,venue_bar,1100,3500,,,0,0,17,,,,6,wf_ca3430da-d71
 v0041,Bay Hills Golf Club at Buccaneer Bay,Plattsmouth,NE,Cass County,deep,yes,operating,country_golf_club,no,http://www.bayhillsgolfclub.com,"3200 Buccaneer Blvd., Plattsmouth, NE 68048",70,,,70,,not_stated,not_stated,75,125,,,,,1,,,,2,wf_ca3430da-d71
-v0042,Cass County Historical Society Museum,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0043,DJ's Dugout,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0044,Godfather's Pizza (Plattsmouth),Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0045,La Catrina Mexican Grill & Bar,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0042,Cass County Historical Society Museum,Plattsmouth,NE,Cass County,light,yes,operating,museum_garden_zoo_historic,unknown,https://www.casscountynemuseum.org/,"646 Main Street, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0043,DJ's Dugout,Plattsmouth,NE,Cass County,light,yes,operating,restaurant_bar,unknown,,"2405 Oakhill Road, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0044,Godfather's Pizza (Plattsmouth),Plattsmouth,NE,Cass County,light,yes,operating,restaurant_bar,no,http://www.godfathers.com/,"132 S. 6th Street, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0045,La Catrina Mexican Grill & Bar,Plattsmouth,NE,Cass County,light,yes,operating,restaurant_bar,unknown,,"542 Main Street, Plattsmouth, NE 68048",,,,,,not_stated,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
 v0046,Lake Ridge Golf Course and Sports Bar,Plattsmouth,NE,Cass County,deep,yes,operating,country_golf_club,yes,http://www.golflakeridge.com,"1536 Country Club Circle, Plattsmouth, NE 68048",,,,,,in_house_only,venue_bar,75,500,10,18,,,13,,,,5,wf_ca3430da-d71
 v0047,Plattsmouth Community Center,Plattsmouth,NE,Cass County,deep,yes,operating,community_center_fairground_civic,unknown,https://www.plattsmouth.org/community-center,"308 S 18th Street, Plattsmouth, NE 68048",,,,300,,approved_list,licensed_outside,200,500,,,,,7,,,,4,wf_ca3430da-d71
 v0048,Plattsmouth Community/Senior Center,Plattsmouth,NE,Cass County,deep,yes,operating,community_center_fairground_civic,unknown,https://www.plattsmouth.org/community-center,"308 S 18th St, Plattsmouth, NE 68048",,,,300,,approved_list,licensed_outside,200,500,,,,,9,,,,3,wf_ca3430da-d71
-v0049,Plattsmouth Eagles Club,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0050,Plattsmouth VFW Post 2543,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0049,Plattsmouth Eagles Club,Plattsmouth,NE,Cass County,light,yes,operating,hall_fraternal,unknown,,"209 S 23rd St, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0050,Plattsmouth VFW Post 2543,Plattsmouth,NE,Cass County,light,yes,operating,hall_fraternal,unknown,http://www.facebook.com/pages/VFW-2543/117557165023843,"510 1st Ave, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0051,Rock Hill Windmill Event Center,Plattsmouth,NE,Cass County,deep,yes,operating,event_venue,yes,https://windmilleventcenter.com/,"5910 Ranch Rd, Plattsmouth, NE 68048",,,,300,,outside_allowed,venue_bar,3500,9000,,,,,18,,,,5,wf_ca3430da-d71
-v0052,SCC Learning Center - Plattsmouth,Plattsmouth,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0052,SCC Learning Center - Plattsmouth,Plattsmouth,NE,Cass County,light,yes,operating,college,no,http://www.southeast.edu/PlattsmouthLC,"537 Main St., Plattsmouth, NE 68048",,,,36,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0053,Shindigs,Plattsmouth,NE,Cass County,deep,yes,operating,hall_fraternal,unknown,https://visitcasscounty.com/directory-directory/listing/shindigs/,"209 S. 23rd St, Plattsmouth, NE 68048",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_ca3430da-d71
 v0054,The Main Event,Plattsmouth,NE,Cass County,deep,yes,operating,restaurant_bar,unknown,https://themainevent410.square.site/,"410 Main St, Plattsmouth, NE 68048",,,,,,outside_allowed,not_stated,200,500,,,,,1,,,,2,wf_ca3430da-d71
 v0055,Venue 1883,Plattsmouth,NE,Cass County,deep,yes,operating,barn_farm,yes,https://venue1883.com,"15006 42nd St, Plattsmouth, NE 68048",300,500,,300,20,approved_list,venue_bar,5000,6000,,,,,3,5,1,Zola,5,wf_ca3430da-d71
-v0056,American Legion Auxiliary Hall (Union),Union,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0056,American Legion Auxiliary Hall (Union),Union,NE,Cass County,light,yes,operating,hall_fraternal,no,,"104 Main Street, Union, NE 68455",,,,,,not_stated,not_stated,,,,,,,1,,,,2,wf_8399b114-243
 v0057,Cloudrest Weddings,Union,NE,Cass County,deep,yes,operating,barn_farm,yes,https://www.zola.com/wedding-vendors/wedding-venues/cloudrest-weddings,,,,,150,,outside_allowed,not_stated,1500,3000,,,,,5,,,,3,wf_ca3430da-d71
-v0058,Union Community Center,Union,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0058,Union Community Center,Union,NE,Cass County,light,yes,operating,community_center_fairground_civic,unknown,,"126 A Street, Union, NE 68455",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0059,Venue 1883,Union,NE,Cass County,deep,yes,operating,barn_farm,yes,https://venue1883.com,"15006 42nd St, Plattsmouth, NE 68048",300,500,,300,20,not_stated,venue_bar,5000,6000,,,,,2,5,1,Zola,3,wf_ca3430da-d71
 v0060,WaConDa Woods & Gardens,Union,NE,Cass County,deep,yes,operating,barn_farm,yes,https://www.wacondawoodsandgardens.com/,"2400 WaConDa Road, Union, NE 68455",150,150,,250,20,outside_allowed,licensed_outside,1500,2500,,,,,3,5,30,WeddingWire,7,wf_ca3430da-d71
-v0061,Cass County Fairgrounds,Weeping Water,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0062,The Farmhouse Lounge,Weeping Water,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0063,Weeping Water City Lakes,Weeping Water,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0064,Weeping Water Community Center,Weeping Water,NE,Cass County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0065,"Colfax County Courthouse (Precinct 1: Rogers, Colfax)",Rogers,NE,Colfax County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0066,Barnard Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0067,Baymont by Wyndham Fremont,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0068,Blackstone Meatball,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0069,Calvin Crest Camp Conference & Retreat Center,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0070,Christensen Field Main Arena,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0071,Clemmons Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0072,Davenport Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0073,Elks Lodge No. 514,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0074,Fairfield Inn & Suites Fremont,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0075,Five.0.Five Brewing Company,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0076,Fraternal Order of Eagles Aerie 200,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0061,Cass County Fairgrounds,Weeping Water,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,https://cassfair.com,"8420 144th St, Weeping Water, NE 68463",,,,,,not_stated,not_stated,500,5000,,,,,4,,,,3,wf_8399b114-243
+v0062,The Farmhouse Lounge,Weeping Water,NE,Cass County,light,yes,operating,restaurant_bar,no,http://www.cryincreekcandles.com/,"4513 132nd St, Weeping Water, NE 68463",,,,,,not_stated,venue_bar,,,,,,,1,,,,1,wf_8399b114-243
+v0063,Weeping Water City Lakes,Weeping Water,NE,Cass County,light,yes,operating,park_shelter_lodge,unknown,,"100 North Clinton St., Weeping Water, NE 68463",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0064,"Weeping Water Community Center (Hopper Community Center, Weeping Water Community Building Foundation)",Weeping Water,NE,Cass County,light,yes,operating,community_center_fairground_civic,no,https://visitcasscounty.com/directory-directory/listing/weeping-water-community-center/,"101 W Eldora Avenue, Weeping Water, NE 68463",,,,,,not_stated,licensed_outside,75,75,,,,,3,,,,3,wf_8399b114-243
+v0065,Colfax County Courthouse (Precinct 1 polling place),Rogers,NE,Colfax County,light,yes,no_private_events,other,no,https://colfaxcountyne.gov/election-office/precinct-and-polling-location/,not stated on the page read,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0066,Barnard Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Fremont, NE (street address not stated)",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0067,Baymont by Wyndham Fremont,Fremont,NE,Dodge County,light,yes,operating,hotel,no,https://www.cvent.com/venues/fremont/hotel/baymont-by-wyndham-fremont/venue-8e1214be-afe7-42a5-bf1f-1a84f049f6b3,"2700 N Diers Parkway, Fremont, NE 68025",30,,,30,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0068,Blackstone Meatball (Fremont),Fremont,NE,Dodge County,light,yes,not_found,restaurant_bar,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0069,Calvin Crest Camp Conference & Retreat Center,Fremont,NE,Dodge County,light,yes,operating,other,no,https://www.calvincrest.org/,"2870 County Road 13, Fremont, NE",,,,200,,in_house_only,none,,,,,,,0,,,,4,wf_8399b114-243
+v0070,Christensen Field Main Arena,Fremont,NE,Dodge County,light,yes,operating,community_center_fairground_civic,no,https://www.fremontne.gov/932/Christensen-Field,"Fremont, NE (street address not stated)",,,,1000,,not_stated,not_stated,125,850,,,,,3,,,,2,wf_8399b114-243
+v0071,Clemmons Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Fremont, NE (street address not stated)",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0072,Davenport Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Fremont, NE (street address not stated)",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0073,Elks Lodge No. 514,Fremont,NE,Dodge County,light,yes,not_found,hall_fraternal,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0074,Fairfield Inn & Suites Fremont,Fremont,NE,Dodge County,light,yes,operating,hotel,no,https://www.cvent.com/venues/fremont/hotel/fairfield-inn-suites-fremont/venue-dabdf00c-7fd3-496d-a924-ad13cd9c16e6,"2410 North Yager Road, Fremont, NE 68025",,,16,16,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0075,Five.0.Five Brewing Company,Fremont,NE,Dodge County,light,yes,operating,brewery_winery_distillery,no,https://five0five-brewing-company2.website.spoton.com/home/,"349 N Main St, Fremont, NE 68025",,,,,,not_stated,venue_bar,,,,,,,0,,,,0,wf_8399b114-243
+v0076,Fraternal Order of Eagles Aerie 200,Fremont,NE,Dodge County,light,yes,operating,hall_fraternal,unknown,,"649 N Main St, Fremont, NE 68025",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0077,Fremont City Auditorium (East Community Room),Fremont,NE,Dodge County,deep,yes,operating,community_center_fairground_civic,no,https://fremontne.gov/871/Facility-Rentals,"925 N Broad St, Fremont, NE 68025",,,,280,,not_stated,not_stated,150,525,,,,,6,,,,2,wf_ca3430da-d71
-v0078,Fremont city Meeting Room (Parks & Rec rental),Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0078,Fremont city Meeting Room (Parks & Rec rental),Fremont,NE,Dodge County,light,yes,operating,community_center_fairground_civic,no,https://fremontne.gov/871/Facility-Rentals,"City of Fremont, 400 E. Military Avenue, Fremont, NE 68025 (city office; room location not stated)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0079,Fremont Golf Club,Fremont,NE,Dodge County,deep,yes,operating,country_golf_club,yes,https://fremontgolfclub.org,"2710 North Somers Avenue, Fremont, NE",,,,325,,in_house_only,venue_bar,700,900,,,,,3,,,,2,wf_ca3430da-d71
-v0080,Fremont Lakes State Recreation Area (Group Lodge),Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0081,Fremont Meeting Room (city facility),Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0082,Fremont West Community Room,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0080,Fremont Lakes State Recreation Area (Group Lodge),Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,yes,https://outdoornebraska.gov/location/fremont-lakes/,"4349 W. State Lakes Road, Fremont, NE",,,,,,not_stated,not_stated,210,360,,,,,2,,,,0,wf_8399b114-243
+v0081,Fremont Meeting Room (city facility),Fremont,NE,Dodge County,light,yes,operating,community_center_fairground_civic,no,https://fremontne.gov/871/Facility-Rentals,"City of Fremont, 400 E. Military Avenue, Fremont, NE 68025 (city office; room location not stated)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0082,Fremont West Community Room,Fremont,NE,Dodge County,light,yes,operating,community_center_fairground_civic,no,https://fremontne.gov/871/Facility-Rentals,"City of Fremont, 400 E. Military Avenue, Fremont, NE 68025 (city office; room location not stated)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0083,Heartland Country Barn,Fremont,NE,Dodge County,deep,yes,operating,barn_farm,yes,https://www.heartlandcountrybarn.com/,"1063 County Road U, Fremont, NE 68025",,,,250,,outside_allowed,not_stated,4250,4450,,,,,12,4.9,142,Google,5,wf_ca3430da-d71
-v0084,Holiday Inn Express Fremont,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0085,JCF Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0086,Johnson Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0087,Louis E. May Museum (Dodge County Historical Society),Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0088,Miller Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0089,Rodeway Inn Fremont,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0090,Ronin Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0091,Rotary Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0092,Ruwe Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0084,Holiday Inn Express Fremont,Fremont,NE,Dodge County,light,yes,operating,hotel,unknown,https://cvent.com/venues/-/hotel/holiday-inn-express-fremont/venue-0b206a8b-6fd2-4d35-8d5d-d660c415603a,"2415 North Lincoln Avenue, Fremont, NE 68025",160,150,220,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0085,JCF Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"JCF Park, Fremont, NE",,,,,,not_stated,not_stated,40,40,,,,,1,,,,2,wf_8399b114-243
+v0086,Johnson Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Johnson Park, Fremont, NE",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0087,Louis E. May Museum (Dodge County Historical Society),Fremont,NE,Dodge County,light,yes,operating,museum_garden_zoo_historic,yes,https://maymuseum.com/,"1643 North Nye Avenue, Fremont, NE 68025",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0088,Miller Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Miller Park, Fremont, NE",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0089,Rodeway Inn Fremont,Fremont,NE,Dodge County,light,yes,operating,hotel,unknown,,"120 W. Cathy Street, Fremont, NE 68025",,,35,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0090,Ronin Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Ronin Park, Fremont, NE",,,,,,not_stated,not_stated,40,40,,,,,1,,,,1,wf_8399b114-243
+v0091,Rotary Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Rotary Park, Fremont, NE",,,,,,not_stated,not_stated,20,20,,,,,1,,,,1,wf_8399b114-243
+v0092,Ruwe Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Ruwe Park, Fremont, NE",,,,,,not_stated,not_stated,20,20,,,,,1,,,,1,wf_8399b114-243
 v0093,The May Brothers Building (East Wing Venue),Fremont,NE,Dodge County,deep,yes,operating,event_venue,yes,https://maybrothersbuilding.com/,"105 E 6th St, Fremont, NE",,,,125,,outside_allowed,not_stated,400,1600,,,,,13,,,,4,wf_ca3430da-d71
-v0094,Tin Lizzy Tavern,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0095,Van Anda Park shelter,Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0096,"Wikert Event Center, Midland University",Fremont,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0094,Tin Lizzy Tavern,Fremont,NE,Dodge County,light,yes,operating,restaurant_bar,unknown,https://www.eventective.com/fremont-ne/tin-lizzy-tavern-531953.html,"1682 E 23rd St, Fremont, NE",,,,,,outside_allowed,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
+v0095,Van Anda Park shelter,Fremont,NE,Dodge County,light,yes,operating,park_shelter_lodge,no,https://fremontne.gov/284/Park-Shelters,"Van Anda Park, Fremont, NE",,,,,,not_stated,not_stated,20,20,,,,,1,,,,1,wf_8399b114-243
+v0096,"Wikert Event Center, Midland University",Fremont,NE,Dodge County,light,yes,operating,college,unknown,https://www.midlandu.edu,"900 N. Clarkson St., Fremont, NE 68025",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0097,Woodcliff Community Center,Fremont,NE,Dodge County,deep,yes,operating,community_center_fairground_civic,yes,https://woodcliffcommunitycenter.squarespace.com,"980 County Road W, Fremont, NE 68025",350,,,,,outside_allowed,not_stated,500,1500,,,,,2,4.7,42,Google (via WeddingWire listing),3,wf_ca3430da-d71
-v0098,Nickerson Fireman's Community Room,Nickerson,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0099,VFW Hall,North Bend,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0100,Dodge County Fairgrounds,Scribner,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0098,Nickerson Fireman's Community Room,Nickerson,NE,Dodge County,light,yes,operating,community_center_fairground_civic,unknown,,"Nickerson, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0099,"VFW Hall, North Bend",North Bend,NE,Dodge County,light,yes,operating,hall_fraternal,unknown,,"North Bend, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0100,Dodge County Fairgrounds,Scribner,NE,Dodge County,light,yes,operating,community_center_fairground_civic,unknown,https://dodgecountyfair.org,"201 Fairacres Road, Scribner, NE",,,,,,not_stated,not_stated,,,,,,,1,,,,3,wf_8399b114-243
 v0101,Mohr Auditorium (City of Scribner),Scribner,NE,Dodge County,deep,yes,operating,community_center_fairground_civic,no,https://www.scribner-ne.gov/venues/,"650 County Road 13 Boulevard, Scribner, NE 68057",,,,450,,not_stated,not_stated,75,300,,,,,6,,,,2,wf_ca3430da-d71
-v0102,Scribner Community Center,Scribner,NE,Dodge County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0102,Scribner Community Center,Scribner,NE,Dodge County,light,yes,operating,community_center_fairground_civic,no,https://www.scribner-ne.gov/venues/,"530 Main Street, Scribner, NE 68057",,,,75,,not_stated,not_stated,100,125,,,,,4,,,,1,wf_8399b114-243
 v0103,The Barn at the Ackerhurst Dairy Farm,Bennington,NE,Douglas County,deep,yes,operating,barn_farm,yes,https://www.omahabarn.com,"15220 Military Road, Bennington, NE 68007",450,450,450,450,,outside_allowed,venue_bar,2500,7900,,,,,5,4.6,16,The Knot (search result),5,wf_ca3430da-d71
 v0104,VFW Post 2503 (Benson),Bennington,NE,Douglas County,deep,yes,operating,hall_fraternal,unknown,https://vfw2503.org/di/vfw/v2/default.asp,"8904 Military Rd, Omaha, NE 68134",,,,,,not_stated,not_stated,550,650,,,,,2,,,,3,wf_ca3430da-d71
-v0105,Boys Town Hall of History,Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0106,Boys Town Visitors Center and Overlook Cafe,Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0107,Chambers Protestant Chapel (Boys Town),Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0108,Dowd Memorial Chapel (Boys Town),Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0109,Father Flanagan House (Boys Town),Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0110,Immaculate Conception Parish (Boys Town),Boys Town,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0105,Boys Town Hall of History,Boys Town,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,no,https://boystown.org,"14057 Flanagan Blvd, Boys Town, NE 68010",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0106,Boys Town Visitors Center and Overlook Cafe,Boys Town,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,no,https://boystown.org,"13628 Flanagan Blvd, Boys Town, NE 68010",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0107,Chambers Protestant Chapel (Boys Town),Boys Town,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://boystown.org,"410 Bucher Drive, Boys Town, NE 68010",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0108,Dowd Memorial Chapel (Boys Town),Boys Town,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://boystown.org,"13943 Dowd Dr, Boys Town, NE 68010",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0109,Father Flanagan House (Boys Town),Boys Town,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,no,https://boystown.org,"14153 Grodinsky Cir, Boys Town, NE 68010",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0110,Immaculate Conception Parish (Boys Town),Boys Town,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://www.boystown.org/village/Pages/dowd-chapel.aspx,"14100 Crawford Street, Boys Town, NE 68010 (general Boys Town address, not confirmed as the parish's own)",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0111,Scott Conference Center,Boys Town,NE,Douglas County,deep,yes,operating,event_venue,yes,https://scottcenter.com/weddings/,"6450 Pine Street, Omaha, NE 68106",500,700,,500,50,in_house_only,licensed_outside,3500,4000,4,29,3500,5000,13,5,2,Zola,6,wf_ca3430da-d71
 v0112,1316 Jones,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.venuesbyabrahamcatering.com/1316-jones,"1316 Jones St, Omaha, NE 68102",300,400,,,,in_house_only,venue_bar,0,3000,10,10,,,11,,,The Knot,3,wf_ca3430da-d71
 v0113,1415-The Meeting Space,Omaha,NE,Douglas County,deep,yes,operating,other,no,https://meetingspaceomaha.com,"1415 Harney Street, Omaha, NE 68102 (suite listed as 100, 200 and 300 on different pages)",,,,55,,outside_allowed,not_stated,,,,,,,1,,,,1,wf_ca3430da-d71
@@ -118,36 +118,36 @@ v0116,A Venue on the Ridge,Omaha,NE,Douglas County,deep,yes,operating,event_venu
 v0117,A View in Fontenelle Hills,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://aviewvenues.com/omaha-wedding-venues/a-view-fontenelle-hills/,"1102 Country Club Ct, Bellevue, NE 68005 (per WeddingWire listing)",,,,200,,approved_list,venue_bar,4995,4995,,,,,4,5,7,WeddingWire,5,wf_ca3430da-d71
 v0118,A View on State,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://aviewvenues.com/omaha-wedding-venues/a-view-state/,"13467 State St, Omaha, NE 68142",800,,,,,approved_list,venue_bar,900,6395,,,,,8,5,7,WeddingWire,4,wf_ca3430da-d71
 v0119,A View Venues,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://aviewvenues.com/,"13467 State St, Omaha, NE 68142 (A View on State; company has three venues, see v0117, v0118)",,,,,,approved_list,venue_bar,,,,,,,3,,,,4,wf_ca3430da-d71
-v0120,Access 66 Catering at Westside Community Conference Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0121,Adams Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0120,Access 66 Catering at Westside Community Conference Center,Omaha,NE,Douglas County,light,yes,operating,community_center_fairground_civic,unknown,,"3534 S 108th St, Omaha, NE 68144",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0121,Adams Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"3121 Bedford Avenue, Omaha",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0122,Aloft Omaha West,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://marriott.com/en-us/hotels/omaal-aloft-omaha-west/events,"215 South 181st Street, Omaha, NE 68022",225,,260,,,in_house_only,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
 v0123,Arbor Hall (The Arbor),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.thearboromaha.com/,"14040 Arbor St, Omaha, NE 68144",300,300,250,,,in_house_only,venue_bar,,,,,,,1,4.7,150,Google,4,wf_ca3430da-d71
 v0124,Arcade 33,Omaha,NE,Douglas County,deep,yes,operating,other,no,https://arcade33.com/,"3301 Leavenworth St, Omaha, NE 68105",,,,83,,outside_allowed,venue_bar,200,700,,,,,9,,,,5,wf_ca3430da-d71
 v0125,The Aspen Room (Venues by Abraham),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.venuesbyabrahamcatering.com/the-aspen-room,"9809 M St, Omaha, NE 68127",200,300,,250,,in_house_only,venue_bar,0,2000,23,62,,,30,4.8,4,The Knot,3,wf_ca3430da-d71
 v0126,Baela Rose,Omaha,NE,Douglas County,deep,yes,not_found,restaurant_bar,unknown,,"4919 Underwood Ave, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_ca3430da-d71
 v0127,Bärchen Beer Garden,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,unknown,https://barchenbeer.com/,"6209 Maple St, Omaha, NE 68104",150,,,250,,not_stated,venue_bar,,,,,,,1,,,,4,wf_ca3430da-d71
-v0128,Baxter Arena (UNO),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0128,Baxter Arena (UNO),Omaha,NE,Douglas County,light,yes,operating,college,no,https://www.unomaha.edu/athletics/arena/,"2425 S 67th St, Omaha, NE 68182",,,,7898,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0129,The Bel Air Banquet Room,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.belairbanquet.com/,"12100 W Center Rd, Suite 520, Omaha, NE 68144",200,,,200,50,outside_allowed,venue_bar,1500,3000,,,,,5,,,,4,wf_ca3430da-d71
-v0130,Bemis Center for Contemporary Arts,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0131,Benovia Winery,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0132,Benson Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0130,Bemis Center for Contemporary Arts,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://www.bemiscenter.org/,"724 South 12th Street, Omaha, NE 68102",,150,,,,outside_allowed,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0131,Benovia Winery (Omaha event listing),Omaha,NE,Douglas County,light,yes,not_found,brewery_winery_distillery,no,https://benoviawinery.com/,"1017 Howard St, Omaha, NE (Le Bouillon Restaurant, where Benovia held an Omaha tasting)",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
+v0132,Benson Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"7002 Military Avenue, Omaha (per search summary)",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0133,Benson Park Golf Course,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,https://www.golfpass.com/travel-advisor/courses/1021-benson-park-golf-course?page=2,"5333 N 72nd St, Omaha, NE 68134",,,,,,not_stated,not_stated,,,,,,,0,4.3,68,GolfPass,2,wf_ca3430da-d71
-v0134,Benson Theatre,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0135,Big Grove Brewery and Taproom (Omaha),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0134,Benson Theatre,Omaha,NE,Douglas County,light,yes,operating,other,unknown,,"6054 Maple Street, Omaha, NE 68104",,168,,,,outside_allowed,licensed_outside,,,,,,,0,,,,1,wf_8399b114-243
+v0135,"Big Grove Brewery and Taproom (Omaha), Union Room",Omaha,NE,Douglas County,light,yes,operating,brewery_winery_distillery,unknown,https://biggrove.com/pages/omaha-private-events,"Not stated on page; Edge District, Omaha",125,120,,,,in_house_only,venue_bar,,,,,,,2,,,,1,wf_8399b114-243
 v0136,Blue Sky Patio and Pickleball (Blue Sky Omaha),Omaha,NE,Douglas County,deep,yes,operating,other,no,https://www.blueskyomaha.com/,"10730 Pacific St, Omaha, NE",,,,100,,in_house_only,venue_bar,1000,3000,,,,,13,,,,5,wf_ca3430da-d71
-v0137,Blue Sushi Sake Grill (Old Market),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0137,Blue Sushi Sake Grill (Old Market),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://www.bluesushisakegrill.com/,"416 S 12th St, Omaha, NE (3rd floor, per Tripleseat page)",120,120,,,20,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
 v0138,BLUEBARN Theatre,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://bluebarn.org,"1106 S 10th St, Omaha, NE 68108",110,200,,,,outside_allowed,venue_bar,,,,,,,0,,,,4,wf_ca3430da-d71
-v0139,Bob & Willie's Wonderbowl (Blackstone),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0139,Bob & Willie's Wonderbowl (Blackstone),Omaha,NE,Douglas County,light,yes,closed,other,no,,"Blackstone District, Omaha, NE (street address not confirmed)",,,,150,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0140,Bob & Willie's Wonderbowl Regency,Omaha,NE,Douglas County,deep,yes,operating,other,no,https://www.blueskyomaha.com/book-a-lane,"10730 Pacific St, Ste 150, Omaha, NE",,,,75,,in_house_only,venue_bar,160,480,,,,,3,,,,4,wf_ca3430da-d71
 v0141,The Bohemian Gardens,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.thebohemiangardens.com/,"1424 S 13th St, Omaha, NE 68108",120,120,120,120,,approved_list,venue_bar,,,,,,,0,,,,4,wf_ca3430da-d71
 v0142,Brickway Brewery & Distillery,Omaha,NE,Douglas County,deep,yes,operating,brewery_winery_distillery,no,https://www.drinkbrickway.com/,"1116 Jackson St, Omaha, NE 68102",60,100,,150,,outside_allowed,venue_bar,100,250,,,,,2,,,,3,wf_ca3430da-d71
 v0143,Best Western Plus Midwest Inn,Omaha,NE,Douglas County,deep,yes,operating,hotel,unknown,https://www.bestwestern.com/en_US/book/hotels-in-omaha/best-western-plus-midwest-inn/propertyCode.28067.html,"4706 South 108th Street, Omaha, NE",,,,80,,not_stated,not_stated,,,,,,,0,,,,2,wf_ca3430da-d71
 v0144,Cafe Postale,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://www.cafepostaleomaha.com,"950 S 10th St, Omaha, NE",,,,150,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_ca3430da-d71
 v0145,Cambria Hotel Downtown Omaha,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.choicehotels.com/en-in/nebraska/omaha/cambria-hotels/ne176,"740 North 14th Street, Omaha, NE 68102",125,167,158,100,,in_house_only,venue_bar,250,500,,,,,3,,,,3,wf_ca3430da-d71
-v0146,Camelot Community Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0147,Cascio's Steakhouse & Event Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0146,Camelot Community Center,Omaha,NE,Douglas County,light,yes,not_found,community_center_fairground_civic,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0147,Cascio's Steakhouse & Event Center,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,yes,https://www.casciossteakhouse.com/,"1620 S 10th St, Omaha, NE 68108",,,,450,,in_house_only,venue_bar,1000,3000,,,,,2,,,,1,wf_8399b114-243
 v0148,Castle Barrett Reception Hall,Omaha,NE,Douglas County,deep,yes,operating,private_estate_rental,yes,,"4330 Leavenworth St, Omaha, NE 68105",150,80,,150,,outside_allowed,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
-v0149,"Chalco Hills Recreation Area (group shelter, Wehrspann Lake)",Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0149,"Chalco Hills Recreation Area (group shelter, Wehrspann Lake)",Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://papionrd.org/?p=315,"Chalco Hills Recreation Area, Papillion Creek NRD, Omaha, NE (street address not confirmed)",,,,100,,not_stated,not_stated,25,25,,,,,1,,,,0,wf_8399b114-243
 v0150,Champions Run,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.championsomaha.com,"13800 Eagle Run Drive, Omaha, NE 68164",380,,,400,,in_house_only,not_stated,,,,,,,1,,0,Zola,3,wf_ca3430da-d71
 v0151,Charlie's On the Lake,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://www.charliesonthelake.net/,"4150 South 144th Street, Omaha, NE 68137",,,,300,,in_house_only,not_stated,,,12.95,59.95,,,4,,,,4,wf_ca3430da-d71
 v0152,"CHI Health Center Omaha (Lexus Club, suites)",Omaha,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,no,https://chihealthcenteromaha.com,"455 N. 10th Street, Omaha, NE 68102",,,,33,,in_house_only,venue_bar,,,,,,,1,,,,2,wf_ca3430da-d71
@@ -157,35 +157,35 @@ v0155,Countryside Community Church (UCC),Omaha,NE,Douglas County,deep,yes,operat
 v0156,Courtyard by Marriott Omaha Aksarben Village,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omawt-courtyard-omaha-aksarben-village/,"Aksarben Village, Omaha, NE (street address not read)",64,,,,,approved_list,not_stated,,,10,18,,,4,,,,2,wf_ca3430da-d71
 v0157,Courtyard by Marriott Omaha Downtown/Old Market Area,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omacy-courtyard-omaha-downtown-old-market-area/,"Old Market area, Omaha, NE (street address not read)",40,50,75,,,in_house_only,not_stated,,,,,,,2,,,,1,wf_ca3430da-d71
 v0158,"Courtyard by Marriott Omaha La Vista (Windsor Ballroom, La Vista Conference Center)",Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omalv-courtyard-omaha-la-vista/,"La Vista, NE (street address not read)",2000,3200,3200,,,not_stated,not_stated,,,10,38,,,7,,,,1,wf_ca3430da-d71
-v0159,Craft Axe Throwing Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0159,Craft Axe Throwing Omaha,Omaha,NE,Douglas County,light,yes,operating,other,no,https://craftaxethrowing.com/us/ne/omaha,"2562 Leavenworth St, Suite 100, Omaha, NE 68105",,,,150,10,not_stated,venue_bar,,,25,65,,,1,,,,3,wf_8399b114-243
 v0160,"Creighton University (Mutual of Omaha Ballroom, Ahmanson Ballroom, St. John's Church, Jesuit Gardens, Skinner Mall)",Omaha,NE,Douglas County,deep,yes,operating,college,yes,https://www.creighton.edu/centralized-reservations,"2500 California Plaza, Omaha, NE 68178",400,,700,,,in_house_only,not_stated,,,,,,,1,,,,8,wf_ca3430da-d71
 v0161,Crescent Moon Ale House,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,unknown,https://www.beercornerusa.com/crescentmoon,"3578 Farnam St, Omaha, NE 68131",,,,,,not_stated,not_stated,0,0,,,,,1,,,,1,wf_ca3430da-d71
-v0162,Cristoforo Colombo Lodge (Sons and Daughters of Italy),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0162,Cristoforo Colombo Lodge (Sons and Daughters of Italy),Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,,,275,,,,,not_stated,licensed_outside,,,,,,,0,,,,1,wf_8399b114-243
 v0163,Danish Vennelyst Park (pavilion),Omaha,NE,Douglas County,deep,yes,operating,park_shelter_lodge,yes,https://wedding-spot.com/venue/13060/danish-vennelyst-park,"9100 N 31st St, Omaha, NE 68112",,,300,300,,approved_list,none,925,925,,,,,5,,,,1,wf_ca3430da-d71
-v0164,Dario's Brasserie,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0165,Dave & Buster's Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0164,Dario's Brasserie,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,,"4920 Underwood Ave, Omaha, NE 68132",,,,100,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0165,Dave & Buster's Omaha,Omaha,NE,Douglas County,light,yes,operating,other,no,https://www.daveandbusters.com/us/en/about/locations/omaha,"2502 South 133rd Plaza, Omaha, NE",,,,,,in_house_only,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
 v0166,DC Centre,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://dccentre.com/,"11830 Stonegate Dr, Omaha, NE 68164",600,600,600,1200,,in_house_only,venue_bar,895,2685,20,20,,,5,4.3,109,The Knot,2,wf_ca3430da-d71
 v0167,DC Centre Banquet Facility,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://dccentre.com/,"11830 Stonegate Dr, Omaha, NE 68164",1200,600,600,,50,in_house_only,venue_bar,,,,,,,2,4.3,109,The Knot,1,wf_ca3430da-d71
 v0168,The Diamond Room,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.diamondroomomaha.com/,"605 North 13th Street, Omaha, NE 68102",400,600,400,450,,approved_list,venue_bar,1750,2995,18,18,,,16,,,,9,wf_ca3430da-d71
 v0169,District Loft Benson,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,,"6121 Maple St, Omaha, NE 68104",180,,,180,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_ca3430da-d71
 v0170,DoubleTree by Hilton Hotel Omaha Downtown,Omaha,NE,Douglas County,deep,yes,operating,hotel,unknown,https://www.hilton.com/en/hotels/omah-dt-doubletree-omaha-downtown/,,,,,1000,,in_house_only,not_stated,,,38,81,,,3,,,,1,wf_ca3430da-d71
-v0171,DoubleTree Omaha Southwest,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0172,Downtown Omaha Brewery & Distillery (Giggster listing),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0171,DoubleTree by Hilton Omaha Southwest,Omaha,NE,Douglas County,light,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/omasodt-doubletree-omaha-southwest-nebraska/,,,200,,200,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0172,Downtown Omaha Brewery & Distillery (Giggster listing),Omaha,NE,Douglas County,light,yes,operating,brewery_winery_distillery,no,https://giggster.com/listing/downtown-omaha-distillery,"Not public; ""Exact location provided after booking.""",45,65,,60,,not_stated,not_stated,,,,,,,1,4.82,,Giggster,2,wf_8399b114-243
 v0173,The Dubliner Pub,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://dublinerpubomaha.com/event-space/,"1205 Harney St, Omaha, NE 68102",119,119,119,100,30,outside_allowed,venue_bar,200,250,,,,,5,5,1,Zola,3,wf_ca3430da-d71
-v0174,Eagles 154,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0175,Eclectic Artist's Loft & Studio (The Ostie),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0176,El Museo Latino,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0174,Eagles 154,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,,"6698 S 42nd St #6600, Omaha, NE 68107",,,,,,not_stated,not_stated,,,,,,,0,3.8,4,fraternalfinder,1,wf_8399b114-243
+v0175,Eclectic Artist's Loft & Studio (The Ostie),Omaha,NE,Douglas County,light,yes,operating,private_estate_rental,unknown,https://www.peerspace.com/pages/listings/67856a1b900991d10f1eee9f,,,,,50,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0176,El Museo Latino,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://elmuseolatino.org/,"4701 S 25th St, Omaha, NE 68107",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0177,Elegant Acres,Omaha,NE,Douglas County,deep,yes,not_found,barn_farm,yes,https://www.elegantacres.org,"W5300 Territorial Rd, Elkhorn, WI 53121",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
-v0178,Element Omaha Midtown Crossing,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0179,Elkhorn Common Ground,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0180,Elkhorn Esports Academy,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0178,Element by Marriott Omaha Midtown Crossing,Omaha,NE,Douglas County,light,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omael-element-omaha-midtown-crossing/events,"3253 Dodge St, Omaha, NE 68131",,,,16,,in_house_only,not_stated,,,20,22,,,2,,,,1,wf_8399b114-243
+v0179,Elkhorn Common Ground,Omaha,NE,Douglas County,light,yes,not_found,community_center_fairground_civic,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0180,Elkhorn Esports Academy,Omaha,NE,Douglas County,light,yes,operating,other,no,,"3404 N 190th Plaza, Elkhorn, NE 68022",,,,50,6,not_stated,not_stated,,,,,,,1,,,,0,wf_8399b114-243
 v0181,Elkhorn Shores,Omaha,NE,Douglas County,deep,yes,operating,park_shelter_lodge,yes,https://elkhornshores.odoo.com/events,"23301 W Maple Rd, Elkhorn, NE 68022",,,,300,,outside_allowed,not_stated,,,,,,,0,,,,4,wf_ca3430da-d71
-v0182,Elks Lodge (96th St),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0183,Elmwood Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0182,Elks Lodge (96th St),Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,https://www.elks.org/lodges/home.cfm?lodge=39,"6410 S 96th St, Omaha, NE 68127",,,,,,not_stated,venue_bar,,,,,,,0,4.7,62,fraternalfinder,2,wf_8399b114-243
+v0183,Elmwood Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"808 S 60th St, Omaha",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0184,Elmwood Park Golf Course,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,https://www.cvent.com/venues/omaha/golf-course/elmwood-park-golf-course/venue-0b9b73a3-e04d-4e47-9b1d-575724e58b13,"6232 Pacific Street, Omaha, NE 68106",120,200,,,,outside_allowed,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
 v0185,Embassy Suites by Hilton Omaha Downtown Old Market,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/omadtes-embassy-suites-omaha-downtown-old-market/,"555 S 10th St, Omaha, NE 68102",1000,1000,,1000,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_ca3430da-d71
 v0186,Empire Room,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://empireroomomaha.com,"200 South 31st Ave, Ste 4107, Omaha, NE (Midtown Crossing)",300,500,150,,,approved_list,venue_bar,6150,12500,,,3000,4000,13,,,,7,wf_ca3430da-d71
-v0187,Even Hotel Omaha Downtown,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0187,EVEN Hotel Omaha Downtown - Old Market,Omaha,NE,Douglas County,light,yes,operating,hotel,yes,https://www.ihg.com/evenhotels/hotels/jp/ja/omaha/omadt/hoteldetail/meetings-events,"2220 Farnam St, Omaha, NE 68102",190,,200,300,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0188,EVEN Hotel Omaha Downtown - Old Market,Omaha,NE,Douglas County,deep,yes,operating,hotel,unknown,https://www.ihg.com/evenhotels/hotels/us/en/omaha/omadt/hoteldetail/meetings-events,"2220 Farnam Street, Omaha, NE 68102",190,,,200,,in_house_only,not_stated,400,2000,,,,,2,,,,1,wf_ca3430da-d71
 v0189,Fairfield by Marriott Inn & Suites Omaha West,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omawf-fairfield-inn-and-suites-omaha-west/overview/,"17240 Wright St, Omaha, NE 68130",80,80,,85,,outside_allowed,not_stated,200,400,,,,,3,,,,2,wf_ca3430da-d71
 v0190,The Field Club of Omaha,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.fcomaha.com/,"3615 Woolworth Ave, Omaha, NE 68105",200,300,,300,,in_house_only,venue_bar,,,,,,,3,4.9,11,WeddingWire,5,wf_ca3430da-d71
@@ -199,26 +199,26 @@ v0197,First Unitarian Church of Omaha (duplicate of v0196),Omaha,NE,Douglas Coun
 v0198,Fleming's Prime Steakhouse & Wine Bar (Omaha),Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://www.flemingssteakhouse.com/locations/ne/omaha/private-dining,"140 Regency Parkway, Omaha, NE 68114",,,,60,,in_house_only,venue_bar,,,,,,,0,,,,3,wf_ca3430da-d71
 v0199,Florence City Hall (Florence Historical Foundation),Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,yes,https://www.theknot.com/marketplace/florence-city-hall-omaha-ne-2021226,"2864 State St, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
 v0200,FOE 38 Ballroom (Fraternal Order of Eagles Aerie 38),Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,yes,https://www.facebook.com/profile.php?id=100082580976390,"201 S 24th Street, Omaha, NE",,,,425,,outside_allowed,venue_bar,,,,,,,1,,,,1,wf_ca3430da-d71
-v0201,Fontenelle Forest: Neale Woods Nature Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0202,Fontenelle Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0203,Fort Street Church of Christ,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0201,Fontenelle Forest: Neale Woods Nature Center,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://fontenelleforest.org/venue/neale-woods/,"14323 Edith Marie Ave, Omaha, NE 68112",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0202,Fontenelle Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://parks.omaha.gov/shelter-reservations,"4407 Fontenelle Blvd, Omaha, NE 68104",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0203,Fort Street Church of Christ,Omaha,NE,Douglas County,light,yes,operating,church_chapel,yes,,"5922 Fort Street, Omaha, NE 68104",,,,,,not_stated,not_stated,,,,,,,0,5,1,WeddingWire,1,wf_8399b114-243
 v0204,Founders ONE | NINE,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://foundersomaha.com,"1915 Jackson St, Omaha, NE 68102",400,,300,,,in_house_only,venue_bar,1500,3400,28,28,5000,5000,13,5,2,Zola,6,wf_ca3430da-d71
 v0205,Four Oaks United Methodist Church,Omaha,NE,Douglas County,deep,yes,not_found,church_chapel,unknown,https://sites.google.com/view/four-oaks-umc/resources/facilities,"302 N Church Street, PO Box 177, Four Oaks, NC 27524 (the site's own address; not Omaha)",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_ca3430da-d71
-v0206,Fraternal Order of Eagles F.O.E. #38,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0206,Fraternal Order of Eagles F.O.E. #38,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,yes,https://eventective.com/omaha-ne/foe-38-765454.html,"201 S 24th Street, Omaha, NE 68102",,,,425,,outside_allowed,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
 v0207,Gather Omaha (Gather in Omaha),Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://gather-omaha.com/private-dining-party-rooms/,"1108 Howard St, Omaha, NE 68102",206,250,,,12,in_house_only,venue_bar,,,,,,,1,,,,1,wf_ca3430da-d71
 v0208,Gather Omaha (Gather in Omaha),Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://gather-omaha.com/private-dining-party-rooms/,"1108 Howard St, Omaha, NE 68102",206,250,,,12,in_house_only,venue_bar,,,,,,,1,,,,1,wf_ca3430da-d71
 v0209,General Crook House Museum (Douglas County Historical Society),Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,yes,https://douglascohistory.org/crook-house-museum/museum-rentals/,"Crook House Museum; the page gives the DCHS office address as 5730 N 30 St, Building #11B, Omaha, NE 68111 (museum street address not stated on pages read)",52,,,,,outside_allowed,byob,,,,,,,5,,,,2,wf_ca3430da-d71
 v0210,German American Society,Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,yes,https://germanamericansociety.org/rental-info,"3717 S 120th St, Omaha, NE 68144",,,,450,,in_house_only,venue_bar,,,,,,,0,,,,1,wf_ca3430da-d71
-v0211,Glenn Cunningham Lake,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0211,Glenn Cunningham Lake,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://corpslakes.erdc.dren.mil/visitors/projects.cfm?ID=G660020,"9901 JJ Pershing Dr, Omaha, NE 68112",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0212,Granite City Food & Brewery Omaha,Omaha,NE,Douglas County,deep,yes,closed,restaurant_bar,unknown,,"1001 N. 102nd Street, Omaha, NE 68114",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
-v0213,Graze Craze (Midtown Crossing),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0214,Great Plains Black History Museum,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0215,Hall 31,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0216,Hampton Inn & Suites Omaha-Downtown,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0213,Graze Craze (Midtown Crossing),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://midtowncrossing.com/private-dining-at-midtown-crossing,"Midtown Crossing, Omaha, NE (street address not verified)",,,,40,,in_house_only,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0214,Great Plains Black History Museum,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://gpblackhistorymuseum.org/,"2221 N. 24th Street, Omaha, NE 68110",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0215,Hall 31,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,http://www.hall31.com/,"3602 S. 31st St, Omaha, NE 68105",,,,,,not_stated,not_stated,,,,,,,0,5,66,Google,2,wf_8399b114-243
+v0216,Hampton Inn & Suites Omaha-Downtown,Omaha,NE,Douglas County,light,yes,operating,hotel,unknown,https://www.hilton.com/en/hotels/omahdhx-hampton-suites-omaha-downtown/,not verified,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0217,Hampton Inn Omaha West-Lakeside,Omaha,NE,Douglas County,deep,yes,operating,hotel,no,https://eventective.com/omaha-ne/hampton-inn-omaha-west-lakeside-448971.html,"17606 Arbor Plz, Omaha, NE",,,,110,,not_stated,not_stated,,,,,,,0,,,,2,wf_ca3430da-d71
-v0218,Hampton Inn Omaha-Midtown Aksarben,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0218,Hampton Inn Omaha-Midtown Aksarben,Omaha,NE,Douglas County,light,yes,operating,hotel,unknown,,not verified,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0219,Hampton Inn Omaha/West Dodge Road (Old Mill),Omaha,NE,Douglas County,deep,yes,operating,hotel,no,https://www.hilton.com/en/hotels/omawdhx-hampton-omaha-west-dodge-road-old-mill/,"11201 Davenport Street, Omaha, NE 68154",100,80,,60,,not_stated,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
-v0220,Hanscom Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0220,Hanscom Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://parks.omaha.gov/shelter-reservations,"3201 Woolworth Ave, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0221,Happy Hollow Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.happyhollowclub.com,"1701 S 105th Street, Omaha, NE 68124",400,500,,,,in_house_only,not_stated,,,,,,,0,,,,3,wf_ca3430da-d71
 v0222,Haven150,Omaha,NE,Douglas County,deep,yes,operating,private_estate_rental,yes,https://haven150.com,"12370 S 150th St, Omaha, NE",60,,,60,,outside_allowed,byob,,,,,,,9,,,,5,wf_ca3430da-d71
 v0223,The Valley Oak Room at Hidden Valley Golf Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.hiddenvalleygolfclub.com,"10501 Pine Lake Road, Lincoln, NE 68526",180,170,,150,50,outside_allowed,venue_bar,650,2700,,,,,4,5,2,WeddingWire,3,wf_ca3430da-d71
@@ -226,68 +226,68 @@ v0224,Hilton Garden Inn Omaha West,Omaha,NE,Douglas County,deep,yes,operating,ho
 v0225,Hilton Omaha,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/omacvhh-hilton-omaha/events,"1001 Cass St, Omaha, NE 68102",1000,1100,,800,,in_house_only,venue_bar,2800,5150,10,103,,,3,,,,1,wf_ca3430da-d71
 v0226,Hiro 88 Millard,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,no,https://www.hiro88.com,"17664 Welch Plz., Omaha, NE 68135",,,,,,in_house_only,not_stated,,,,,,,0,,,,3,wf_ca3430da-d71
 v0227,Holiday Inn Omaha Downtown - Waterpark (same property as v0230; 1420 Cuming St),Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.ihg.com/holidayinn/hotels/us/en/omaha/omafc/hoteldetail,"1420 Cuming St, Omaha, NE 68102",180,200,200,200,,outside_allowed,venue_bar,200,1000,,,,,1,,0,Zola,3,wf_ca3430da-d71
-v0228,Holiday Inn Express & Suites Cherry Hills Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0229,Holiday Inn Express & Suites Omaha Downtown Old Market,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0228,Holiday Inn Express & Suites Cherry Hills Omaha,Omaha,NE,Douglas County,light,yes,operating,hotel,unknown,https://www.ihg.com/holidayinnexpress/hotels/us/en/omaha/omabh/hoteldetail,"6939 North 102nd Circle, Omaha, NE",,,,45,,outside_allowed,not_stated,100,250,,,,,2,,,,2,wf_8399b114-243
+v0229,Holiday Inn Express & Suites Omaha Downtown - Old Market,Omaha,NE,Douglas County,light,yes,operating,hotel,unknown,https://www.ihg.com/holidayinnexpress/hotels/us/en/omaha/omaom/hoteldetail/events-facilities,"2431 Farnam St, Omaha, NE 68102",32,32,50,,,not_stated,not_stated,100,200,,,,,1,,,,1,wf_8399b114-243
 v0230,Holiday Inn Omaha Downtown-Airport (same property as v0227; 1420 Cuming St),Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.ihg.com/holidayinn/hotels/us/en/omaha/omafc/hoteldetail,"1420 Cuming St, Omaha, NE",180,200,200,200,,outside_allowed,venue_bar,150,2000,,,,,2,,,,3,wf_ca3430da-d71
 v0231,"Home2 Suites by Hilton Omaha West, NE",Omaha,NE,Douglas County,deep,yes,operating,hotel,unknown,https://www.hilton.com/en/hotels/omacsht-home2-suites-omaha-west-ne/,"17889 Chicago Street, Omaha, NE 68118",,32,30,32,,outside_allowed,byob,200,200,,,,,1,,,,2,wf_ca3430da-d71
-v0232,Hot Shops Art Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0232,Hot Shops Art Center,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,no,https://hotshopsartcenter.org,"1301 Nicholas Street, Omaha, NE 68102",100,100,,,,outside_allowed,not_stated,,,,,,,0,,,,3,wf_8399b114-243
 v0233,Hotel Deco Omaha (Tapestry Collection by Hilton),Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/,"1504 Harney Street, Omaha, NE 68102",120,232,150,130,,in_house_only,venue_bar,500,10000,,,,,9,,,,3,wf_ca3430da-d71
 v0234,"Hotel Deco Omaha, Tapestry Collection by Hilton",Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.omahahoteldeco.com/,"1504 Harney Street, Omaha, NE 68102",120,200,,200,,in_house_only,not_stated,0,0,,,,,3,,,,6,wf_ca3430da-d71
 v0235,Hotel Indigo Omaha Downtown,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.ihg.com/hotelindigo/hotels/us/en/omaha/omasd/hoteldetail/events-facilities,"1804 Dodge St, Omaha, NE 68102",100,150,,,25,outside_allowed,venue_bar,500,1000,,,,,4,5,5,Zola,1,wf_ca3430da-d71
-v0236,Hummel Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0237,IBEW Local 22 hall,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0238,ICC Rec Center bowling,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0236,Hummel Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"11808 John J. Pershing Drive, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0237,IBEW Local 22 hall,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,,"8946 L St, Omaha, NE 68127",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0238,ICC Rec Center (Bowlatorium and Party Room),Omaha,NE,Douglas County,light,yes,operating,other,unknown,https://latinmassomaha.org/?p=115,"2701 S. 25th St, Omaha, NE",,,,160,,not_stated,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
 v0239,The Palazzo (Il Palazzo),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://omahapalazzo.com/,"5110 N 132nd St, Omaha, NE 68164",400,,450,500,,in_house_only,venue_bar,900,3000,22.7,22.7,,,8,,,,3,wf_ca3430da-d71
 v0240,Indian Creek Golf Course (Indian Creek Experience),Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://indiancreekexperience.com/,"3825 N 202nd St, Elkhorn, NE",,,,240,20,in_house_only,venue_bar,,,,,,,2,,,,4,wf_ca3430da-d71
-v0241,Infusion Brewing Co. Benson,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0241,Infusion Brewing Co. Benson,Omaha,NE,Douglas County,light,yes,closed,brewery_winery_distillery,no,https://infusionbrewing.com,"6115 Maple St, Omaha, NE 68104",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
 v0242,It's An Event! Social Hall,Omaha,NE,Douglas County,deep,yes,operating,event_venue,unknown,,"8061 Blondo St, Omaha, NE 68134",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_ca3430da-d71
-v0243,JAMS Old Market,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0244,Jewish Community Center of Omaha (Staenberg Kooper Fellman Campus),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0243,JAMS Old Market,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://venues.tripleseat.com/venues/omaha/jams-old-market,"1101 Harney Street, Omaha, NE 68102",,,,,,not_stated,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
+v0244,Jewish Community Center of Omaha (Staenberg Kooper Fellman Campus),Omaha,NE,Douglas County,light,yes,operating,community_center_fairground_civic,yes,https://www.jccomaha.org,"333 South 132nd Street, Omaha, NE 68154",250,,310,,,outside_allowed,licensed_outside,,,,,,,0,,,,3,wf_8399b114-243
 v0245,Johnny Goodman Golf Course,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,https://www.golfpass.com/courses/1020-johnny-goodman-golf-course/,"6111 S 99th St, Omaha, NE 68127",,,,,,not_stated,not_stated,,,,,,,0,4.8,109,GolfPass,1,wf_ca3430da-d71
-v0246,Johnny's Cafe,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0246,Johnny's Cafe,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://johnnyscafe.com/,"4702 South 27th Street, Omaha, NE 68107",,,,200,,in_house_only,venue_bar,,,7.95,49.95,,,2,,,,3,wf_8399b114-243
 v0247,Joslyn Art Museum,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,yes,https://joslyn.org/visit/host-an-event/,"2200 Dodge St, Omaha, NE 68102",,,,300,,approved_list,not_stated,,,,,,,1,,,,4,wf_ca3430da-d71
 v0248,Joslyn Castle and Gardens,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,yes,https://joslyncastle.com/weddings-rentals,"3902 Davenport St, Omaha, NE 68131",,,65,125,,approved_list,licensed_outside,1400,1800,,,,,3,,,,3,wf_ca3430da-d71
-v0249,Junction Room,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0250,Kaneko,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0251,Kiewit Luminarium at Lewis and Clark Landing,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0249,The Junction Room at The Root - Builders,Omaha,NE,Douglas County,light,yes,operating,event_venue,no,https://www.peerspace.com/pages/listings/689abae5fd3071ac60b337cb,"1501 Mike Fahey Street, Suite 110, Omaha, NE 68102 (per search result summary of Peerspace/Gable listings; the Peerspace page itself gives only Jefferson Square)",,,64,,,not_stated,not_stated,,,,,,,1,,,,2,wf_8399b114-243
+v0250,KANEKO,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,,"1111 Jones St, Omaha, NE",,600,,,,outside_allowed,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0251,Kiewit Luminarium,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://kiewitluminarium.org/visit/host/,"Lewis and Clark Landing, Omaha, NE (street address not read)",,,,1000,25,approved_list,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0252,Kimpton Cottonwood Hotel,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://thecottonwoodhotel.com/meetings-and-events/weddings/,"302 South 36th Street, Omaha, NE",210,300,371,230,,in_house_only,venue_bar,,,125,165,,,5,,,,3,wf_ca3430da-d71
-v0253,King of Kings Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0254,Knights of Columbus (South Omaha),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0255,Knights of Columbus (Washington St),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0256,Knights of Columbus 10909,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0257,Kona Grill (Omaha),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0258,Kountze Memorial Lutheran Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0259,Lake Point Center (Elks Iroquois Lodge 92 area),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0253,King of Kings Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,,"11615 I Street, Omaha, NE 68137 (per search result summary)",,,,1000,,not_stated,not_stated,,,,,,,0,5,2,WeddingWire,1,wf_8399b114-243
+v0254,Knights of Columbus Council 3019 (South Omaha),Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,http://kofc3019.org/,"4323 Washington St, Omaha, NE 68107",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0255,Knights of Columbus Council 3019 (Washington St),Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,http://kofc3019.org/,"4323 Washington St, Omaha, NE 68107",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0256,Knights of Columbus 10909,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,http://www.kofc10909.org/,"15353 Pacific St, Omaha, NE 68154",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0257,Kona Grill (Omaha),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://konagrill.com,"Village Pointe, Omaha, NE (street address not read)",,,,,30,in_house_only,venue_bar,,,,,,,0,,,,0,wf_8399b114-243
+v0258,Kountze Memorial Lutheran Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://kmlchurch.org,"2650 Farnam St, Omaha, NE 68131",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0259,Lake Point Center (Family Housing Advisory Services),Omaha,NE,Douglas County,light,yes,operating,community_center_fairground_civic,no,https://fhasinc.org/about-us/lake-point-center.html,"2401 Lake Street, Omaha, NE 68111 (per search result summary)",,,,50,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0260,Lauritzen Gardens,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,yes,https://www.lauritzengardens.org/Rent,"100 Bancroft St, Omaha, NE 68108",275,400,320,320,,approved_list,venue_bar,300,15000,,,,,6,4.8,5,Zola,2,wf_ca3430da-d71
-v0261,Lazlo's Brewery & Grill (Omaha),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0261,Lazlo's Brewery & Grill (Omaha),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://lazlosbreweryandgrill.com/,"2425 S 192nd St, Omaha, NE",,,,45,,in_house_only,venue_bar,0,0,14.19,31.79,,,2,,,,1,wf_8399b114-243
 v0262,Le Bouillon,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://www.lebouillonomaha.com/,"1017 Howard St, Omaha, NE 68102",,,,170,,in_house_only,venue_bar,,,35,90,,,2,,,,4,wf_ca3430da-d71
 v0263,Leo Ballroom,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.leoballroom.com/,"2027 Dodge Street, Omaha, NE",350,500,,,,approved_list,venue_bar,5800,13000,,,,,10,5,3,WeddingWire,4,wf_ca3430da-d71
-v0264,Little Ricky's (Blackstone),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0264,Little Ricky's (Blackstone),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0265,Livestock Exchange Ballrooms,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.livestockexchangeballrooms.com/,"4920 S 30th St, Omaha, NE 68107",370,,,350,,in_house_only,venue_bar,,,,,,,8,,,,4,wf_ca3430da-d71
 v0266,Lo Sole Mio Ristorante Italiano,Omaha,NE,Douglas County,deep,yes,not_found,restaurant_bar,unknown,,"3001 S 32nd Ave, Omaha, NE 68105 (per WeddingWire listing)",,,,,,not_stated,not_stated,,,,,,,0,4.7,6,WeddingWire,1,wf_ca3430da-d71
-v0267,Local Beer Patio and Kitchen (Millard),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0268,Lord of Life Lutheran Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0269,Love's Jazz and Arts Center (now NOMA),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0267,"Local Beer, Patio and Kitchen (Millard)",Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,"4909 S 135th St, Omaha, NE 68137",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0268,Lord of Life Lutheran Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0269,"Love's Jazz & Arts Center (now North Omaha Music and Arts Center, NOMA)",Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,,"2510 N 24th St, Omaha, NE 68111",,,150,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0270,Lucile's Old Market,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.venuesbyabrahamcatering.com/luciles-old-market,"510 S 10th St, Omaha, NE 68102",80,140,,100,,in_house_only,venue_bar,1500,2500,10,10,,,20,,,,3,wf_ca3430da-d71
-v0271,Lucky Strike Elkhorn,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0271,Lucky Strike Elkhorn,Omaha,NE,Douglas County,light,yes,operating,other,no,https://www.luckystrikeent.com/location/lucky-strike-elkhorn/,"20902 Cumberland Dr, Elkhorn, NE 68022",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0272,Lyle's Pizzeria,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,no,https://www.lylespizzeria.com/,"5213 Leavenworth St, Omaha, NE 68106",,,,75,,in_house_only,venue_bar,,,,,3500,6500,7,,,,4,wf_ca3430da-d71
 v0273,"Mainelli Center, St. Robert Bellarmine Catholic Church",Omaha,NE,Douglas County,deep,yes,operating,church_chapel,no,https://www.stroberts.com,"11802 Pacific St, Omaha, NE 68154",,,,422,,outside_allowed,licensed_outside,750,1500,,,,,5,,,,3,wf_ca3430da-d71
 v0274,Meadows Community Center,Omaha,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,yes,https://wedding-spot.com/venue/7430/meadows-community-center,"13937 Meadow Ridge Rd, Omaha, NE 68138 (from batch; not confirmed by pages read)",,,135,135,,approved_list,byob,,,,,,,4,,,,1,wf_ca3430da-d71
-v0275,Memorial Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0275,Memorial Park (Omaha),Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"6005 Underwood Ave, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0276,Metoyer's Event Center,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.facebook.com/Metoyers-Event-Center-2363491753930477/,"2525 N 37th St, Omaha, NE",,,,400,25,not_stated,not_stated,600,1000,,,,,4,,,,2,wf_ca3430da-d71
-v0277,"Metropolitan Community College Fort Omaha campus (other spaces, amphitheater)",Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0278,"Metropolitan Community College Institute for the Culinary Arts, Swanson Conference Center",Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0277,"Metropolitan Community College Fort Omaha campus (Amphitheater, Parade Ground, other spaces)",Omaha,NE,Douglas County,light,yes,operating,college,unknown,https://mccneb.edu/Community-Business/Centralized-Scheduling-and-Events/Pricing,"Fort Omaha campus, Omaha, NE",,,,500,,not_stated,not_stated,200,1000,,,,,5,,,,2,wf_8399b114-243
+v0278,"Metropolitan Community College Institute for the Culinary Arts, Swanson Conference Center",Omaha,NE,Douglas County,light,yes,operating,college,unknown,https://mccneb.edu/Community-Business/Facilities-Reservations/Meeting-Locations,"Building 22, Fort Omaha campus, Omaha, NE",280,,400,,,in_house_only,not_stated,100,1800,,,,,3,,,,2,wf_8399b114-243
 v0279,"Bennington home rental (VRBO p869384vb, name not captured)",Omaha,NE,Douglas County,deep,yes,operating,private_estate_rental,no,https://www.vrbo.com/en-gb/p869384vb,"Bennington, NE (no street address shown)",,,,20,,not_stated,not_stated,,,,,,,2,9.8,71,VRBO,1,wf_ca3430da-d71
 v0280,Millard Plaza Ballroom & Catering Service,Omaha,NE,Douglas County,deep,yes,operating,event_venue,unknown,http://millardplazaballroomcateringservice.localsearch.com,"5339 S 139th Plz, Omaha, NE 68137",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_ca3430da-d71
 v0281,Millard Social Hall & Eddie's Catering,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.eddiescatering.com/,"10508 S 144th St, Omaha, NE 68138",,,,400,,in_house_only,not_stated,550,2500,8,16,,,2,,,,4,wf_ca3430da-d71
 v0282,Miracle Hill Golf & Tennis Center (Legacy Room),Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,,"1401 North 120th Street, Omaha, NE 68154",,120,,140,,not_stated,not_stated,150,250,,,,,1,,,,1,wf_ca3430da-d71
-v0283,Mormon Trail Center at Historic Winter Quarters,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0284,Mount Michael Abbey and parish,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0285,Net Par,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0286,Nosh Restaurant and Wine Lounge,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0283,Mormon Trail Center at Historic Winter Quarters,Omaha,NE,Douglas County,light,yes,operating,museum_garden_zoo_historic,unknown,https://churchofjesuschrist.org/learn/locations/mormon-trail-center-at-winter-quarters,"3215 State Street, Omaha, NE 68112",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0284,Mount Michael Abbey and parish,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://www.mountmichael.org,"22520 Mount Michael Rd, Elkhorn, NE 68022",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0285,Net Par,Omaha,NE,Douglas County,light,yes,not_found,other,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0286,Nosh Restaurant and Wine Lounge,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://eventective.com/omaha-ne/nosh-restaurant-and-wine-lounge-775387.html,"1006 Dodge St., Omaha, NE 68102",,,,100,,in_house_only,not_stated,,,24,49,,,2,,,,1,wf_8399b114-243
 v0287,Oak Hills Country Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.oakhillscountryclub.org/,"12325 Golfing Green Drive, Omaha, NE 68137",245,300,,245,,in_house_only,venue_bar,100,1000,7,51,,,4,,,,5,wf_ca3430da-d71
-v0288,Old Market Spaghetti Works,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0289,Olive Crest United Methodist Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0288,Old Market Spaghetti Works,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,,,,,100,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0289,Olive Crest United Methodist Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,,"7180 N 60th St, Omaha",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0290,Omaha Children's Museum,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,no,https://ocm.org/,"500 S 20th St, Omaha, NE",400,860,500,1800,,outside_allowed,not_stated,800,2000,,,,,2,,,,4,wf_ca3430da-d71
 v0291,Omaha Community Playhouse,Omaha,NE,Douglas County,deep,yes,operating,other,unknown,https://www.omahaplayhouse.com,"6915 Cass St., Omaha, NE 68132",,,,500,,in_house_only,venue_bar,750,2500,,,,,3,,,,5,wf_ca3430da-d71
 v0292,Omaha Country Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,,"6900 Country Club Rd., Omaha, NE 68152",,300,,499,,not_stated,not_stated,,,,,,,0,,,,2,wf_ca3430da-d71
@@ -302,66 +302,66 @@ v0300,Omaha Police Officers Association Hall (Cryer and Buffalo Halls),Omaha,NE,
 v0301,Omaha Police Union Hall (Buffalo Hall and Cryer Hall),Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,unknown,,"13445 Cryer Avenue, Omaha, NE 68144",300,,,,,outside_allowed,byob,,,,,,,0,,,,1,wf_ca3430da-d71
 v0302,Omaha Press Club,Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,yes,https://www.omahapressclub.com/,"1620 Dodge St, Suite 2200, Omaha, NE 68102",225,275,,250,180,in_house_only,venue_bar,300,1500,16,35,,,11,,,,3,wf_ca3430da-d71
 v0303,Omaha Scottish Rite Masonic Center,Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,yes,https://www.scottishriteomaha.org/wedding-venue-omaha,"202 South 20th Street, Omaha, NE 68102",,,400,300,,outside_allowed,not_stated,,,,,,,0,,,,3,wf_ca3430da-d71
-v0304,Omaha Sports and Games Company,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0304,Omaha Sports and Games Company,Omaha,NE,Douglas County,light,yes,operating,other,no,https://sites.google.com/view/party-venues-in-omaha-ne/home,"725 N Skyline Dr, Elkhorn, NE 68022",,,,200,,outside_allowed,byob,,,,,,,0,,,,1,wf_8399b114-243
 v0305,Omaha Wedding Chapel,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,,"4501 South 96th Street, Omaha, NE 68127",,,,75,,outside_allowed,none,100,600,,,,,6,,,,1,wf_ca3430da-d71
 v0306,Omaha's Henry Doorly Zoo and Aquarium,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,no,https://www.omahazoo.com/private-events,"3701 S 10th St, Omaha, NE 68107",,,,,,in_house_only,venue_bar,1250,5000,23,30.5,500,500,14,,,,2,wf_ca3430da-d71
 v0307,Pacific Springs Golf Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,https://www.pacificsprings.com/,"16810 Harney St, Omaha, NE",,,,75,,in_house_only,venue_bar,650,1300,12.99,25.99,,,2,,,,4,wf_aa0e33fe-3ce
-v0308,Papio NRD Chalco Hills Recreation Area (group shelter and meeting rooms),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0308,Papio NRD Chalco Hills Recreation Area (group shelter and meeting rooms),Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://www.papionrd.org,,,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0309,The Paxton Ballroom (Venues by Abraham Catering),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.venuesbyabrahamcatering.com/the-paxton-ballroom,"1403 Farnam St, Omaha, NE (from search results, not on the venue page)",200,300,,,,in_house_only,not_stated,900,2500,,,,,1,4.6,12,WeddingWire,3,wf_aa0e33fe-3ce
-v0310,Peace Presbyterian Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0311,Pitch Pizzeria Dundee,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0312,Radial Arts Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0310,Peace Presbyterian Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,,"333 S 204th St, Elkhorn, NE 68022",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0311,Pitch Pizzeria Dundee,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://www.pitchpizzeria.com,"5021 Underwood Ave, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0312,Radial Arts Center,Omaha,NE,Douglas County,light,yes,operating,other,no,https://radialartscenter.squarespace.com,"5915 Maple Street, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0313,Regency Lodge,Omaha,NE,Douglas County,deep,yes,operating,hotel,unknown,https://www.hotelplanner.com/Hotels/19303/Reservations-Regency-Lodge-Omaha-909-South-107th-Ave-68114,"909 S 107th Ave, Omaha, NE 68114",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0314,Regus Aksarben Village (meeting rooms),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0314,Regus Aksarben Village,Omaha,NE,Douglas County,light,yes,no_private_events,other,no,https://www.regus.com/en-us/united-states/nebraska/omaha/aksarben-village-4-3749,"2111 S 67th St, Suite 300, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0315,The Relevant Center,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://therelevantcenter.com/,"21220 Elkhorn Drive, Elkhorn, NE 68022",500,,800,,,approved_list,not_stated,1150,3000,,,,,3,,,,3,wf_aa0e33fe-3ce
 v0316,Residence Inn by Marriott Omaha Downtown/Old Market Area,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/omart-residence-inn-omaha-downtown-old-market-area/events,"106 South 15th Street, Omaha, NE 68102",48,48,50,,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0317,Riverfront house in Elkhorn (Airbnb),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0318,Rose Theater,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0317,"Riverfront house near Elkhorn (Airbnb, Waterloo NE listing)",Omaha,NE,Douglas County,light,yes,operating,private_estate_rental,no,https://www.airbnb.com/valley-ne/stays,"Not given (listing says a couple of miles outside Elkhorn, directly on the Elkhorn River, Waterloo NE)",,,,,,not_stated,not_stated,,,,,,,0,4.88,102,Airbnb,1,wf_8399b114-243
+v0318,The Rose Theater,Omaha,NE,Douglas County,light,yes,operating,other,unknown,https://rosetheater.org,"2001 Farnam St, Omaha, NE 68102",,900,,900,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0319,St. Wenceslaus Catholic Church,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://stwenceslaus.org,"15353 Pacific St, Omaha, NE 68154",,,1400,,,not_stated,none,800,1000,,,,,5,,,,3,wf_aa0e33fe-3ce
-v0320,Santa Lucia Hall (Little Italy),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0320,Santa Lucia Hall (Santa Lucia Festival Committee),Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,no,https://www.santaluciafestival.com/the-hall,"725 Pierce Street, Omaha, NE 68108",,,,77,,outside_allowed,not_stated,500,500,,,,,2,,,,2,wf_8399b114-243
 v0321,Saro Event Lounge,Omaha,NE,Douglas County,deep,yes,operating,brewery_winery_distillery,unknown,https://www.sarocider.com/event-lounge,"1012 S 10th St, Omaha, NE 68108",50,,,100,,outside_allowed,venue_bar,925,1150,,,,,10,,,,3,wf_aa0e33fe-3ce
-v0322,Scandinavian American Society,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0323,Scorz Sports Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0322,Scandinavian American Society,Omaha,NE,Douglas County,light,yes,not_found,hall_fraternal,unknown,,"7575 Crown Point Ave, Omaha, NE 68134 (from batch listing, unverified)",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0323,Scorz Sports Center,Omaha,NE,Douglas County,light,yes,operating,other,no,https://eventective.com/omaha-ne/scorz-sports-center-168571.html,"7602 Main St, Omaha, NE",,,,100,,not_stated,venue_bar,100,100,,,,,1,,,,1,wf_8399b114-243
 v0324,Scott Conference Center,Omaha,NE,Douglas County,deep,yes,operating,college,yes,https://scottcenter.com/weddings,"6450 Pine St, Omaha, NE 68106",500,700,,500,50,in_house_only,licensed_outside,3500,4000,29,29,3500,5000,11,5,2,Zola,5,wf_aa0e33fe-3ce
-v0325,Scriptown Brewing Company (Kaufmann Room),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0325,Scriptown Brewing Company (Kaufmann Room),Omaha,NE,Douglas County,light,yes,operating,brewery_winery_distillery,unknown,https://thevendry.com/venue/238845/scriptown-brewing-company-omaha-ne/space/127754,"3922 Farnam Street, Omaha, NE 68131",,70,,,,outside_allowed,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0326,Shadow Ridge Country Club,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,,"1501 South 188 Plaza, Omaha, NE 68130",,340,,,,in_house_only,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
 v0327,Sheelytown Market,Omaha,NE,Douglas County,deep,yes,operating,event_venue,no,https://www.peerspace.com/pages/listings/6ada2fdc5fef278c83e8bd33,"Dahlman area (Little Italy), Omaha, NE; street address not given",20,,,40,,outside_allowed,byob,,,,,,,2,,,,1,wf_aa0e33fe-3ce
 v0328,Simply Ballroom,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,,"2679 Farnam Street, Omaha, NE 68131",300,400,,,,outside_allowed,licensed_outside,650,2000,,,,,3,,,,2,wf_aa0e33fe-3ce
 v0329,Site-1 Brewing,Omaha,NE,Douglas County,deep,yes,operating,brewery_winery_distillery,yes,https://www.site1brewing.com/,"2566 Farnam St, Omaha, NE 68131",150,150,,,,in_house_only,venue_bar,2000,8000,350,350,,,5,5,2,Zola,3,wf_aa0e33fe-3ce
 v0330,Slowdown,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://theslowdown.com/,"729 North 14th Street, Omaha, NE 68102",,,,350,100,outside_allowed,venue_bar,6000,6000,,,,,3,,,,3,wf_aa0e33fe-3ce
-v0331,Smokin' Oak Wood-Fired Pizza & Taproom,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0332,South Omaha Eagles Club,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0331,Smokin' Oak Wood-Fired Pizza & Taproom (Midtown Crossing),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://midtowncrossing.com/private-dining-at-midtown-crossing,"Midtown Crossing, Omaha, NE (street address not stated on page)",100,,,,,in_house_only,venue_bar,,,,,,,1,,,,1,wf_8399b114-243
+v0332,South Omaha Eagles Club,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,,"6607 Sunshine Dr, Omaha, NE 68107",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0333,Sozo Coffeehouse,Omaha,NE,Douglas County,deep,yes,operating,other,yes,https://www.sozocoffeehouse.com/,"1314 Jones St, Omaha, NE 68102",130,250,,,,outside_allowed,none,,,,,,,11,,0,Zola,5,wf_aa0e33fe-3ce
 v0334,Spare Time Entertainment Omaha,Omaha,NE,Douglas County,deep,yes,operating,other,unknown,https://www.sparetimeentertainment.com/omaha/,"17202 Lakeside Hills Plaza, Omaha, NE 68130",,,,1200,,in_house_only,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
 v0335,Spare Time Omaha (Lakeside Hills Plaza),Omaha,NE,Douglas County,deep,yes,operating,other,unknown,https://www.sparetimeentertainment.com/omaha/events/,"17202 Lakeside Hills Plaza, Omaha, NE 68130",,,,1200,,in_house_only,venue_bar,,,3,46,,,8,,,,3,wf_aa0e33fe-3ce
-v0336,Spencer's for Steaks and Chops,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0336,Spencer's for Steaks and Chops,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://eventective.com/omaha-ne/spencer-s-for-steaks-and-chops-660541.html,"102 S. 10th Street, Omaha, NE",,,,50,,in_house_only,not_stated,,,55,85,,,2,,,,1,wf_8399b114-243
 v0337,St. Cecilia Cathedral,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,unknown,https://stceciliacathedral.org/,"701 N 40th St, Omaha, NE 68131",,,,,,not_stated,not_stated,,,,,,,0,,,,4,wf_aa0e33fe-3ce
 v0338,St. Frances Cabrini Catholic Church,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://stcabriniomaha.org,"1248 S 10th St, Omaha, NE",,,,,,not_stated,none,,,,,,,4,,,,2,wf_aa0e33fe-3ce
-v0339,St. John the Baptist Greek Orthodox Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0340,St. John Vianney Catholic Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0339,St. John the Baptist Greek Orthodox Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://stjohnsgreekorthodox.org,"602 Park Avenue, Omaha, NE 68105",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0340,St. John Vianney Catholic Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://sjvomaha.org,"5801 Oak Hills Drive, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,1,,,,1,wf_8399b114-243
 v0341,St. John Vianney Social Hall,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://sjvomaha.org/rental/,,,,,320,,outside_allowed,byob,2500,2500,,,,,4,,,,4,wf_aa0e33fe-3ce
 v0342,St. Margaret Mary Catholic Church,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://www.smmomaha.org,"6116 Dodge St, Omaha, NE 68132",,,,,,not_stated,not_stated,,,,,,,4,,,,2,wf_aa0e33fe-3ce
 v0343,St. Mary's Parish Center (Holy Spirit Family),Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://holyspiritfamily.org/st-mary-church/smo-hall-rental,,,,,,,outside_allowed,not_stated,50,250,,,,,9,,,,2,wf_aa0e33fe-3ce
 v0344,St. Mary's Parish Center (SMO Hall),Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://holyspiritfamily.org/st-mary-church/smo-hall-rental,,,,,,,outside_allowed,not_stated,50,150,,,,,6,,,,1,wf_aa0e33fe-3ce
 v0345,St. Patrick Catholic Church (Elkhorn),Omaha,NE,Douglas County,deep,yes,operating,church_chapel,yes,https://stpatselkhorn.org,"18602 W Maple Rd, Elkhorn, NE 68022",,,,594,,approved_list,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
-v0346,St. Patrick Parish,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0347,St. Vincent de Paul Catholic Church,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0348,Standing Bear Lake Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0346,"St. Patrick Parish, Omaha",Omaha,NE,Douglas County,light,yes,not_found,church_chapel,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0347,St. Vincent de Paul Catholic Church,Omaha,NE,Douglas County,light,yes,operating,church_chapel,unknown,https://www.svdpomaha.org/,"14330 Eagle Run Drive, Omaha, NE 68164",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0348,Standing Bear Lake Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://visitnebraska.com/omaha/standing-bear-lake,"6404 N. 132nd St, Omaha, NE 68164",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0349,Starlight Chateau,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://starlightchateau.com/,"1310 N 29th St, Omaha, NE 68131",,,,200,,outside_allowed,licensed_outside,,,,,,,2,,,,4,wf_aa0e33fe-3ce
-v0350,Steelhouse Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0351,Stinson Park (Aksarben Village),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0352,Stokes Old Market,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0353,Stokes West Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0350,Steelhouse Omaha,Omaha,NE,Douglas County,light,yes,operating,other,unknown,https://steelhouseomaha.com,"1100 Dodge St, Omaha, NE 68102",,,,,,in_house_only,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0351,Stinson Park (Aksarben Village),Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://aksarbenvillage.com/stinson,"2285 S. 67th Street, Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0352,Stokes Grill & Bar Old Market,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://stokesrestaurant.com/,"1122 Howard St, Omaha, NE 68102",130,,,,16,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0353,Stokes Grill & Bar West Omaha,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,https://stokesrestaurant.com/,"13615 California St, Omaha, NE 68154",,,,200,,in_house_only,venue_bar,,,14.95,44.95,,,1,,,,2,wf_8399b114-243
 v0354,Stone Creek Golf Course,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,unknown,,"6220 N 160th Ave, Omaha, NE 68116",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0355,Sullivan's Steakhouse Omaha,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0355,Sullivan's Steakhouse Omaha,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,yes,https://www.sullivanssteakhouse.com/omaha-private-dining,"222 S 15th Street, Suite 152 S., Omaha, NE 68102",140,220,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0356,Sundee Event Venue,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://sundeeeventvenue.com/,"6007 Maple Street, Omaha, NE 68104",75,75,75,100,,outside_allowed,byob,125,1200,,,,,4,,,,1,wf_aa0e33fe-3ce
-v0357,Tangier Shrine Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0358,Taxi's Grille and Bar,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0357,Tangier Shrine Center,Omaha,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,https://tangiershrine.wildapricot.org/page-18158,,,,,,,not_stated,not_stated,,,,,,,1,,,,1,wf_8399b114-243
+v0358,"Taxi's Grille and Bar (private room: The Neon Room, The Neon Goose)",Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://www.taxisrestaurant.com/,"1822 N 120th St, Omaha, NE 68154",35,,,35,,in_house_only,venue_bar,0,0,12,38,,,2,,,,2,wf_8399b114-243
 v0359,Charles Schwab Field Omaha (formerly TD Ameritrade Park),Omaha,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,yes,https://charlesschwabfieldomaha.com/,"1200 Mike Fahey St., Omaha, NE 68102",,,,,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_aa0e33fe-3ce
 v0360,Temple Israel,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,unknown,https://www.templeisraelomaha.com,"13111 Sterling Ridge Dr, Omaha, NE 68144",,,885,,,not_stated,not_stated,700,1300,,,,,1,,,,0,wf_aa0e33fe-3ce
 v0361,Tenaska Center for Arts Engagement (Omaha Performing Arts),Omaha,NE,Douglas County,deep,yes,operating,other,yes,https://o-pa.org/visit-our-venues/event-rentals/,"12th & Douglas Street, Omaha, NE 68102",500,,,,,in_house_only,venue_bar,,,,,350,350,3,,,,3,wf_aa0e33fe-3ce
 v0362,The Admiral (former Sokol Auditorium) and Sokol Underground,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://admiralomaha.com/,"2234 South 13th Street, Omaha, NE 68108",,,,1500,,in_house_only,venue_bar,5000,5000,,,,,1,,0,WeddingWire,4,wf_aa0e33fe-3ce
-v0363,The Blackstone Meatball,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0363,The Blackstone Meatball,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,"3910 Harney St, Omaha, NE",,,,110,30,in_house_only,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0364,The Clover Leaf House,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://cloverleafhouse.com/,"1412 Howard Street, Omaha, NE",,,,80,9,outside_allowed,venue_bar,600,600,,,,,3,,,,4,wf_aa0e33fe-3ce
 v0365,The Downtown Omaha Oasis,Omaha,NE,Douglas County,deep,yes,operating,private_estate_rental,unknown,https://www.thedowntownomahaoasis.com/,"1402 Leavenworth Street, Omaha, NE",150,,,250,,not_stated,not_stated,,,,,,,0,4.5,37,Google (as shown on Expopass),6,wf_aa0e33fe-3ce
 v0366,The Durham Museum,Omaha,NE,Douglas County,deep,yes,operating,museum_garden_zoo_historic,yes,https://durhammuseum.org/rentals/,"801 S 10th St, Omaha, NE 68108",350,600,200,1400,,not_stated,not_stated,2500,4700,,,,,10,,,,4,wf_aa0e33fe-3ce
@@ -371,10 +371,10 @@ v0369,The Field Club of Omaha,Omaha,NE,Douglas County,deep,yes,operating,country
 v0370,The Gallery at The Capitol District,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.thegalleryomaha.com/,"1050 Capitol Ave, Omaha, NE 68102",180,400,,,,in_house_only,venue_bar,4000,5000,50,50,4000,4000,7,,0,Zola,4,wf_aa0e33fe-3ce
 v0371,The Garden Room,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.gardenroomomaha.com,"1502 Cuming Street, Omaha, NE 68102",220,350,150,,,approved_list,venue_bar,,,,,3000,4000,6,,,,4,wf_aa0e33fe-3ce
 v0372,The Hitch,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,,"7013 Dodge Street, Omaha, NE 68132",150,250,,,,outside_allowed,not_stated,1200,2500,,,,,2,,,,2,wf_aa0e33fe-3ce
-v0373,The Jewell,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0373,Jewell on Capitol (The Jewell),Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,"1030 Capitol Ave, Omaha, NE 68102",,125,,,,in_house_only,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
 v0374,The Living Room (at the Mastercraft Building),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://livingroomomaha.com/,"1111 North 13th Street, Omaha, Nebraska 68102",225,,450,,,none_provided,byob,900,5000,,,,,3,,,,4,wf_aa0e33fe-3ce
 v0375,Magnolia Hotel Omaha,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://magnoliahotels.com/omaha,"1615 Howard Street, Omaha, NE 68102",300,,300,300,,in_house_only,venue_bar,1000,3000,,,,,2,,0,Zola,5,wf_aa0e33fe-3ce
-v0376,The MARK (bowling/entertainment),Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0376,The MARK (now Lucky Strike Elkhorn),Omaha,NE,Douglas County,light,yes,operating,other,no,https://www.luckystrikeent.com/location/lucky-strike-elkhorn,"20902 Cumberland Dr, Elkhorn, NE 68022",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0377,The Matt Omaha (Mattress Factory restaurant and party rooms),Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,no,https://themattomaha.com/,"501 N. 13th St., Omaha, NE 68102",60,70,,150,,in_house_only,venue_bar,,,,,,,2,,,,3,wf_aa0e33fe-3ce
 v0378,The Old Mattress Factory (now The Matt Omaha),Omaha,NE,Douglas County,deep,yes,operating,restaurant_bar,no,https://themattomaha.com/,"501 N. 13th St., Omaha, NE 68102",60,70,,150,,in_house_only,venue_bar,,,,,,,1,,,,3,wf_aa0e33fe-3ce
 v0379,The Omar,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://theomarbuilding.com/,"4383 Nicholas St. Ste. 200, Omaha, NE 68131",350,450,,,,approved_list,not_stated,,,,,,,2,,0,Zola,5,wf_aa0e33fe-3ce
@@ -390,17 +390,17 @@ v0388,The Scene Event Space,Omaha,NE,Douglas County,deep,yes,operating,event_ven
 v0389,Thompson Alumni Center at UNO (The Thompson Center),Omaha,NE,Douglas County,deep,yes,operating,college,yes,https://www.unomaha.edu/thompson-center/weddings-and-events/weddings.php,"6705 Dodge Street, Omaha, NE 68182",480,,250,,,in_house_only,venue_bar,1000,3950,,,,,9,,,,2,wf_aa0e33fe-3ce
 v0390,"The Venue (Seventy Five North, Highlander)",Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.seventyfivenorth.org/highlander/the-venue/,"2120 N 30th St, Omaha, NE 68111",150,,,225,,outside_allowed,not_stated,500,500,,,,,2,,0,Zola,4,wf_aa0e33fe-3ce
 v0391,The Venue at Highlander,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,,"2120 N. 30th Street, Omaha, NE 68111",,,,184,,not_stated,not_stated,1500,1500,,,,,1,,0,WeddingWire,1,wf_aa0e33fe-3ce
-v0392,The Verdict Bar & Grill,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0392,The Verdict Bar & Grill,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://www.theverdictomaha.com/,"1901 Harney St, Omaha, NE",,,,189,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
 v0393,The Vintage Ballroom,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.vintageballroom.com/,"614 S 11th St, Omaha, NE 68102",180,,,200,,outside_allowed,byob,2000,2700,,,,,4,5,42,WeddingWire,4,wf_aa0e33fe-3ce
-v0394,The Waiting Room Lounge,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0394,The Waiting Room Lounge,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://waitingroomlounge.com/,"6212 Maple St, Omaha, NE 68104",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0395,The Woolworth Event Center,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://woolworthevents.com/,"1120 Howard St, Omaha, NE 68102",250,250,150,250,,in_house_only,venue_bar,3900,3900,,,,,4,5,2,Zola,3,wf_aa0e33fe-3ce
 v0396,Tiburon Golf Club & Banquet Facility,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://tiburonweddings.com/,"10302 S 168th St, Omaha, NE 68136",400,,300,425,,in_house_only,venue_bar,1175,2125,11.95,50,6500,9500,19,,0,Zola,4,wf_aa0e33fe-3ce
 v0397,Tiburon Golf Club & Banquet Facility,Omaha,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://tiburonweddings.com/,"10302 S 168th St, Omaha, NE 68136",400,,300,425,,in_house_only,venue_bar,1175,2125,23.75,41.95,6500,9500,6,,0,Zola,3,wf_aa0e33fe-3ce
-v0398,Timber Woodfire Bistro,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0398,Timber Woodfire Bistro,Omaha,NE,Douglas County,light,yes,operating,restaurant_bar,unknown,,"8702 Pacific St, Omaha, NE 68114",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0399,Omaha Design Center (formerly Tip Top Ballroom),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://www.omahadesigncenter.com/,"1502 Cuming St, Omaha, NE 68102",550,1000,,,,approved_list,venue_bar,,,,,3000,4000,6,,,,6,wf_aa0e33fe-3ce
 v0400,Trinity Episcopal Cathedral,Omaha,NE,Douglas County,deep,yes,operating,church_chapel,unknown,https://www.trinityepiscopal.org,"113 N 18th St, Omaha, NE 68102",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_aa0e33fe-3ce
-v0401,Turner Park at Midtown Crossing,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0402,UNMC Events Center,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0401,Turner Park at Midtown Crossing,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,no,https://midtowncrossing.com/turner-park,"3110 Farnam St, Omaha, NE 68131",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0402,UNMC Events Center,Omaha,NE,Douglas County,light,yes,operating,college,yes,https://www.unmc.edu/eventscenter/,"619 South 42nd Street, Omaha, NE 68198",300,400,500,500,,outside_allowed,licensed_outside,500,2300,,,,,3,,,,3,wf_8399b114-243
 v0403,UNO Milo Bail Student Center,Omaha,NE,Douglas County,deep,yes,operating,college,yes,https://www.unomaha.edu/milo-bail-student-center/,"6001 Dodge St, Omaha, NE 68182",400,,580,,,in_house_only,not_stated,,,,,,,7,,,,0,wf_aa0e33fe-3ce
 v0404,Upstream Brewing Company (Old Market),Omaha,NE,Douglas County,deep,yes,operating,brewery_winery_distillery,unknown,https://upstreambrewing.com,"514 South 11th Street, Omaha, NE 68102",85,114,,,,in_house_only,venue_bar,0,0,,,,,2,,,,3,wf_aa0e33fe-3ce
 v0405,Upstream Brewing Company (Old Market),Omaha,NE,Douglas County,deep,yes,operating,brewery_winery_distillery,unknown,https://upstreambrewing.com,"514 South 11th Street, Omaha, NE 68102",85,114,,,,in_house_only,venue_bar,0,0,,,,,2,,,,1,wf_aa0e33fe-3ce
@@ -408,152 +408,152 @@ v0406,Venues at The Granary,Omaha,NE,Douglas County,deep,yes,operating,event_ven
 v0407,Venues by Abraham Catering (Old Market Wedding Venues),Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://venuesbyabrahamcatering.com/,"5520 Miller Ave, Ralston, NE 68127 (office address per Zola listing; venues are at separate sites)",300,500,,,,in_house_only,venue_bar,,,14,14,,,4,5,2,Zola,3,wf_aa0e33fe-3ce
 v0408,VFW Post 2503 (Benson),Omaha,NE,Douglas County,deep,yes,operating,hall_fraternal,unknown,https://vfw2503.org/di/vfw/v2/default.asp,"8904 Military Rd, Omaha, NE 68134",,,,,,not_stated,not_stated,550,650,,,,,2,,,,2,wf_aa0e33fe-3ce
 v0409,Villa Aletta,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,http://villaaletta.com/venue,"4714 North 120th Street, Omaha, NE 68164",250,250,250,,,approved_list,venue_bar,4495,5995,,,,,4,4.8,85,Google,2,wf_aa0e33fe-3ce
-v0410,Western Bowl,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0411,Wilson & Washburn,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0410,Western Bowl,Omaha,NE,Douglas County,light,yes,operating,other,no,https://omahawesternbowl.com,"4725 S 131 St, Omaha, NE 68137",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0411,"Wilson & Washburn (meeting rooms at The Farnam, Autograph Collection)",Omaha,NE,Douglas County,light,yes,operating,hotel,no,https://www.thefarnamhotel.com/omaha-event-venues,"1299 Farnam Street, Omaha, NE (address from search result, not on fetched pages)",50,90,84,40,,in_house_only,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0412,Wyndham Omaha/West Dodge,Omaha,NE,Douglas County,deep,yes,operating,hotel,yes,https://www.wyndhamhotels.com/wyndham/omaha-nebraska/wyndham-omaha-west-dodge/meetings-and-events/weddings,"655 North 108th Avenue, Omaha, NE 68154",,,,500,,in_house_only,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
 v0413,Zenia Omaha,Omaha,NE,Douglas County,deep,yes,operating,event_venue,yes,https://zeniaomaha.com,"450 S 193rd St, Elkhorn, NE 68022",350,667,750,500,,approved_list,not_stated,800,7500,,,,,10,,,,5,wf_aa0e33fe-3ce
-v0414,Zorinsky Lake Park,Omaha,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0414,Zorinsky Lake Park,Omaha,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,,"Omaha, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0415,"Ralston Arena (Liberty First Credit Union Arena, Wiebe Ralston Banquet Hall)",Ralston,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,yes,https://www.libertyfirstcreditunionarena.com,"7300 Q St, Ralston, NE 68127",350,,450,350,,outside_allowed,licensed_outside,1500,1500,,,,,2,,,,3,wf_aa0e33fe-3ce
 v0416,"Ralston Arena (Liberty First Credit Union Arena), Wiebe Ralston Banquet Hall",Ralston,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,yes,https://www.libertyfirstcreditunionarena.com,"7300 Q St, Ralston, NE 68127",350,,450,350,,outside_allowed,licensed_outside,1500,1500,,,,,2,,,,3,wf_aa0e33fe-3ce
-v0417,Ralston Park pavilions,Ralston,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0418,St. Gerald Parish,Ralston,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0417,Ralston Park pavilions,Ralston,NE,Douglas County,light,yes,operating,park_shelter_lodge,no,https://www.npdodge.com/blog/2016/10/things-ralston-ne/,"7700 Park Drive, Ralston, NE (from a user review in a search result, unverified)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0418,St. Gerald Parish,Ralston,NE,Douglas County,light,yes,operating,church_chapel,no,https://stgerald.org/,"7859 Lakeview Street, Ralston, NE 68127",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0419,"Venues at the Granary (The Granary, Ralston)",Ralston,NE,Douglas County,deep,yes,operating,event_venue,yes,https://atthegranary.com/,"7401 Main St, Ralston, NE 68127",300,500,500,,,in_house_only,venue_bar,2000,5500,,,,,12,,,,4,wf_aa0e33fe-3ce
 v0420,Venues by Abraham Catering,Ralston,NE,Douglas County,deep,yes,operating,event_venue,yes,https://venuesbyabrahamcatering.com,"5520 Miller Ave, Ralston, NE 68127",500,500,500,,,in_house_only,venue_bar,950,5500,,,,,12,5,2,Zola,4,wf_aa0e33fe-3ce
 v0421,The Wiebe Ralston Banquet Hall (Ralston Arena),Ralston,NE,Douglas County,deep,yes,operating,community_center_fairground_civic,yes,,"7300 Q Street, Ralston, NE 68127",450,,,350,,approved_list,byob,1500,1500,,,,,4,,,,2,wf_aa0e33fe-3ce
 v0422,Countryside Venue,Valley,NE,Douglas County,deep,yes,operating,event_venue,yes,https://countrysidevenue.com/,"30030 West Reichmuth Road, Valley, NE 68064",,,,200,,outside_allowed,not_stated,2100,3500,,,,,13,5,1,WeddingWire,6,wf_aa0e33fe-3ce
-v0423,Private Waterfront Lake House near Omaha (Valley),Valley,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0424,St. John the Evangelist Parish,Valley,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0423,Private Waterfront Lake House near Omaha (Valley),Valley,NE,Douglas County,light,yes,not_found,private_estate_rental,unknown,https://www.airbnb.com/valley-ne/stays,"Valley, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0424,St. John the Evangelist Parish,Valley,NE,Douglas County,light,yes,operating,church_chapel,no,https://www.stjohnvalleyne.com/,"307 East Meigs Street, Valley, NE 68064",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0425,The Pines Country Club,Valley,NE,Douglas County,deep,yes,operating,country_golf_club,yes,https://www.pinescountryclub.com/,"7516 N 286th St, Valley, NE 68064",,,,500,,in_house_only,venue_bar,50,800,17.95,26.95,,,2,,,,4,wf_aa0e33fe-3ce
 v0426,"Valley Venue, LLC",Valley,NE,Douglas County,deep,yes,operating,event_venue,yes,https://valley-venue.com/,"28484 W Reichmuth Rd, Valley, NE",100,,,125,,outside_allowed,licensed_outside,1250,1500,,,,,10,,,,3,wf_aa0e33fe-3ce
-v0427,Two Rivers State Recreation Area,Venice,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0427,Two Rivers State Recreation Area,Venice,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/twoRivers/,"Venice/Waterloo, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0428,A View West Shores,Waterloo,NE,Douglas County,deep,yes,operating,event_venue,yes,https://aviewvenues.com/,"110 S 243rd St, Waterloo, NE",,,,340,,approved_list,venue_bar,5795,6795,,,,,8,,266,"Google (A View Venues site, all venues)",5,wf_aa0e33fe-3ce
-v0429,Elkhorn Crossing Recreation Area (Papio NRD),Waterloo,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0430,Farmer Browns Steak House,Waterloo,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0429,Elkhorn Crossing Recreation Area (Papio NRD),Waterloo,NE,Douglas County,light,yes,operating,park_shelter_lodge,unknown,https://www.papionrd.org/?p=12601,"Waterloo, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0430,Farmer Browns Steak House,Waterloo,NE,Douglas County,light,yes,operating,restaurant_bar,no,https://farmerbrowns.com,"2620 River Road Drive, Waterloo, NE 68069",,,,,,in_house_only,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0431,Robber's Cave,Waterloo,NE,Douglas County,deep,yes,not_found,restaurant_bar,unknown,,,,,,,,in_house_only,not_stated,,,,,,,1,,,,1,wf_aa0e33fe-3ce
-v0432,Waterloo Fire Hall,Waterloo,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0433,Waterloo Village Office,Waterloo,NE,Douglas County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0434,Lakin Library and Envisioning Center,Tabor,IA,Fremont County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0435,Tabor Historical Society (Todd House Museum and three other buildings),Tabor,IA,Fremont County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0436,Thurman Municipal Building,Thurman,IA,Fremont County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0437,Little Sioux City Hall,Little Sioux,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0432,Waterloo Fire Hall,Waterloo,NE,Douglas County,light,yes,operating,hall_fraternal,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0433,Waterloo Village Office,Waterloo,NE,Douglas County,light,yes,operating,community_center_fairground_civic,unknown,,"509 S. Front Street, Waterloo, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0434,Lakin Library and Envisioning Center,Tabor,IA,Fremont County,light,yes,operating,community_center_fairground_civic,unknown,,"725 Main St, Tabor, IA 51653",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0435,Tabor Historical Society (Todd House Museum and three other buildings),Tabor,IA,Fremont County,light,yes,operating,museum_garden_zoo_historic,unknown,https://taboriowahistoricalsociety.org,"412 Orange St, Tabor, IA 51653",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0436,Thurman Municipal Building (Thurman City Hall),Thurman,IA,Fremont County,light,yes,operating,community_center_fairground_civic,unknown,,"710 Water St, Thurman, IA 51654",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0437,Little Sioux City Hall,Little Sioux,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,,"407 N. 1st St., Little Sioux, IA 51545",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0438,Calvary Falls Event Center,Logan,IA,Harrison County,deep,yes,operating,event_venue,yes,https://www.calvaryfalls.com/,"2697 Niagara Trl., Logan, IA 51546",220,,220,220,,outside_allowed,venue_bar,,,,,,,8,,,,5,wf_aa0e33fe-3ce
-v0439,Logan American Legion hall,Logan,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0440,Logan Community Center,Logan,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0441,Twisted Tail Steakhouse & Saloon,Logan,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0442,Magnolia City Hall,Magnolia,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0443,American Legion Julius F. Muller Post 337,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0444,Harrison County Historical Village and Iowa Welcome Center,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0439,Logan American Legion hall,Logan,IA,Harrison County,light,yes,not_found,hall_fraternal,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0440,Logan Community Center,Logan,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,,"108 W. 4th St., Logan, IA 51546",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0441,Twisted Tail Steakhouse & Saloon,Logan,IA,Harrison County,light,yes,operating,restaurant_bar,no,https://opentable.ca/r/twisted-tail-steakhouse-and-saloon-logan,"2849 335th St, Logan, IA 51546",,,,,,in_house_only,venue_bar,,,,,,,0,,,,0,wf_8399b114-243
+v0442,Magnolia City Hall,Magnolia,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,,"380 Magnolia St., Magnolia, IA 51550",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0443,American Legion Julius F. Muller Post 337,Missouri Valley,IA,Harrison County,light,yes,operating,hall_fraternal,unknown,,"Missouri Valley, IA (street address not found)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0444,Harrison County Historical Village and Iowa Welcome Center,Missouri Valley,IA,Harrison County,light,yes,operating,museum_garden_zoo_historic,unknown,https://www.mycountyparks.com/County/Harrison/Park/Harrison-County-Historical-Village-Welcome-Center,"2931 Monroe Ave, Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0445,Loess Hills Lavender Farm,Missouri Valley,IA,Harrison County,deep,yes,operating,barn_farm,yes,https://loesshillslavender.com/,"2278 Loess Hills Trail, Missouri Valley, IA 51555",,,,130,,not_stated,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
-v0446,Missouri Valley City Park (picnic area),Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0447,Oak Tree Inn,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0448,Rand Center,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0449,Rand Center (Rand Community Center),Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0450,St Paul Lutheran Church,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0451,Wilson Island State Recreation Area,Missouri Valley,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0446,Missouri Valley City Park (picnic area),Missouri Valley,IA,Harrison County,light,yes,operating,park_shelter_lodge,unknown,,"800 W Huron St, Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0447,Oak Tree Inn (now listed as Travelodge by Wyndham Missouri Valley),Missouri Valley,IA,Harrison County,light,yes,operating,hotel,no,,"128 Willow Rd, Missouri Valley, IA 51555 (listings differ on North or South)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0448,Rand Center (Rand Community Center),Missouri Valley,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,https://cityofmissourivalley.com/events/locations/,"100 S 4th St, Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
+v0449,Rand Center (Rand Community Center),Missouri Valley,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,https://cityofmissourivalley.com/events/locations/,"100 S. 4th St., Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
+v0450,St Paul Lutheran Church,Missouri Valley,IA,Harrison County,light,yes,operating,church_chapel,unknown,,"201 N 2nd St, Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0451,Wilson Island State Recreation Area,Missouri Valley,IA,Harrison County,light,yes,operating,park_shelter_lodge,no,https://www.iowadnr.gov/wilsonisland,"32801 Campground Lane, Missouri Valley, IA 51555",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0452,Wishing Hills Barn,Missouri Valley,IA,Harrison County,deep,yes,operating,barn_farm,yes,https://www.wishinghillsbarn.com/,"2218 260th St., Missouri Valley, IA 51555",300,300,300,,,outside_allowed,venue_bar,5300,7500,,,,,10,,,,4,wf_aa0e33fe-3ce
-v0453,Modale United Methodist Church,Modale,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0454,Mondamin Community Center,Mondamin,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0453,Modale United Methodist Church,Modale,IA,Harrison County,light,yes,operating,church_chapel,unknown,,"108 E Haley St, Modale, IA 51556",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0454,Mondamin Community Center,Mondamin,IA,Harrison County,light,yes,operating,community_center_fairground_civic,unknown,,"200 Maple St, Mondamin, IA 51557",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0455,Small's Fruit Farm,Mondamin,IA,Harrison County,deep,yes,operating,barn_farm,no,smallsfruitfarm.com,"1844 194th Street, Mondamin, IA 51557",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0456,Persia Fire Hall,Persia,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0457,Good Fellows (Lodge Room),Woodbine,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0458,Sacred Heart Parish Center,Woodbine,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0459,Willow Lake Recreation Area shelter (Harrison County Conservation),Woodbine,IA,Harrison County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0460,"Davey Hall (village hall, WPA-era)",Davey,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0461,Pawnee State Recreation Area (rentable shelter),Emerald,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0462,1st Avenue Lounge & Social Hall,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0463,612Brew taproom,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0456,Persia Fire Hall,Persia,IA,Harrison County,light,yes,operating,hall_fraternal,unknown,,"112 Main St., Persia, IA 51563",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0457,Good Fellows (Lodge Room),Woodbine,IA,Harrison County,light,yes,operating,restaurant_bar,unknown,https://goodfellows501.com,"501 Walker St, Woodbine, IA 51579",,,,300,,in_house_only,not_stated,0,0,11.99,19.99,,,2,,,,4,wf_8399b114-243
+v0458,Sacred Heart Parish Center,Woodbine,IA,Harrison County,light,yes,operating,church_chapel,unknown,,"704 Normal St., Woodbine, IA 51579",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0459,"Willow Lake Recreation Area, Shelter Willow Lake Large",Woodbine,IA,Harrison County,light,yes,operating,park_shelter_lodge,no,https://mycountyparks.com/County/Harrison/Park/Willow-Lake-Recreation-Area/Facility/Shelter-Willow-Lake-Large.aspx,"Willow Lake Recreation Area, Woodbine, IA (Harrison County Conservation); street address not stated",,,,,,not_stated,not_stated,30,50,,,,,2,,,,1,wf_8399b114-243
+v0460,"Davey Hall (village hall, WPA-era)",Davey,NE,Lancaster County,light,yes,not_found,community_center_fairground_civic,unknown,,"Davey, NE; street address not found",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0461,Pawnee State Recreation Area (rentable shelter),Emerald,NE,Lancaster County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/location/pawnee/,"Pawnee State Recreation Area, Emerald, NE; street address not found",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0462,1st Avenue Lounge & Social Hall,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.eventective.com/lincoln-ne/1st-avenue-lounge-social-hall-677311.html,"2310 N 1st, Lincoln, NE",,,,400,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0463,612Brew taproom,Lincoln,NE,Lancaster County,light,yes,not_found,brewery_winery_distillery,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0464,Abraham Lincoln Unitarian Universalist Congregation,Lincoln,NE,Lancaster County,deep,yes,not_found,church_chapel,yes,,"745 Woodside Road, Springfield, IL 62711",,,250,250,,approved_list,byob,1370,1370,,,,,1,,,,1,wf_aa0e33fe-3ce
 v0465,"Acreage next to Pawnee Lake (VRBO, sleeps 12)",Lincoln,NE,Lancaster County,deep,yes,operating,private_estate_rental,unknown,https://www.vrbo.com/2163370,"Near Pawnee Lake State Recreation Area, Lincoln, NE (no street address listed; coordinates 40.84266, -96.86071)",,,,50,,not_stated,not_stated,,,,,,,1,10,62,Vrbo,1,wf_aa0e33fe-3ce
-v0466,Air Park Community Center and Williams Branch Library,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0467,American Historical Society of Germans from Russia (headquarters),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0468,American Legion Post 3,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0469,Antelope Enclosed Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0470,Antelope Park Group Picnic Area #3,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0471,Antelope Park Open Shelter #2,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0472,Aragon Tavern,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0473,Asian Community and Cultural Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0474,Auld Pavilion (Antelope Park),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0475,Barry's Bar and Grill,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0476,Belmont Recreation Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0477,Bethany Enclosed Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0478,Bethany Park Open Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0466,Air Park Community Center and Williams Branch Library,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,unknown,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Air-Park-Community-Center,"4900 Mike Scholl Street, Lincoln, NE 68524",,,,773,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0467,American Historical Society of Germans from Russia (headquarters),Lincoln,NE,Lancaster County,light,yes,operating,museum_garden_zoo_historic,no,https://ahsgr.org,"631 D St, Lincoln, NE 68502",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0468,American Legion Post 3,Lincoln,NE,Lancaster County,light,yes,operating,hall_fraternal,unknown,https://sites.google.com/site/americanlegionofnebraskapost3,"123 S 84th St, Suite L, Lincoln, NE 68510",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0469,Antelope Enclosed Shelter (Antelope Park),Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Enclosed-Shelter,"Antelope Park, Lincoln, NE",,,,100,,not_stated,not_stated,135,270,,,,,2,,,,2,wf_8399b114-243
+v0470,Antelope Park Group Picnic Area #3,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Group-Picnic-Table-Area-Reservations,"Antelope Park, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,1,,,,1,wf_8399b114-243
+v0471,Antelope Park Open Shelter #2,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Antelope-Open-Shelter-2,"Antelope Park, Lincoln, NE",,,,50,,not_stated,not_stated,75,135,,,,,3,,,,2,wf_8399b114-243
+v0472,Aragon Tavern,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,no,https://www.exploretock.com/aragon-tavern-lincoln,"1125 Q St, Lincoln, NE 68508",,,,,,in_house_only,not_stated,,,,,,,0,,,,0,wf_8399b114-243
+v0473,Asian Community and Cultural Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,unknown,https://www.lincolnasiancenter.org,"144 N 44th St, Suite A, Lincoln, NE 68503",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0474,Auld Pavilion (Antelope Park),Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Antelope-Park/Auld-Pavilion,"Antelope Park, Lincoln, NE",,,,250,,not_stated,none,500,500,,,,,3,,,,1,wf_8399b114-243
+v0475,Barry's Bar & Grill,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://journalstar.com/places/nightlife/bars/business_4000006394.html,"235 N. 9th Street, Lincoln, NE",,,,,,not_stated,venue_bar,,,,,,,0,,,,0,wf_8399b114-243
+v0476,Belmont Recreation Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers,,,,,,,not_stated,none,,,,,,,1,,,,1,wf_8399b114-243
+v0477,Bethany Enclosed Shelter,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Enclosed-Shelter-Reservation,"Bethany Park, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0478,Bethany Park Open Shelter,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bethany-Park/Bethany-Park-Open-Shelter,"Bethany Park, Lincoln, NE (street address not stated on pages read)",,,,50,,not_stated,not_stated,75,135,,,,,3,,,,3,wf_8399b114-243
 v0479,Billy's Restaurant,Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,,"1301 H Street, Lincoln, NE (from a web search summary, not the venue's own page)",,,,80,,in_house_only,not_stated,,,,,,,2,,,,1,wf_aa0e33fe-3ce
-v0480,Blue Sushi Sake Grill (Lincoln),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0481,Bob & Willie's Wonderbowl,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0480,"Blue Sushi Sake Grill (Lincoln, Haymarket)",Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.opentable.com/r/blue-sushi-sake-grill-haymarket-lincoln,"Haymarket, Lincoln, NE (street address not verified)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0481,"Bob & Willie's Wonderbowl (Lincoln, 84th and Van Dorn)",Lincoln,NE,Lancaster County,light,yes,closed,other,no,https://eventective.com/lincoln-ne/bob-willie-s-wonderbowl-lincoln-763201.html,"2901 S 84th St, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0482,Boiler Brewery Company / Boiler Grand Hall,Lincoln,NE,Lancaster County,deep,yes,operating,brewery_winery_distillery,yes,https://www.boilerbrewingcompany.com/,"129 N 10th St, Suite 8, Lincoln, NE 68508",130,225,200,200,,approved_list,venue_bar,1500,1500,,,,,3,,,,3,wf_aa0e33fe-3ce
 v0483,Bowling Lake Park (wedding site),Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake,"NW 48th Street & W. Cuming St., Lincoln, NE 68524",,,,112,,not_stated,not_stated,180,180,,,,,3,,,,2,wf_aa0e33fe-3ce
-v0484,Branched Oak State Recreation Area (rentable shelter),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0485,Burkholder Project,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0486,Calvert Recreation Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0487,Casa Bovina,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0488,Cascade Fountain,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0484,Branched Oak State Recreation Area (rentable shelter),Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,unknown,https://outdoornebraska.gov/branchedoaksra/,"Branched Oak State Recreation Area, Lincoln area, NE (street address not verified)",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0485,Burkholder Project,Lincoln,NE,Lancaster County,light,yes,operating,other,unknown,http://www.burkholderproject.com,"719 P St, Lincoln, NE 68508",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0486,Calvert Recreation Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/CalvertRecCenter,"4500 Stockwell St, Lincoln, NE 68506",,,,,,not_stated,none,,,,,,,1,,,,2,wf_8399b114-243
+v0487,Casa Bovina,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.casabovina.com,"4841 N 84th Street, 2nd Floor, Lincoln, NE 68507",,,,,,not_stated,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
+v0488,Cascade Fountain,Lincoln,NE,Lancaster County,light,yes,operating,museum_garden_zoo_historic,unknown,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens,"Lincoln, NE (location not stated on pages read)",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
 v0489,Cathedral of the Risen Christ,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,yes,https://www.cathedraloftherisenchrist.org,"3500 Sheridan Blvd, Lincoln, NE",,,,,,none_provided,none,500,1000,,,,,11,,,,1,wf_aa0e33fe-3ce
-v0490,Central Church of CMA,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0490,Central Church of CMA,Lincoln,NE,Lancaster County,light,yes,not_found,church_chapel,unknown,https://www.punchbowl.com/vendors/ne-nebraska/lincoln/c-church.amp?page=4,"Lincoln, NE (not verified)",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0491,Christ United Methodist Church,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,unknown,https://christunitedmethodistchurch.squarespace.com,"4530 A St, Lincoln, NE",,,,,,not_stated,not_stated,35,250,,,,,8,,,,1,wf_aa0e33fe-3ce
-v0492,College View Seventh-day Adventist Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0493,Congregation Tifereth Israel,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0494,Cooper Park Open Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0492,College View Seventh-day Adventist Church,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,https://www.collegeviewchurch.org,"4801 Prescott Ave, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_8399b114-243
+v0493,Congregation Tifereth Israel,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,https://tiferethisraellincoln.org,"3219 Sheridan Blvd, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0494,Cooper Park Open Shelter,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Cooper-Park/Cooper-Park-Open-Shelter,"6th & D St, Lincoln, NE 68508",,,,64,,not_stated,not_stated,75,135,,,,,3,,,,2,wf_8399b114-243
 v0495,"Country Inn & Suites by Radisson, Lincoln North Hotel and Conference Center",Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.choicehotels.com/ne068,"5353 N 27th St, Lincoln, NE 68521",250,,250,250,,in_house_only,venue_bar,500,500,,,,,1,,0,WeddingWire,3,wf_aa0e33fe-3ce
 v0496,"Country Inn & Suites by Radisson, Lincoln North Hotel and Conference Center",Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.choicehotels.com/ne068,"5353 N 27th St, Lincoln, NE 68521",250,,250,250,,in_house_only,venue_bar,500,500,,,,,1,,0,WeddingWire,3,wf_aa0e33fe-3ce
 v0497,Country Pines,Lincoln,NE,Lancaster County,deep,yes,operating,barn_farm,yes,https://www.countrypineslincoln.com,"6305 West Adams St, Lincoln, NE 68524",,,,275,,in_house_only,licensed_outside,,,,,,,2,,,,7,wf_aa0e33fe-3ce
 v0498,Country Sliced Ham & Cafe,Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,,"6900 O Street, Suite 120, Lincoln, NE 68510",,,,,,none_provided,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
 v0499,Courtside Banquet Hall,Lincoln,NE,Lancaster County,deep,yes,operating,hall_fraternal,yes,https://courtsidebanquethall.com/,"333 Speedway Circle #2, Lincoln, NE 68502",500,,,500,,outside_allowed,not_stated,2995,4995,,,,,1,,,,4,wf_aa0e33fe-3ce
-v0500,Courtyard by Marriott Lincoln Downtown/Haymarket,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0500,Courtyard by Marriott Lincoln Downtown/Haymarket,Lincoln,NE,Lancaster County,light,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/lnkcy-courtyard-lincoln-downtown-haymarket/events,"not stated on the pages read (Lincoln, NE); phone +1 402-904-4800",150,200,200,,,in_house_only,not_stated,,,32,125,,,2,,,,1,wf_8399b114-243
 v0501,Crooked Creek Golf Club,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,unknown,,"333 S 134th Street, Lincoln, NE 68520",220,270,,270,,in_house_only,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0502,Culinary Underground Private Event Room,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0503,Dame,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0504,Deer Springs Winery,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0502,Culinary Underground Private Event Room,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,yes,https://static0.punchbowl.com/vendors/ne-nebraska/lincoln/6785227/culinary-underground---private-event-room,"728 Q Street, Suite B, Lincoln, NE 68508",65,65,,,,approved_list,venue_bar,400,600,,,,,4,5,3,Zola,2,wf_8399b114-243
+v0503,Dame,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.eventective.com/lincoln-ne/dame-794028.html,"2713 N 48th St, Lincoln, NE (per Eventective)",,,,50,,outside_allowed,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
+v0504,Deer Springs Winery,Lincoln,NE,Lancaster County,light,yes,operating,brewery_winery_distillery,no,https://deerspringswinery.com,"16255 Adams St, Lincoln, NE 68527",,,,,,in_house_only,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
 v0505,Delray 817,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.817venues.com/,"817 R St, Lincoln, NE 68508",350,,,,,approved_list,venue_bar,,,,,,,5,,,,2,wf_aa0e33fe-3ce
-v0506,Easterday Recreation Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0506,Easterday Recreation Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/Easterday-Recreation-Center,"6130 Adams St, Lincoln, NE 68507",,,,,,not_stated,none,,,,,,,3,,,,2,wf_8399b114-243
 v0507,Embassy Suites by Hilton Lincoln,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/lnkeses-embassy-suites-lincoln/events/,"1040 P Street, Lincoln, NE 68508",900,1490,,1500,,in_house_only,not_stated,,,15,30,,,4,,,,1,wf_aa0e33fe-3ce
 v0508,Empire Room,Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,yes,https://www.empireroomomaha.com/,"200 S 31st Ave, Suite 4107, Omaha, NE 68131",350,500,150,,,approved_list,venue_bar,6150,9650,,,3000,4000,12,,,,7,wf_aa0e33fe-3ce
-v0509,Empyrean Brewing Company,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0510,F Street Community Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0511,Fairfield Inn & Suites Lincoln Southeast,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0509,Empyrean Brewing Company,Lincoln,NE,Lancaster County,light,yes,operating,brewery_winery_distillery,no,https://empyreanbrewingco.com,"729 Q Street, 2nd floor, Lincoln, NE 68508",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0510,F Street Community Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers/FstRecCenter,"1225 F St, Lincoln, NE 68508",,,,,,not_stated,none,,,,,,,2,,,,2,wf_8399b114-243
+v0511,Fairfield Inn & Suites Lincoln Southeast,Lincoln,NE,Lancaster County,light,yes,operating,hotel,yes,https://www.marriott.com/en-us/hotels/lnkse-fairfield-inn-and-suites-lincoln-southeast/events,"8455 Andermatt Drive, Lincoln, NE 68526",42,42,42,,,outside_allowed,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0512,Firethorn Golf Club,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,unknown,,"9301 Firethorn Lane, Lincoln, NE 68520",200,300,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
-v0513,Fireworks Restaurant,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0514,First Evangelical Covenant Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0513,Fireworks Restaurant,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.lincoln.org/blog/post/great-group-eats/,"5750 South 86th Drive, Lincoln, NE",45,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0514,First Evangelical Covenant Church,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,https://firstcovenantlincoln.org,"6024 L St, Lincoln, NE 68510",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0515,First Lutheran Church (Lincoln),Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,no,https://flclincoln.org,"1551 S 70th St, Lincoln, NE 68506",,,,,,outside_allowed,not_stated,25,500,,,,,3,,,,3,wf_aa0e33fe-3ce
 v0516,"First-Plymouth Congregational Church, UCC",Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,yes,https://www.firstplymouth.org,"2000 D St, Lincoln, NE 68502",,,650,,,none_provided,none,500,500,,,,,10,,,,3,wf_aa0e33fe-3ce
-v0517,Fleetwood Haymarket (The Vault),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0517,Fleetwood Haymarket (The Vault),Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,no,https://www.exploretock.com/fleetwood/,"801 O Street Suite 100, Lincoln, NE 68508",,,,,,not_stated,not_stated,,,,,,,0,,,,0,wf_8399b114-243
 v0518,Frank Shoemaker Marsh,Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application,"N 27th St, Lincoln, NE 68531 (coordinates 40.911754, -96.682104)",,,,100,,not_stated,none,100,100,,,,,3,,,,2,wf_aa0e33fe-3ce
-v0519,"Fraternal Order of Eagles, Lincoln",Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0520,FUSE Coworking,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0519,"Fraternal Order of Eagles, Lincoln",Lincoln,NE,Lancaster County,light,yes,operating,hall_fraternal,unknown,,"500 W Industrial Lake Dr, Lincoln, NE 68528",,,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_8399b114-243
+v0520,FUSE Coworking,Lincoln,NE,Lancaster County,light,yes,operating,other,no,https://www.cvent.com/venues/lincoln/corporate-office-space/fuse-coworking/venue-ededee60-ddfc-4918-99b9-f7fb7e40fbc9,"151 North 8th Street, Lincoln, NE",,150,,,,outside_allowed,byob,,,,,,,0,,,,1,wf_8399b114-243
 v0521,GLTC Event Space (BraveBe Child Advocacy Center),Lincoln,NE,Lancaster County,deep,yes,operating,event_venue,no,https://www.bravebe.org/,"5025 Garland St, Lincoln, NE 68504",,,,50,,outside_allowed,not_stated,,,,,,,0,,,,4,wf_aa0e33fe-3ce
-v0522,Good Shepherd Presbyterian Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0522,Good Shepherd Presbyterian Church,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,,"8300 East Pointe Road, Lincoln, NE",,,,70,,not_stated,none,,,,,,,1,,,,0,wf_8399b114-243
 v0523,Government Square Park,Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Government-Square-Park/Weddings-at-Government-Square-Park,"920 E O St, Lincoln, NE 68508",,,,22,,not_stated,not_stated,180,180,,,,,6,,,,2,wf_aa0e33fe-3ce
 v0524,Grace Chapel,Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,no,https://grace-chapel.squarespace.com/weddings,"1345 S 16th St, Suite 1, Lincoln, NE 68502",,,,,,not_stated,not_stated,,,,,,,3,,,,0,wf_aa0e33fe-3ce
 v0525,Graduate by Hilton Lincoln (Graduate Lincoln),Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/lnkglgu-graduate-lincoln/,"141 N 9th St, Lincoln, NE 68508",450,600,450,500,,in_house_only,venue_bar,1000,5000,18,80,6760,10000,9,4.5,2,Zola,4,wf_aa0e33fe-3ce
 v0526,Graduate by Hilton Lincoln (Graduate Lincoln),Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/lnkglgu-graduate-lincoln/,"141 N 9th St, Lincoln, NE 68508",450,600,450,500,,in_house_only,venue_bar,,,37,80,8000,10000,4,4.5,2,Zola,4,wf_aa0e33fe-3ce
 v0527,Graduate Lincoln,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,yes,https://www.hilton.com/en/hotels/lnkglgu-graduate-lincoln/events/,"141 North 9th Street, Lincoln, NE 68508",500,600,450,,,in_house_only,venue_bar,1000,5000,37,80,6760,10000,7,4.5,2,Zola,3,wf_aa0e33fe-3ce
-v0528,Granite City Food & Brewery - Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0529,Great Plains Art Museum (UNL),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0528,Granite City Food & Brewery - Lincoln,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://eventective.com/waverly-ne/wedding-venues,"Lincoln, NE (Meadowlane area per Eventective)",,,,60,,in_house_only,not_stated,,,,,,,1,,,,2,wf_8399b114-243
+v0529,Great Plains Art Museum (UNL),Lincoln,NE,Lancaster County,light,yes,operating,museum_garden_zoo_historic,no,https://plains.unl.edu/about-us/facility-rental,"Lincoln, NE (UNL campus)",160,,,250,,not_stated,none,300,400,,,,,3,,,,1,wf_8399b114-243
 v0530,Hamann Rose Garden,Lincoln,NE,Lancaster County,deep,yes,operating,museum_garden_zoo_historic,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Public-Gardens/Hamann-Rose-Garden,"Not stated on pages read (Lincoln, NE; at Sunken Gardens area per restroom note)",,,,45,,not_stated,none,180,180,,,,,8,,,,3,wf_aa0e33fe-3ce
-v0531,Havelock Christian Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0532,Havelock Open Shelter (Havelock Park),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0531,Havelock Christian Church,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,https://havelockcc.org,"6520 Colfax Avenue, Lincoln, NE 68507",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0532,Havelock Open Shelter (Havelock Park),Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Havelock-Park/Havelock-Open-Shelter,"Havelock Park, Lincoln, NE",,,,45,,not_stated,not_stated,75,135,,,,,2,,,,2,wf_8399b114-243
 v0533,Havelock Social Hall,Lincoln,NE,Lancaster County,deep,yes,operating,hall_fraternal,yes,https://www.havelocksocialhall.com/,"4538 N. 62nd St, Lincoln, NE 68507",350,,,400,100,in_house_only,venue_bar,,,11,28,,,11,,,,7,wf_aa0e33fe-3ce
 v0534,Hazel Abel Park,Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Hazel-Abel-Park/Weddings-at-Hazel-Abel-Park,"1716 E St, Lincoln, NE 68508",,,,45,,not_stated,none,200,200,,,,,6,,,,1,wf_aa0e33fe-3ce
-v0535,Henry Park Open Shelter,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0535,Henry Park Open Shelter,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Henry-Park/Henry-Park-Open-Shelter,"S 44th St & Prescott Ave, Lincoln, NE 68506",,,,44,,not_stated,not_stated,75,135,,,,,2,,,,2,wf_8399b114-243
 v0536,Highlands Golf Course (city-run clubhouse),Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Highlands-Golf-Course,"Not stated on page read (Lincoln, NE)",,,,75,,outside_allowed,venue_bar,750,750,,,,,14,,,,1,wf_aa0e33fe-3ce
 v0537,Hillcrest Country Club,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://hillcrestcountryclub.com/,"9401 East O Street, Lincoln, NE 68520",,250,,250,,in_house_only,venue_bar,1000,1000,,,,,1,,,,4,wf_aa0e33fe-3ce
 v0538,Hilton Garden Inn Lincoln Downtown/Haymarket,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,unknown,https://www.hilton.com/en/hotels/lnkgigi-hilton-garden-inn-lincoln-downtown-haymarket/,"801 R Street, Lincoln, NE 68508",120,,175,175,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
 v0539,HiMark Golf Course,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,unknown,https://www.lincolncitygolf.org/,"4944 South 89th Street, Lincoln, NE 68526",,400,,,,not_stated,not_stated,,,,,,,0,,,,2,wf_aa0e33fe-3ce
-v0540,Hiro 88,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0541,Holiday Inn Express & Suites Lincoln Airport,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0542,Holiday Inn Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0540,Hiro 88 (Lincoln),Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.opentable.com/hiro-88-lincoln,"601 R Street, Suite 100, Lincoln, NE 68508",,,,25,,not_stated,not_stated,,,,,600,1000,2,,,,1,wf_8399b114-243
+v0541,Holiday Inn Express & Suites Lincoln Airport,Lincoln,NE,Lancaster County,light,yes,operating,hotel,no,https://www.hotelplanner.com/Hotels/229133/Reservations-Holiday-Inn-Express-Suites-Lincoln-Airport-Lincoln-1101-West-Commerce-Way-68521,"1101 West Commerce Way, Lincoln, NE 68521",,,,32,,not_stated,not_stated,,,,,,,0,4.2,1003,HotelPlanner,1,wf_8399b114-243
+v0542,Holiday Inn Lincoln Southwest (IHG page lnkpz),Lincoln,NE,Lancaster County,light,yes,operating,hotel,yes,https://www.ihg.com/holidayinn/hotels/us/en/lincoln/lnkpz/hoteldetail/events-facilities,,,,,200,,in_house_only,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0543,Holiday Inn Lincoln Southwest,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,unknown,https://www.ihg.com/holidayinn/hotels/us/en/lincoln/lnkpz/hoteldetail,"2500 Tamarin Ridge Rd, Lincoln, NE",200,200,300,200,,in_house_only,venue_bar,300,1000,,,,,1,,,,1,wf_aa0e33fe-3ce
-v0544,Hollywood Bowl,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0544,Hollywood Bowl,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://www.cvent.com/venues/lincoln/entertainment-venue/hollywood-bowl/venue-d69eb591-468c-4523-8b1c-7c261d4fda07,"920 North 48th Street, Lincoln, NE 68504",,75,,,,outside_allowed,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
 v0545,"Holmes Golf Course (city-run, banquet room)",Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Holmes-Golf-Course,"3701 S 70th Street, Lincoln, NE 68506",,,,195,,approved_list,venue_bar,,,,,,,7,,,,2,wf_aa0e33fe-3ce
 v0546,Holmes Golf Course and Clubhouse,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Holmes-Golf-Course,"3701 S 70th Street, Lincoln, NE 68506",140,195,,,,approved_list,venue_bar,,,,,,,7,,,,3,wf_aa0e33fe-3ce
 v0547,Holmes Lake Park wedding location (open field south of Hyde Observatory),Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Lake-Park/Holmes-Wedding-Location,"Holmes S Shore Rd, Lincoln, NE 68506",,,,150,,not_stated,not_stated,180,180,,,,,6,,,,2,wf_aa0e33fe-3ce
-v0548,Holmes Lake Park Group Picnic Area #2,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0549,Holmes Lake Park Open Shelters #1 and #3,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0548,Holmes Lake Park Group Picnic Area #2,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Group-Picnic-Table-Area-Reservations,"Holmes Lake Park, Lincoln, NE",,,,,,not_stated,not_stated,,,,,,,1,,,,2,wf_8399b114-243
+v0549,Holmes Lake Park Open Shelters #1 and #3,Lincoln,NE,Lancaster County,light,yes,operating,park_shelter_lodge,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Lake-Park/Holmes-Open-Shelters-1,"Holmes Lake Park, Lincoln, NE",,,,50,,not_stated,not_stated,75,135,,,,,2,,,,3,wf_8399b114-243
 v0550,Holmes Lake Park wedding site (open field south of Hyde Observatory),Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Lake-Park/Holmes-Wedding-Location,"Holmes S Shore Rd, Lincoln, NE 68506",,,,150,,not_stated,not_stated,180,180,,,,,6,,,,1,wf_aa0e33fe-3ce
 v0551,Church of the Holy Trinity (Holy Trinity Episcopal Church),Lincoln,NE,Lancaster County,deep,yes,operating,church_chapel,unknown,https://www.holytrinitylincoln.com/,"6001 A St., Lincoln, NE 68510",,,,,,not_stated,not_stated,,,,,,,0,,,,3,wf_aa0e33fe-3ce
-v0552,HopCat Lincoln (private event room),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0553,HopCat Lincoln back room,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0554,Husker BNB,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0555,Husker Bowling Center (Nebraska East Union),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0552,HopCat Lincoln (private event room),Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://hopcat.com/lincoln/private-events-lincoln,"Haymarket District, Lincoln, NE (street address not on page)",,,,100,,in_house_only,venue_bar,,,,,,,1,,,,1,wf_8399b114-243
+v0553,HopCat Lincoln back room,Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,https://hopcat.com/lincoln/private-events-lincoln,"Haymarket District, Lincoln, NE (street address not on page)",,,,100,,in_house_only,venue_bar,,,,,,,1,,,,1,wf_8399b114-243
+v0554,Husker BNB,Lincoln,NE,Lancaster County,light,yes,operating,private_estate_rental,no,https://airbnb.com/h/HuskerBNB,"Lincoln, NE (near South Park; exact address given only after booking)",,,,12,,not_stated,not_stated,,,,,,,0,4.87,90,Airbnb,1,wf_8399b114-243
+v0555,Husker Bowling Center (Nebraska East Union),Lincoln,NE,Lancaster County,light,yes,operating,college,no,https://unions.unl.edu/husker-bowling-center,"1705 Arbor Drive, Lincoln, NE",,,,40,,not_stated,not_stated,,,,,,,1,,,,1,wf_8399b114-243
 v0556,Hyatt Place Lincoln/Downtown-Haymarket,Lincoln,NE,Lancaster County,deep,yes,operating,hotel,unknown,https://www.hyatt.com/hyatt-place/en-US/lnkzl-hyatt-place-lincoln-downtown-haymarket/meetings,"600 Q St, Lincoln, NE",96,200,108,,,outside_allowed,not_stated,,,,,,,1,,,,3,wf_aa0e33fe-3ce
 v0557,Imperial Palace (Imperial Kitchen),Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,https://www.imperialpalacene.net/,"2401 N 48th Street #3, Lincoln, NE 68504 (site footer; older address 701 N 27th St, Lincoln, NE 68503 still in directions link)",,,,400,,in_house_only,not_stated,,,,,,,0,,,,3,wf_aa0e33fe-3ce
 v0558,Innisbrook (Lincoln event venue),Lincoln,NE,Lancaster County,deep,yes,not_found,event_venue,unknown,,,,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
@@ -562,18 +562,18 @@ v0560,Iron Horse Park (Haymarket),Lincoln,NE,Lancaster County,deep,yes,operating
 v0561,Iron Horse Park (wedding site),Lincoln,NE,Lancaster County,deep,yes,operating,park_shelter_lodge,yes,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Iron-Horse-Park/Weddings-at-Iron-Horse-Park,"235 N 7th St, Lincoln, NE 68508",,,,52,,not_stated,none,180,180,,,,,7,,,,2,wf_aa0e33fe-3ce
 v0562,Ironhorse Bar & Event Room,Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,https://www.ironhorseroom.com/,"728 Q Street, Lincoln, NE 68508",,,,65,20,outside_allowed,venue_bar,500,675,,,250,500,8,,,,3,wf_aa0e33fe-3ce
 v0563,Ironhorse Bar & Event Room (Private Event Room),Lincoln,NE,Lancaster County,deep,yes,operating,restaurant_bar,yes,https://www.ironhorseroom.com/,"728 Q Street, Ste B, Lincoln, NE 68508",,,,65,20,outside_allowed,venue_bar,500,675,,,,,6,,,,3,wf_aa0e33fe-3ce
-v0564,Irving Recreation Center,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0565,Islamic Foundation of Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0564,Irving Recreation Center,Lincoln,NE,Lancaster County,light,yes,operating,community_center_fairground_civic,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Recreation-Centers,,,,,,,not_stated,none,,,,,,,1,,,,1,wf_8399b114-243
+v0565,Islamic Foundation of Lincoln,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,,"3636 N 1st St, Lincoln, NE 68521",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0566,Jim Ager Memorial Golf Course,Lincoln,NE,Lancaster County,deep,yes,operating,country_golf_club,no,https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Jim-Ager-Golf-Course,"3761 Normal Blvd, Lincoln, NE",,,,,,none_provided,not_stated,,,,,,,0,,,,1,wf_aa0e33fe-3ce
-v0567,JTK Cuisine & Cocktails (Vintage Room),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0568,Kinkaider Brewing Co. (Lincoln),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0569,Knights of Columbus Hall (Fitzpatrick Banquet Hall),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0570,La Quinta Inn by Wyndham Lincoln,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0567,JTK Cuisine & Cocktails (Vintage Room),Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,http://www.jtkrestaurant.com/,"201 N 7th St, Lincoln, NE 68508",,,,80,,in_house_only,venue_bar,,,5.5,32,,,2,,,,2,wf_8399b114-243
+v0568,Kinkaider Brewing Co. (Lincoln Haymarket taproom),Lincoln,NE,Lancaster County,light,yes,operating,brewery_winery_distillery,unknown,https://www.kinkaiderbrewing.com,"201 N 7th St, Lincoln, NE 68508",,,,,,not_stated,venue_bar,,,,,,,0,,,,1,wf_8399b114-243
+v0569,Knights of Columbus Hall (Fitzpatrick Banquet Hall),Lincoln,NE,Lancaster County,light,yes,operating,hall_fraternal,unknown,,"217 Limit St, Lincoln, NE",,,,350,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
+v0570,La Quinta Inn by Wyndham Lincoln,Lincoln,NE,Lancaster County,light,yes,operating,hotel,no,https://www.wyndhamhotels.com/laquinta/lincoln-nebraska/la-quinta-inn-lincoln/overview,"4433 N 27th St, Lincoln, NE 68521",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0571,Sandhills Global Event Center (formerly Lancaster Event Center),Lincoln,NE,Lancaster County,deep,yes,operating,community_center_fairground_civic,yes,https://sandhillsglobaleventcenter.org/,"4100 N 84th St, Lincoln, NE 68507",1100,,1800,5400,,in_house_only,venue_bar,670,670,19.95,25.95,,,4,,,,7,wf_aa0e33fe-3ce
-v0572,Lazlo's Brewery & Grill (Haymarket),Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
-v0573,Legends Patio Grill and Bar - Haymarket,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0572,Lazlo's Brewery & Grill (Haymarket),Lincoln,NE,Lancaster County,light,yes,operating,brewery_winery_distillery,unknown,,"210 N 7th St, Lincoln, NE 68508",80,80,,,,in_house_only,not_stated,0,0,14.19,31.79,,,2,,,,2,wf_8399b114-243
+v0573,Legends Patio Grill and Bar (Haymarket),Lincoln,NE,Lancaster County,light,yes,operating,restaurant_bar,unknown,,"801 R Street, Lincoln, NE",,,,80,,not_stated,venue_bar,,,,,,,0,,,,2,wf_8399b114-243
 v0574,Lied Center for Performing Arts,Lincoln,NE,Lancaster County,deep,yes,operating,college,yes,https://www.liedcenter.org/,"301 N 12th St, Lincoln, NE 68588",248,400,,2192,,outside_allowed,licensed_outside,,,,,,,0,,,,3,wf_aa0e33fe-3ce
-v0575,Lincoln Berean Church,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
+v0575,Lincoln Berean Church,Lincoln,NE,Lancaster County,light,yes,operating,church_chapel,unknown,https://www.lincolnberean.org,"6400 S. 70th St., Lincoln, NE 68516",,,,,,not_stated,not_stated,,,,,,,0,,,,1,wf_8399b114-243
 v0576,Lincoln Children's Museum,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0577,Lincoln Children's Zoo,Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
 v0578,"Lincoln City Libraries meeting rooms (Bennett Martin, Anderson, Gere)",Lincoln,NE,Lancaster County,light,no,,,,,,,,,,,,,,,,,,,,,,,,
