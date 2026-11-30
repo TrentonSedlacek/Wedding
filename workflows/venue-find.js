@@ -74,6 +74,8 @@ for (const r of results) for (const c of r.candidates) seen.set(norm(c.name) + '
 const searches = results.reduce((n, r) => n + (r.searches_used || 0), 0)
 log(`Find: ${seen.size} distinct candidates from ${results.length} of ${jobs.length} agents; ${searches} searches reported`)
 
+if (A.skip_critic) return { region: A.region, agents: results.map(r => ({ key: r.key, candidates: r.candidates.length, searches: r.searches_used, blocked: r.blocked || [], notes: (r.notes || '').slice(0, 240) })), distinct: seen.size, searches, gaps: [] }
+
 phase('Gaps')
 const main = results.filter(r => !r.extra)
 const mainSeen = new Map()
