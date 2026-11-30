@@ -1,0 +1,2792 @@
+{
+ "region": "the outer counties within an hour of Omaha: Washington, Burt, Dodge, Colfax, Saunders, Cass, Otoe and Nemaha counties in Nebraska, and Harrison, Monona, Shelby, Mills and Fremont counties in Iowa",
+ "agents": [
+  {
+   "key": "washington-burt",
+   "candidates": [
+    {
+     "name": "Northern Lights Venue",
+     "town": "Fort Calhoun NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/northern-lights-venue",
+     "address": "310 North 14th Street, Fort Calhoun, NE 68023",
+     "website": "https://www.northernlightsvenue.com/",
+     "note": "Banquet hall, barn, patio. Main area holds 250, smaller space 50 per city list."
+    },
+    {
+     "name": "American Legion (Fort Calhoun)",
+     "town": "Fort Calhoun NE",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "1311 Court Street, Fort Calhoun, NE 68023",
+     "note": "City list: basement holds 90, upstairs 80. Phone 402-468-4250."
+    },
+    {
+     "name": "Schwertley Hall (St. John's)",
+     "town": "Fort Calhoun NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "203 N. 12th Street, Fort Calhoun, NE 68023",
+     "note": "Parish hall, holds 300 per city list. Phone 402-468-5348."
+    },
+    {
+     "name": "Fort Calhoun Fire Hall",
+     "town": "Fort Calhoun NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "602 N 14th St, Fort Calhoun, NE 68023",
+     "note": "Holds 40-50 per city list."
+    },
+    {
+     "name": "Harvest Design Co. Boutique & Event Space",
+     "town": "Fort Calhoun NE",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "925 N. 13th Street, Fort Calhoun, NE 68023",
+     "website": "harvestdesignco.shop",
+     "note": "900 sq ft room seats 40 per city list."
+    },
+    {
+     "name": "Autumn Point (meeting rooms)",
+     "town": "Fort Calhoun NE",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "501 N 13th St, Fort Calhoun, NE 68023",
+     "note": "Three rooms for 10, 20, 40 per city list. Small; likely not a wedding space."
+    },
+    {
+     "name": "Fort Atkinson State Historical Park (Theater Room)",
+     "town": "Fort Calhoun NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "201 S 7th St, Fort Calhoun, NE 68023",
+     "note": "Theater room listed as rentable; contact 402-468-5611. Park grounds and fort not checked for events."
+    },
+    {
+     "name": "Fort Calhoun High School (auxiliary gym, library)",
+     "town": "Fort Calhoun NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.fortcalhoun.org/meeting-and-party-spaces",
+     "address": "5876 County Rd P43, Fort Calhoun, NE 68023",
+     "note": "Auxiliary gym holds 200 per city list."
+    },
+    {
+     "name": "Fort Calhoun city pavilion",
+     "town": "Fort Calhoun NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fortcalhoun.org/wp-content/uploads/2021/11/PAVILION-RENTAL-FORM-1.pdf",
+     "note": "City rents it through City Hall 402-468-5303. Location not seen."
+    },
+    {
+     "name": "Fort Calhoun Community Building",
+     "town": "Fort Calhoun NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fortcalhoun.org/?p=2426",
+     "address": "124 S. 11th, Fort Calhoun, NE",
+     "note": "Address and phone 402-468-5591 came from a search result summary of the city facilities page; the fetched page did not show it."
+    },
+    {
+     "name": "Washington County Museum",
+     "town": "Fort Calhoun NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitnebraska.com/fort-calhoun/washington-county-museum",
+     "note": "Event use not checked."
+    },
+    {
+     "name": "Red Barn Chapel",
+     "town": "Blair NE",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/red-barn-chapel",
+     "address": "16512 County Road 18, Blair, NE 68008",
+     "note": "1909 barn on about 80 acres per listings."
+    },
+    {
+     "name": "South Creek Wedding and Events",
+     "town": "Blair NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://omaha.com/places/business_4000119906.html",
+     "address": "715 Grant St., Blair, NE 68008",
+     "note": "Indoor and outdoor venue, farm-to-table catering, bar. Listing may be old (a search summary said March 2019)."
+    },
+    {
+     "name": "The River Wilds Golf Club",
+     "town": "Blair NE",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://nebraskapassport.com/blair/river-wilds-golf-club",
+     "address": "14002 N. US Hwy 75, Blair, NE",
+     "note": "Eventective lists it at capacity 200; no wedding text seen."
+    },
+    {
+     "name": "Blair city park shelters (Lions Park, Steyer Park, Black Elk-Neihardt Park)",
+     "town": "Blair NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.blairne.gov/1232/Shelters-Depot",
+     "note": "Large shelters reserved at City Hall 402-426-4191."
+    },
+    {
+     "name": "Depot in the Park (Lions Park)",
+     "town": "Blair NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.blairne.gov/1232/Shelters-Depot",
+     "note": "Historic depot rentable for family and community events."
+    },
+    {
+     "name": "Generations Park Amphitheater",
+     "town": "Blair NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.blairne.gov/1232/Shelters-Depot",
+     "note": "Public rental via City Hall."
+    },
+    {
+     "name": "Blair Public Library meeting rooms",
+     "town": "Blair NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://libraries.ne.gov/blair/about-us/policies/meeting-room-policy",
+     "note": "Small rooms; conference room holds 12."
+    },
+    {
+     "name": "Holiday Inn Express Blair",
+     "town": "Blair NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/it-IT/blair/hotel/holiday-inn-express-blair/venue-15673a88-7e35-4e73-921f-43981f519515",
+     "note": "Route 30; listing says no food or beverage on site."
+    },
+    {
+     "name": "Rodeway Inn Blair",
+     "town": "Blair NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cvent.com/venues/blair/hotel/rodeway-inn-blair/venue-7cf08b6c-3467-4dd9-bbf2-6e5bd4ab371a",
+     "address": "1355 S Highway 30, Blair, NE 68008",
+     "note": "No event space seen."
+    },
+    {
+     "name": "La Parola al Lago Events Center (Summit Lake Mining Company)",
+     "town": "Tekamah NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/la-parola-al-lago-events-center-tekamah-ne-2082317",
+     "address": "2800 County Road G, Tekamah, NE",
+     "note": "Lakeside venue with restaurant and bar; Knot lists 0-50 guest capacity."
+    },
+    {
+     "name": "Chatterbox Brews",
+     "town": "Tekamah NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "yes",
+     "evidence_url": "https://startpage.mapquest.com/us/nebraska/chatterbox-brews-375303561",
+     "address": "203 S 13th St, Tekamah, NE",
+     "note": "Advertises event space for weddings and rehearsal dinners per a search result snippet; page itself not fetched."
+    },
+    {
+     "name": "Dubliner Pub (Tekamah)",
+     "town": "Tekamah NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/tekamah-ne/wedding-venues",
+     "note": "Search summary said 120-person capacity with full bar; not verified on page. Location in Tekamah unconfirmed."
+    },
+    {
+     "name": "Tekamah City Auditorium",
+     "town": "Tekamah NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://npgallery.nps.gov/AssetDetail/NRIS/100002164",
+     "address": "1315 K Street, Tekamah, NE",
+     "note": "Historic Art Deco city building. A MapQuest entry showed it as closed; check status."
+    },
+    {
+     "name": "Burt County Museum (E.C. Houston House)",
+     "town": "Tekamah NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://magazine.outdoornebraska.gov/tag/tekamah/",
+     "address": "319 N. 13th St, Tekamah, NE",
+     "note": "Event use not checked."
+    },
+    {
+     "name": "Pheasant Bonanza",
+     "town": "Tekamah NE",
+     "category": "barn_farm",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/tekamah-ne/party-event-venues/",
+     "address": "3097 County Road O, Tekamah, NE",
+     "note": "Hunting lodge and club; listed on Eventective party venues."
+    },
+    {
+     "name": "Summit Lake State Recreation Area",
+     "town": "Tekamah NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://magazine.outdoornebraska.gov/tag/tekamah/",
+     "note": "Just west of Tekamah. Shelter not confirmed."
+    },
+    {
+     "name": "Pelican Point State Recreation Area",
+     "town": "Tekamah NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://magazine.outdoornebraska.gov/tag/tekamah/",
+     "note": "About nine miles northeast of Tekamah, has a picnic shelter per summary."
+    },
+    {
+     "name": "ANBE Events",
+     "town": "Herman NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/anbe-events/f278fcb17a8163dc.html",
+     "note": "Banquet hall and lounge in a historic building. Eventective capacity 100."
+    },
+    {
+     "name": "Swedish Heritage Center",
+     "town": "Oakland NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitnebraska.com/oakland/swedish-heritage-center",
+     "address": "301 N. Charde Ave, Oakland, NE 68045",
+     "note": "Former church building; basement meeting space per a blog. Rental unconfirmed. Phone 402-685-5652."
+    },
+    {
+     "name": "Kennard Auditorium",
+     "town": "Kennard NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.washingtoncountyne.gov/_files/ugd/a8784f_0fb6513da4234a35bad182398db90b52.pdf",
+     "note": "Named in a county document per a search summary; I did not read the PDF. Rental unknown."
+    },
+    {
+     "name": "Grace United Methodist Church (Kennard)",
+     "town": "Kennard NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.washingtoncountyne.gov/_files/ugd/a8784f_0fb6513da4234a35bad182398db90b52.pdf",
+     "address": "418 W. 2nd Street, Kennard, NE",
+     "note": "From a search summary of a county directory; I did not read the PDF."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Fort Calhoun NE",
+     "how": "Web search, Zola/Eventective, the city's Meeting & Party Spaces page and a Here Comes the Guide page.",
+     "found": 11
+    },
+    {
+     "town": "Blair NE",
+     "how": "Two searches plus Eventective, city park/shelter page, Cvent and omaha.com listings. The Blair-Washington Chamber site was not reached.",
+     "found": 9
+    },
+    {
+     "town": "Kennard NE",
+     "how": "One combined search and Eventective meeting-venue page. Only a summary of a county PDF names places here.",
+     "found": 2
+    },
+    {
+     "town": "Washington NE",
+     "how": "Included in a combined search; no hall, venue or rental page found.",
+     "found": 0
+    },
+    {
+     "town": "Arlington NE",
+     "how": "One search; the one named venue (Venue 1883) is in Plattsmouth, not Arlington, so it is excluded. No local venue found.",
+     "found": 0
+    },
+    {
+     "town": "Herman NE",
+     "how": "Eventective and WeddingWire via a search.",
+     "found": 1
+    },
+    {
+     "town": "Fontanelle NE",
+     "how": "Included in a combined search; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Tekamah NE",
+     "how": "Three searches plus Eventective, Knot, NPS and Outdoor Nebraska pages.",
+     "found": 9
+    },
+    {
+     "town": "Craig NE",
+     "how": "Included in a combined search; Eventective results for Craig were 25 to 40 miles away. Nothing local.",
+     "found": 0
+    },
+    {
+     "town": "Oakland NE",
+     "how": "One search plus Eventective pages; only the Swedish Heritage Center turned up.",
+     "found": 1
+    }
+   ],
+   "searches_used": 17,
+   "blocked": [
+    "theknot.com (403 on fetch)",
+    "omaha.com (403 on one fetch; a second fetch worked)",
+    "mdwiki.org Tekamah Auditorium page not read",
+    "washingtoncountyne.gov PDFs unreadable (compressed binary)"
+   ],
+   "notes": "Eventective and Zola listings show almost no places in these towns. Venue 1883 is in Plattsmouth, not Arlington, and was left out. VFW Post 2503 (two banquet rooms, per Eventective) was left out because its town is unclear. Hotel Indigo Fort Calhoun was not confirmed. Oakland, Craig, Washington, Fontanelle and Arlington have no confirmed venues; their village halls, churches and fraternal halls were not found and need a direct search. The Blair chamber, Blair churches and fraternal lodges, and the Washington County Fairgrounds were not checked."
+  },
+  {
+   "key": "dodge-colfax",
+   "candidates": [
+    {
+     "name": "Woodcliff Community Center",
+     "town": "Fremont NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://woodcliffcommunitycenter.squarespace.com",
+     "address": "980 County Road W, Fremont, NE 68025",
+     "website": "https://woodcliffcommunitycenter.squarespace.com",
+     "note": "Lakefront venue; its own site says weddings; phone 402-909-3232"
+    },
+    {
+     "name": "Heartland Country Barn",
+     "town": "Fremont NE",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/biz/heartland-country-barn/f8e408dff0c81c15.html",
+     "note": "Timber-frame barn listed on WeddingWire and Eventective as a wedding venue"
+    },
+    {
+     "name": "The May Brothers Building (East Wing)",
+     "town": "Fremont NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/fremont-ne/the-may-brothers-building-701282.html",
+     "address": "105 E 6th St, Fremont, NE",
+     "note": "East Wing private room, listing says it suits a small wedding"
+    },
+    {
+     "name": "Fremont Golf Club",
+     "town": "Fremont NE",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/fremont-ne/wedding-venues/",
+     "note": "Clubhouse with non-member wedding room fee listed on The Knot and Eventective"
+    },
+    {
+     "name": "Tin Lizzy Tavern",
+     "town": "Fremont NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/fremont-ne/wedding-venues/",
+     "note": "Bar listed on Eventective; unclear if it has a private room"
+    },
+    {
+     "name": "Calvin Crest Camp Conference & Retreat Center",
+     "town": "Fremont NE",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/fremont-ne/party-event-venues",
+     "note": "Listed as a conference and retreat center in Fremont area; not confirmed which town"
+    },
+    {
+     "name": "Blackstone Meatball",
+     "town": "Fremont NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/fremont-ne/party-event-venues",
+     "note": "Listing says indoor and outdoor private space for up to 130; city of location not confirmed"
+    },
+    {
+     "name": "Fremont City Auditorium (East Community Room)",
+     "town": "Fremont NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://fremontne.gov/871/Facility-Rentals",
+     "address": "925 N Broad St, Fremont, NE 68025",
+     "website": "https://fremontne.gov/871/Facility-Rentals",
+     "note": "City page lists wedding receptions among past events; book via Parks & Rec 402-727-2634"
+    },
+    {
+     "name": "Fremont West Community Room",
+     "town": "Fremont NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fremontne.gov/871/Facility-Rentals",
+     "website": "https://fremontne.gov/871/Facility-Rentals",
+     "note": "City rental; address not seen"
+    },
+    {
+     "name": "Christensen Field Main Arena",
+     "town": "Fremont NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fremontne.gov/871/Facility-Rentals",
+     "website": "https://fremontne.gov/871/Facility-Rentals",
+     "note": "City rental; address not seen"
+    },
+    {
+     "name": "Fremont city Meeting Room (Parks & Rec rental)",
+     "town": "Fremont NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fremontne.gov/871/Facility-Rentals",
+     "note": "Listed as a rentable facility; location not seen"
+    },
+    {
+     "name": "Fremont Lakes State Recreation Area (Group Lodge)",
+     "town": "Fremont NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://local.aarp.org/place/fremont-lakes-state-recreation-area-fremont-ne.html",
+     "address": "4349 W. State Lakes Road, Fremont, NE",
+     "note": "Group lodge reservations 402-471-1414 per search results"
+    },
+    {
+     "name": "Wikert Event Center, Midland University",
+     "town": "Fremont NE",
+     "category": "college",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://alumni.midlandu.edu/node/2541",
+     "address": "900 N. Clarkson St., Fremont, NE 68025",
+     "note": "Hosts university and private open house events; wedding rental not confirmed"
+    },
+    {
+     "name": "Holiday Inn Express Fremont",
+     "town": "Fremont NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cvent.com/venues/-/hotel/holiday-inn-express-fremont/venue-0b206a8b-6fd2-4d35-8d5d-d660c415603a",
+     "note": "Meeting rooms, about 2,400 sq ft total per Cvent"
+    },
+    {
+     "name": "Fairfield Inn & Suites Fremont",
+     "town": "Fremont NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/fremont/hotel/fairfield-inn-suites-fremont/venue-dabdf00c-7fd3-496d-a924-ad13cd9c16e6",
+     "address": "2410 North Yager Rd, Fremont, NE 68025",
+     "note": "Small meeting room"
+    },
+    {
+     "name": "Baymont by Wyndham Fremont",
+     "town": "Fremont NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cvent.com/venues/fremont/hotel/baymont-by-wyndham-fremont/venue-8e1214be-afe7-42a5-bf1f-1a84f049f6b3",
+     "note": "Meeting room for about 30"
+    },
+    {
+     "name": "Rodeway Inn Fremont",
+     "town": "Fremont NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.travelagewest.com/Hotels/Fremont-NE/Rodeway-Inn-Fremont/Meetings-Events-p60720826",
+     "note": "One meeting room, about 35 reception style"
+    },
+    {
+     "name": "Mohr Auditorium",
+     "town": "Scribner NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.scribner-ne.gov/venues/",
+     "address": "650 County Road 13 Boulevard, Scribner, NE 68057",
+     "website": "https://www.scribner-ne.gov/venues/",
+     "note": "Capacity 450; only wedding hint is photo filenames on the city page; book 402-664-3231"
+    },
+    {
+     "name": "Scribner Community Center",
+     "town": "Scribner NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.scribner-ne.gov/venues/",
+     "address": "530 Main Street, Scribner, NE 68057",
+     "website": "https://www.scribner-ne.gov/venues/",
+     "note": "City-rentable, tables and kitchen equipment listed"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Fremont NE",
+     "how": "Zola/Eventective/WeddingWire result searches, Fremont city facility rental and Parks pages, Cvent hotel listings, one search on Woodcliff/state recreation area/Midland, one on restaurants and fraternal halls. No fraternal halls, churches or park shelters surfaced; not covered.",
+     "found": 17
+    },
+    {
+     "town": "Inglewood NE",
+     "how": "Included in a combined search with Ames, Winslow, Nickerson; no results for Inglewood.",
+     "found": 0
+    },
+    {
+     "town": "Nickerson NE",
+     "how": "Combined search; only Zola directory pages, no named venue seen.",
+     "found": 0
+    },
+    {
+     "town": "Winslow NE",
+     "how": "Combined search; only an Eventective barn about 12 miles away with no name or town, not counted.",
+     "found": 0
+    },
+    {
+     "town": "Ames NE",
+     "how": "Combined search; Zola snippet names Northern Lights Venue as an Ames listing but I did not verify its location, so not counted.",
+     "found": 0
+    },
+    {
+     "town": "Hooper NE",
+     "how": "Dedicated search; no venue in Hooper itself, only Zola/Eventective pages for nearby venues.",
+     "found": 0
+    },
+    {
+     "town": "North Bend NE",
+     "how": "Dedicated search; results were venues in other towns. Roca Berry Farm and Bliss Barn at Sherwood Forest appeared but locations were not confirmed.",
+     "found": 0
+    },
+    {
+     "town": "Scribner NE",
+     "how": "Dedicated search plus fetch of the city venues page.",
+     "found": 2
+    },
+    {
+     "town": "Uehling NE",
+     "how": "Combined search with Rogers; nothing in town, only aggregator listings for other towns.",
+     "found": 0
+    },
+    {
+     "town": "Rogers NE",
+     "how": "Combined search with Uehling; nothing in town.",
+     "found": 0
+    }
+   ],
+   "searches_used": 11,
+   "blocked": [],
+   "notes": "Small towns mostly returned only aggregator pages for other towns. Leads to check later: Northern Lights Venue (Ames?), Roca Berry Farm and Bliss Barn at Sherwood Forest (near North Bend?), Prairie Loft facility rental (prairieloft.org, location not confirmed). Fremont churches, fraternal halls, restaurants with private rooms, and park shelters were not found; the Fremont chamber directory was not fetched."
+  },
+  {
+   "key": "saunders",
+   "candidates": [
+    {
+     "name": "Quarry Oaks Golf Club",
+     "town": "Ashland NE",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/quarry-oaks-ashland-ne-2099668",
+     "note": "WeddingWire/Knot say ceremony and reception, two event spaces, outside vendors allowed; Eventective capacity 225"
+    },
+    {
+     "name": "Ashland Golf Club",
+     "town": "Ashland NE",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "address": "16119 Hwy 6, Ashland NE",
+     "evidence_url": "https://www.theknot.com/marketplace/ashland-golf-club-ashland-ne-555316",
+     "note": "Site says venue for outings, banquets and weddings"
+    },
+    {
+     "name": "Iron Horse Golf Club",
+     "town": "Ashland NE",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "address": "900 Clubhouse Drive, Ashland NE",
+     "evidence_url": "https://www.cvent.com/venues/ashland/golf-course/iron-horse-golf-club/venue-305851db-0de8-4d78-a597-80466eaaee43",
+     "note": "Cvent meeting room, standing capacity 200; seen in one source only"
+    },
+    {
+     "name": "Ashland Brewing Company",
+     "town": "Ashland NE",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://nebraskapassport.com/ashland/ashland-brewing-company",
+     "note": "Listing describes private dining/event/meeting spaces and rooftop deck"
+    },
+    {
+     "name": "Eugene T. Mahoney State Park (Crete Carrier Riverview Lodge, Peter Kiewit Lodge)",
+     "town": "Ashland NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/eugene-t-mahoney-state-park-ashland-ne-536073",
+     "note": "Riverview Lodge 11,600 sq ft, hosts weddings; outdoor ceremonies allowed; lodge reservations 402-944-2523 ext 7327"
+    },
+    {
+     "name": "Ashland Community Resource Center (library community rooms)",
+     "town": "Ashland NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://ashland-ne.com/vnews/display.v/SEC/Residents%7CCommunity%20Resource%20Center%20Room%20Rentals",
+     "note": "Rooms rentable, largest seats about 150; city site redirects to cityofashlandne.gov; page itself not fetched"
+    },
+    {
+     "name": "The Elm",
+     "town": "Ceresco NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "address": "440 E. Elm St, Ceresco NE",
+     "evidence_url": "https://eventective.com/ceresco-ne/the-elm-761582.html",
+     "note": "Eventective: weddings, corporate, proms; capacity 145; no website seen"
+    },
+    {
+     "name": "FarmHouse Event Center",
+     "town": "Wahoo NE",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "address": "995 County Road 20, Wahoo NE",
+     "evidence_url": "https://eventective.com/wahoo-ne/farmhouse-event-center-702084.html",
+     "note": "Eventective capacity 200; BBB shows a Fremont address, so location unconfirmed"
+    },
+    {
+     "name": "Wahoo Heritage Inn",
+     "town": "Wahoo NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "address": "950 N Chestnut St, Wahoo NE 68066",
+     "evidence_url": "https://www.cvent.com/venues/wahoo/hotel/wahoo-heritage-inn/venue-a4cef064-4b06-4c02-919b-4c2ca9b8a182",
+     "note": "One meeting room, about 100 banquet, onsite catering"
+    },
+    {
+     "name": "Clint Johannes Education Building, Lake Wanahoo",
+     "town": "Wahoo NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "address": "1655 County Road 16, Wahoo NE",
+     "evidence_url": "https://lpnnrd.org/wp-content/uploads/2026/04/Education-Building-Info-2026.pdf",
+     "note": "Rentable by reservation through Lower Platte North NRD, 402-443-4675"
+    },
+    {
+     "name": "Saunders County Fairgrounds",
+     "town": "Wahoo NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "635 East 1st Street, Wahoo NE",
+     "evidence_url": "https://nebraskapassport.com/wahoo/saunders-county-fairgrounds",
+     "note": "Building rental not confirmed"
+    },
+    {
+     "name": "Hilltop Country Club",
+     "town": "Wahoo NE",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.wahoo.ne.us/vimages/shared/vnews/stories/6258913929ef4/Map of Businesses Tri Fold Version 2022.pdf",
+     "note": "Named on city business map, address 1740 County Rd per search summary; PDF not opened"
+    },
+    {
+     "name": "Wahoo Civic Center",
+     "town": "Wahoo NE",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "address": "Wahoo NE",
+     "evidence_url": "https://wahoo.socs.net/vimages/shared/vnews/stories/691395fe78d93/Civic Center Fact Sheet_20251210.pdf",
+     "note": "City-owned former high school with senior center; PDF unreadable, event rental not confirmed"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Wahoo NE",
+     "how": "Venue searches, Eventective pages, Cvent, county and NRD pages",
+     "found": 6
+    },
+    {
+     "town": "Ashland NE",
+     "how": "Venue and hall searches, Knot, Eventective, state park search",
+     "found": 6
+    },
+    {
+     "town": "Ceresco NE",
+     "how": "Named search plus Eventective listing",
+     "found": 1
+    },
+    {
+     "town": "Yutan NE",
+     "how": "Combined search with Weston, Malmo, Memphis; only aggregator pages",
+     "found": 0
+    },
+    {
+     "town": "Leshara NE",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Mead NE",
+     "how": "Venue and hall search; results were nearby towns only",
+     "found": 0
+    },
+    {
+     "town": "Memphis NE",
+     "how": "Combined search; aggregator pages only",
+     "found": 0
+    },
+    {
+     "town": "Wann NE",
+     "how": "Not searched individually",
+     "found": 0
+    },
+    {
+     "town": "Cedar Bluffs NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Colon NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Ithaca NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Weston NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Malmo NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Morse Bluff NE",
+     "how": "Combined search; aggregators only",
+     "found": 0
+    },
+    {
+     "town": "Prague NE",
+     "how": "Named search for halls and Sokol, plus Eventective page; none listed in Prague",
+     "found": 0
+    }
+   ],
+   "searches_used": 14,
+   "blocked": [
+    "theknot.com (403 on fetch)",
+    "www.wahoo-ne.com (host not resolvable)",
+    "cityofashlandne.gov (404 on fetch)",
+    "wahoo.socs.net Civic Center PDF (unreadable)"
+   ],
+   "notes": "Small villages (Yutan, Mead, Memphis, Weston, Malmo, Colon, Ithaca, Cedar Bluffs, Morse Bluff, Prague, Leshara, Wann) returned only aggregator listings for other towns. Their village halls, churches, fraternal halls, Czech/Sokol halls and fire halls were not found and need direct village office or church lookups. Not searched: Wahoo churches and fraternal halls (VFW, Legion, Sokol), Wahoo restaurants and bars, Ashland churches and Legion hall. Eventective listing for American Legion Post 32 is in Papillion, not Ashland. Venues like Countryside Venue and Valley Venue (Valley), Roca Ridge Events (Roca), Lilac Hill (Louisville), and Venues at The Granary (Ralston) are outside my towns, so another agent should cover them."
+  },
+  {
+   "key": "cass",
+   "candidates": [
+    {
+     "name": "Plattsmouth Community/Senior Center",
+     "town": "Plattsmouth",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/13546/plattsmouth-community-center/",
+     "address": "308 S 18th St, Plattsmouth, NE 68048",
+     "note": "Listed on Wedding Spot with wedding pricing; also in Visit Cass County group facilities."
+    },
+    {
+     "name": "Rock Hill Windmill Event Center",
+     "town": "Plattsmouth",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/rock-hill-windmill-event-center",
+     "address": "5910 Ranch Rd, Plattsmouth, NE 68048",
+     "note": "Visit Cass County lists it at 2910 Ranch Road; addresses conflict."
+    },
+    {
+     "name": "Venue 1883",
+     "town": "Plattsmouth",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/venue-1883",
+     "note": "Historic estate listed on Zola for weddings. No address seen."
+    },
+    {
+     "name": "The Main Event",
+     "town": "Plattsmouth",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "410 Main St, Plattsmouth, NE 68048",
+     "note": "Also appears on Eventective wedding venue listings."
+    },
+    {
+     "name": "Shindigs",
+     "town": "Plattsmouth",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "209 S. 23rd St, Plattsmouth, NE 68048",
+     "note": "Same address as Plattsmouth Eagles Club on the Eat & Drink list; possibly the same building."
+    },
+    {
+     "name": "Plattsmouth Eagles Club",
+     "town": "Plattsmouth",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "address": "209 S 23rd St, Plattsmouth, NE 68048",
+     "note": "Rental not confirmed."
+    },
+    {
+     "name": "Plattsmouth VFW Post 2543",
+     "town": "Plattsmouth",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "510 1st Ave, Plattsmouth, NE 68048",
+     "note": "Listed as VFW hall with dining and group space."
+    },
+    {
+     "name": "Bay Hills Golf Club at Buccaneer Bay",
+     "town": "Plattsmouth",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory/bay-hills-at-buccaneer-bay/",
+     "address": "3200 Buccaneer Blvd, Plattsmouth, NE 68048",
+     "note": "Event directory lists a banquet room for up to 70 guests; weddings not confirmed. Phone seen: 402-298-8191. Located in Buccaneer Bay area."
+    },
+    {
+     "name": "Lake Ridge Golf Course and Sports Bar",
+     "town": "Plattsmouth",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "1536 Country Club Circle, Plattsmouth, NE 68048"
+    },
+    {
+     "name": "DJ's Dugout",
+     "town": "Plattsmouth",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "2405 Oakhill Road, Plattsmouth, NE 68048",
+     "note": "Group Facilities tag."
+    },
+    {
+     "name": "Godfather's Pizza (Plattsmouth)",
+     "town": "Plattsmouth",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "132 S. 6th Street, Plattsmouth, NE 68048",
+     "note": "Group Facilities tag; weak lead."
+    },
+    {
+     "name": "SCC Learning Center - Plattsmouth",
+     "town": "Plattsmouth",
+     "category": "college",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "537 Main St., Plattsmouth, NE 68048",
+     "note": "Weak lead."
+    },
+    {
+     "name": "La Catrina Mexican Grill & Bar",
+     "town": "Plattsmouth",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "address": "542 Main Street, Plattsmouth, NE 68048",
+     "note": "No private room noted; weak lead."
+    },
+    {
+     "name": "Lilac Hill Wedding and Event Center",
+     "town": "Louisville",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/nebraska/lilac-hill-wedding-and-event-center",
+     "address": "14704 156th Street, Louisville, NE 68037"
+    },
+    {
+     "name": "Sparks Barn",
+     "town": "Louisville",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/wedding-venues/sparks-barn",
+     "address": "13817 108th Street, Louisville, NE",
+     "note": "Address from a search summary; confirm."
+    },
+    {
+     "name": "Louisville Community Center",
+     "town": "Louisville",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "423 Elm St, Louisville, NE 68037"
+    },
+    {
+     "name": "Good Times Saloon",
+     "town": "Louisville",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "225 N Main St, Louisville, NE 68037",
+     "note": "Saloon with group space."
+    },
+    {
+     "name": "Platte River State Park (lodge, cabins, group facilities)",
+     "town": "Louisville",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "14421 346th St., Louisville, NE 68037",
+     "note": "Scott Lodge Restaurant is at the same address."
+    },
+    {
+     "name": "Louisville State Recreation Area",
+     "town": "Louisville",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "15810 Highway 50, Louisville, NE 68037"
+    },
+    {
+     "name": "Camp Kitaki",
+     "town": "Louisville",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "14917 E. Park Hwy 66, Louisville, NE 68037",
+     "note": "Camp with group facilities."
+    },
+    {
+     "name": "Cass County Fairgrounds",
+     "town": "Weeping Water",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "8420 144th St, Weeping Water, NE 68463"
+    },
+    {
+     "name": "Weeping Water Community Center",
+     "town": "Weeping Water",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "note": "Named in the directory with no address."
+    },
+    {
+     "name": "The Farmhouse Lounge",
+     "town": "Weeping Water",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "note": "Named only; weak lead."
+    },
+    {
+     "name": "Weeping Water City Lakes",
+     "town": "Weeping Water",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/lodging/",
+     "address": "100 North Clinton St., Weeping Water, NE 68463",
+     "note": "Shelter rental not confirmed."
+    },
+    {
+     "name": "E.L. McDonald Community Center",
+     "town": "Greenwood",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "218 U.S. 6, Greenwood, NE 68366"
+    },
+    {
+     "name": "Murray Town Hall",
+     "town": "Murray",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://murraynebraska.com/",
+     "address": "106 Main Street, Murray, NE",
+     "note": "Used for public meetings; rental not confirmed."
+    },
+    {
+     "name": "Murray Bar",
+     "town": "Murray",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "address": "104 E. Main, Murray, NE",
+     "note": "Weak lead."
+    },
+    {
+     "name": "WaConDa Woods & Gardens",
+     "town": "Union",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/waconda-woods-and-gardens-union-ne-2038289",
+     "address": "WaConDa Road, Union, NE 68455",
+     "note": "Cvent shows two conflicting street addresses; verify. Has indoor and outdoor space and on-site accommodations."
+    },
+    {
+     "name": "American Legion Auxiliary Hall (Union)",
+     "town": "Union",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "104 Main Street, Union, NE 68455",
+     "note": "A Union newsletter says it rents at reasonable rates for 4 to 8 hours."
+    },
+    {
+     "name": "Union Community Center",
+     "town": "Union",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "126 A Street, Union, NE 68455"
+    },
+    {
+     "name": "Slattery Vintage Estates and Heritage Hall",
+     "town": "Nehawka",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/7463/Heritage-Hall-at-Slattery-Vintage-Estates/",
+     "address": "8925 Adams Street, Nehawka, NE 68413",
+     "website": "https://visitcasscounty.com/gtprofiles/entry/1159/",
+     "note": "Vineyard, tasting room, glamping bungalows."
+    },
+    {
+     "name": "Manley Community Center",
+     "town": "Manley",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "115 Cherry Street, Manley, NE 68403"
+    },
+    {
+     "name": "Lofte Community Theatre",
+     "town": "Manley",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "15841 Manley Rd, Manley, NE 68463",
+     "note": "Community theatre with group facilities."
+    },
+    {
+     "name": "Cedar Creek Inn Bar & Grill",
+     "town": "Cedar Creek",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "104 East B Street, Cedar Creek, NE 68016",
+     "note": "Group capacity tag."
+    },
+    {
+     "name": "Bess Streeter Aldrich House and Gardens",
+     "town": "Elmwood",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "204 East F Street, Elmwood, NE 68349",
+     "note": "Also listed on Eventective wedding venue pages."
+    },
+    {
+     "name": "Elmwood Community Center",
+     "town": "Elmwood",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "144 1/2 N 4th St, Elmwood, NE 68349"
+    },
+    {
+     "name": "Elmwood G.A.R. Hall Veterans Museum",
+     "town": "Elmwood",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/listing/elmwood-g-a-r-hall-veterans-museum/",
+     "address": "124 East D Street, Elmwood, NE 68349",
+     "note": "Owned by American Legion 247. Rental not stated; contact listed on page."
+    },
+    {
+     "name": "The Quonset Bar & Grill",
+     "town": "Elmwood",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "126 South 4th Street, Elmwood, NE 68349",
+     "note": "Group capacity tag."
+    },
+    {
+     "name": "Grandpa's Woods Golf Course",
+     "town": "Elmwood",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "5505 310th Street, Elmwood, NE 68349"
+    },
+    {
+     "name": "Bliss Barn at Sherwood Forest",
+     "town": "Avoca",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/bliss-barn-at-sherwood-forest-avoca-ne-2094991",
+     "address": "13620 A Street, Avoca, NE 68307",
+     "note": "New venue; opening date reported inconsistently (fall 2025 or spring 2026)."
+    },
+    {
+     "name": "Avoca Town Hall",
+     "town": "Avoca",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/group-facilities/",
+     "address": "623 House St, Avoca, NE 68307"
+    },
+    {
+     "name": "Green Gables Inn at Greatful Acres",
+     "town": "Murdock",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://onlyinyourstate.com/nebraska/green-gables-at-greatful-acres-ne",
+     "address": "30312 Alvo Rd, Murdock, NE 68407",
+     "note": "1905 farmhouse inn, four bedrooms, on a former tree farm. A 2020 article gives a phone for hosting events (402-429-3648); wedding hosting not confirmed."
+    },
+    {
+     "name": "MMG - Madsen's Murdock Grill",
+     "town": "Murdock",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "address": "301 Nebraska St, Murdock, NE",
+     "note": "Weak lead."
+    },
+    {
+     "name": "Bailey's Local",
+     "town": "Eagle",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://visitcasscounty.com/directory-directory/categories/eat-drink/",
+     "address": "540 South 4th Street, Eagle, NE",
+     "note": "No private room noted; weak lead."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Plattsmouth NE",
+     "how": "1 web search for wedding venues, 1 for Legion/Eagles/VFW/K of C halls, 1 for Bay Hills and Venue 1883; fetched Eventective wedding list and the Visit Cass County Group Facilities and Eat & Drink directories.",
+     "found": 13
+    },
+    {
+     "town": "Louisville NE",
+     "how": "1 web search; fetched Eventective list and Visit Cass County directories.",
+     "found": 8
+    },
+    {
+     "town": "Weeping Water NE",
+     "how": "1 web search; fetched Eventective list and Visit Cass County directories. No dedicated wedding venue found.",
+     "found": 4
+    },
+    {
+     "town": "Greenwood NE",
+     "how": "1 web search; fetched Eventective list and Visit Cass County directories. No barn or venue in town; the only lead is the community center.",
+     "found": 1
+    },
+    {
+     "town": "Murray NE",
+     "how": "1 web search; read search results from the village site. No rentable hall confirmed.",
+     "found": 2
+    },
+    {
+     "town": "South Bend NE",
+     "how": "1 web search shared with Alvo; Eventective and Zola pages only. No venue in town found.",
+     "found": 0
+    },
+    {
+     "town": "Union NE",
+     "how": "Searches on Nehawka/Union and Legion halls; Visit Cass County directory.",
+     "found": 3
+    },
+    {
+     "town": "Murdock NE",
+     "how": "2 web searches (village hall/Legion, then Green Gables Inn); Visit Cass County directories.",
+     "found": 2
+    },
+    {
+     "town": "Alvo NE",
+     "how": "1 web search shared with South Bend; only distant venues surfaced. None in town found.",
+     "found": 0
+    },
+    {
+     "town": "Nehawka NE",
+     "how": "1 web search shared with Union; Slattery Vintage Estates found on Wedding Spot and Visit Cass County.",
+     "found": 1
+    },
+    {
+     "town": "Manley NE",
+     "how": "Visit Cass County Group Facilities directory only; no separate search.",
+     "found": 2
+    },
+    {
+     "town": "Cedar Creek NE",
+     "how": "1 web search; Visit Cass County directory. Listing sites mention an unnamed rustic venue, which I could not identify or locate.",
+     "found": 1
+    },
+    {
+     "town": "Elmwood NE",
+     "how": "1 web search for community building/Legion; Visit Cass County listing for the G.A.R. Hall and directories.",
+     "found": 5
+    },
+    {
+     "town": "Avoca NE",
+     "how": "1 web search; Visit Cass County directory.",
+     "found": 2
+    },
+    {
+     "town": "Eagle NE",
+     "how": "1 web search; Visit Cass County Eat & Drink directory. No village hall rental page found.",
+     "found": 1
+    },
+    {
+     "town": "Buccaneer Bay NE",
+     "how": "1 web search on Bay Hills golf clubhouse; Visit Cass County listing.",
+     "found": 1
+    },
+    {
+     "town": "Beaver Lake NE",
+     "how": "1 combined search with Lake Waconda, which returned nothing relevant; no separate search.",
+     "found": 0
+    },
+    {
+     "town": "Lake Waconda NE",
+     "how": "Same combined search as Beaver Lake, nothing relevant. WaConDa Woods & Gardens is counted under Union.",
+     "found": 0
+    }
+   ],
+   "searches_used": 17,
+   "blocked": [
+    "theknot.com and weddingwire.com were not fetched; read only from search results."
+   ],
+   "notes": "I did not run one search per town, to stay inside the 18-search budget. Searches were shared across small neighbouring towns, and fetches of Eventective and Visit Cass County directory pages did most of the work. Most candidates have markets_weddings unknown because the directories do not say whether a place hosts weddings. Some addresses conflict: Rock Hill Windmill is 5910 Ranch Rd on one site and 2910 Ranch Road on another, and WaConDa has two Cvent addresses. Eventective venues in Springfield, Roca, Bennet, Ashland, Valley and Nebraska City turned up and belong to other agents' towns. Not checked for fire halls, church halls, village halls in Alvo, South Bend, Nehawka or Eagle, or Cass County state park facilities beyond Platte River State Park. Venues at the Granary was named in searches, but its town was unclear (a listing site says Omaha), so it is left out."
+  },
+  {
+   "key": "otoe-fremont-ia",
+   "candidates": [
+    {
+     "name": "Lied Lodge at Arbor Day Farm",
+     "town": "Nebraska City NE",
+     "category": "hotel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://arbordayfarm.org/weddings/documents/wedding-brochure.pdf",
+     "address": "2700 Sylvan Road, Nebraska City, NE 68410",
+     "website": "https://www.arbordayfarm.org/accommodations/",
+     "note": "Rosenow Room and Heart-Shaped Lawn named in brochure; 140 rooms"
+    },
+    {
+     "name": "Red Gala",
+     "town": "Nebraska City NE",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.weddingwire.com/c/ne-nebraska/nebraska-city/wedding-venues/11-vendors.html",
+     "address": "",
+     "website": "",
+     "note": "Listed as Nebraska City on WeddingWire and Eventective; WeddingWire description suggested Omaha, so location unconfirmed. Directory lists Red Gala Events, possibly planner."
+    },
+    {
+     "name": "Kimmel Orchard & Vineyard",
+     "town": "Nebraska City NE",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": "Orchard and winery; event rental not confirmed"
+    },
+    {
+     "name": "Union Orchard",
+     "town": "Nebraska City NE",
+     "category": "barn_farm",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Arbor Lodge State Historical Park",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": "Historic mansion and gardens; private rental not confirmed"
+    },
+    {
+     "name": "Whispering Pines Bed & Breakfast",
+     "town": "Nebraska City NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/stay",
+     "address": "",
+     "website": "https://bbwhisperingpines.com/",
+     "note": ""
+    },
+    {
+     "name": "Holiday Inn Express",
+     "town": "Nebraska City NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/stay",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Deluxe Inn",
+     "town": "Nebraska City NE",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/stay",
+     "address": "",
+     "website": "",
+     "note": "Motel, lodging only as far as seen"
+    },
+    {
+     "name": "Hidden Falls Cabin & RV Park",
+     "town": "Nebraska City NE",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/stay",
+     "address": "",
+     "website": "https://www.hiddenfallscabinsrvpark.com/",
+     "note": ""
+    },
+    {
+     "name": "Catron Camp & Retreat Center",
+     "town": "Nebraska City NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": "Camp and retreat center, likely rents space"
+    },
+    {
+     "name": "Kimmel Harding Nelson Center for the Arts",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Porter's and Timber's (Arbor Day Farm restaurants)",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": "Part of Arbor Day Farm"
+    },
+    {
+     "name": "Sapp Bros./Apple Barrel Restaurant",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Valentino's",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "The Keeping Room Cafe",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Little Ted's Pub & Grill",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "City Tap House",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Lorton Lounge",
+     "town": "Nebraska City NE",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Nebraska City Eagles FOE #968",
+     "town": "Nebraska City NE",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/eat",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Knights of Columbus 3152",
+     "town": "Nebraska City NE",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Wildwood Golf Course",
+     "town": "Nebraska City NE",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "The Golf Club at Table Creek",
+     "town": "Nebraska City NE",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Arbor Lanes Bowling",
+     "town": "Nebraska City NE",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": "Bowling alley"
+    },
+    {
+     "name": "Wildwood Historic Center",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Civil War Museum at G.A.R. Hall",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Missouri River Basin Lewis & Clark Center",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Nebraska City Museum Association (Nelson House, Taylor-Wessell-Bickel)",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Mayhew Cabin with John Brown's Cave",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Steinhart Park / Steinhart Aquatic Center",
+     "town": "Nebraska City NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": "City park; shelter rental page nebraskacityne.gov/park-shelter-rentals returned 404"
+    },
+    {
+     "name": "Enchanted Arboretum",
+     "town": "Nebraska City NE",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/explore",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "First United Methodist Church",
+     "town": "Nebraska City NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "First Evangelical Lutheran Church",
+     "town": "Nebraska City NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Calvary Community Church",
+     "town": "Nebraska City NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Cornerstone Church",
+     "town": "Nebraska City NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Bethel Church Nebraska City",
+     "town": "Nebraska City NE",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.nebraskacity.com/directory",
+     "address": "",
+     "website": "",
+     "note": ""
+    },
+    {
+     "name": "Williams Park shelter building",
+     "town": "Syracuse NE",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "no",
+     "evidence_url": "https://syracusene.com/williams-park/",
+     "address": "",
+     "website": "https://syracusene.com/williams-park/",
+     "note": "City-rentable shelter seating about 40 indoors, two covered pavilions; $25/hr, $100/day; City Hall 402-269-2173"
+    },
+    {
+     "name": "Fox Creek Landing",
+     "town": "Dunbar NE",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/fox-creek-landing-dunbar-ne-2086254",
+     "address": "5101 I Rd, Dunbar, NE 68346",
+     "website": "",
+     "note": "Barn and farm wedding venue"
+    },
+    {
+     "name": "Thurman Municipal Building",
+     "town": "Thurman IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.citydirectory.us/city-thurman-iowa.html",
+     "address": "710 Water St, Thurman, IA 51654",
+     "website": "",
+     "note": "City hall; rental not confirmed"
+    },
+    {
+     "name": "Tabor Historical Society (Todd House Museum and three other buildings)",
+     "town": "Tabor IA",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://taboriowahistoricalsociety.org",
+     "address": "412 Orange St, Tabor, IA 51653",
+     "website": "https://taboriowahistoricalsociety.org",
+     "note": "Tours by appointment; Congregational church building also on its site"
+    },
+    {
+     "name": "Lakin Library and Envisioning Center",
+     "town": "Tabor IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://iowabackroads.com/?p=5493",
+     "address": "",
+     "website": "",
+     "note": "New civic building opened 2022; room rental not confirmed"
+    }
+   ],
+   "towns": [
+    {
+     "town": "Nebraska City NE",
+     "how": "2 searches, Eventective and WeddingWire fetches, then fetched nebraskacity.com stay, eat, explore and directory pages. City park shelter page returned 404.",
+     "found": 34
+    },
+    {
+     "town": "Syracuse NE",
+     "how": "2 searches (wedding venue, community center/shelter), fetched city Williams Park and rental-contacts pages. No hall, Legion or churches found.",
+     "found": 1
+    },
+    {
+     "town": "Dunbar NE",
+     "how": "Found through WeddingWire's Nebraska City nearby list, then 1 search on Fox Creek Landing.",
+     "found": 1
+    },
+    {
+     "town": "Woodland Hills NE",
+     "how": "Not searched individually; no results surfaced in other searches. Likely a residential subdivision.",
+     "found": 0
+    },
+    {
+     "town": "Otoe NE",
+     "how": "Combined search with Julian and Palmyra; only Eventective/Zola aggregator results for other areas.",
+     "found": 0
+    },
+    {
+     "town": "Julian NE",
+     "how": "Combined search with Otoe and Palmyra; only aggregator listings with no named Julian places.",
+     "found": 0
+    },
+    {
+     "town": "Tabor IA",
+     "how": "2 searches (venue; named places). Directory pages only, found the historical society and library.",
+     "found": 2
+    },
+    {
+     "town": "Thurman IA",
+     "how": "1 search; found city hall address only.",
+     "found": 1
+    },
+    {
+     "town": "Randolph IA",
+     "how": "Combined search with Percival and Bartlett; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Percival IA",
+     "how": "Combined search with Randolph and Bartlett; nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Bartlett IA",
+     "how": "Combined search with Randolph and Percival; nothing found.",
+     "found": 0
+    }
+   ],
+   "searches_used": 13,
+   "blocked": [
+    "nebraskacityne.gov/park-shelter-rentals (404)"
+   ],
+   "notes": "Search results were dominated by Zola and Eventective aggregator pages for Lincoln and Omaha. Most Nebraska City entries come from the tourism site's lists and have no address or evidence of private rentals, so markets_weddings is unknown. Eventective's Nebraska City list also showed nearby places that other agents may cover: Slattery Vintage Estates (Nehawka), WaConDa Woods and Gardens (Union), Bliss Barn at Sherwood Forest (Avoca), Front Porch Vineyards (Crab Orchard), Rock Hill Windmill Event Center and The Main Event (Plattsmouth), River Inn Resort (Brownville), Castle Unicorn (Pacific Junction IA), Waterfalls Wedding Venue (Farragut IA). Ironhorse Private Event Room is listed under Lincoln. The tourism /eat page also named Grams Place, Yes Chef Catering and Central Apple Market, left out as restaurants with no sign of private rooms. Not searched at all: Nebraska City VFW or Legion, the Otoe County fairgrounds, Syracuse churches and bars, small-town Iowa halls by name."
+  },
+  {
+   "key": "harrison-shelby",
+   "candidates": [
+    {
+     "name": "Calvary Falls",
+     "town": "Logan IA",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/logan-ia/calvary-falls-759186.html",
+     "address": "2697 Niagara Trl, Logan, IA",
+     "website": "https://www.calvaryfalls.com/",
+     "note": "Mission Chapel plus event center, dressing rooms, rehearsal dinners"
+    },
+    {
+     "name": "Wishing Hills Barn",
+     "town": "Missouri Valley IA",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/iowa/wishing-hills-barn",
+     "address": "2218 260th Street, Missouri Valley, IA 51555",
+     "website": "https://www.wishinghillsbarn.com/",
+     "note": "Contact listed on guide page: Angela Kirlin, 402-490-9234"
+    },
+    {
+     "name": "Loess Hills Lavender Farm",
+     "town": "Missouri Valley IA",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.eventective.com/missouri-valley-ia/loess-hills-lavender-farm-759381.html",
+     "address": "2278 Loess Hills Trail, Missouri Valley, IA",
+     "website": "https://loesshillslavender.com/",
+     "note": "Barn, pergola ceremony area, bridal suite"
+    },
+    {
+     "name": "Good Fellows (Lodge Room)",
+     "town": "Woodbine IA",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.eventective.com/woodbine-ia/good-fellows-769823.html",
+     "address": "501 Walking St, Woodbine, IA",
+     "website": "goodfellows501.com",
+     "note": "Rents for graduations, retirements, birthdays; weddings not mentioned"
+    },
+    {
+     "name": "Oak Tree Inn",
+     "town": "Missouri Valley IA",
+     "category": "hotel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://wwwwww.bbb.org/us/ia/missouri-valley/category/event-center",
+     "address": "128 Willow Rd, Missouri Valley, IA",
+     "website": "",
+     "note": "Seen only as a BBB directory snippet: hotel, caterer, banquet facility, (712) 642-3000. Page not fetched."
+    },
+    {
+     "name": "Rand Center (Rand Community Center)",
+     "town": "Missouri Valley IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "100 S. 4th St., Missouri Valley, IA 51555",
+     "website": "",
+     "note": "Rental terms not found"
+    },
+    {
+     "name": "Missouri Valley City Park (picnic area)",
+     "town": "Missouri Valley IA",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://maps.campendium.com/us/missouri-valley-ia/points-of-interest/missouri-valley-city-park",
+     "address": "800 W Huron St, Missouri Valley, IA 51555",
+     "website": "",
+     "note": "Next to fairgrounds and ball field; shelter rental not confirmed"
+    },
+    {
+     "name": "Logan Community Center",
+     "town": "Logan IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "108 W. 4th St., Logan, IA 51546",
+     "website": "",
+     "note": "Rental terms not found"
+    },
+    {
+     "name": "Twisted Tail Steakhouse & Saloon",
+     "town": "Logan IA",
+     "category": "restaurant_bar",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://opentable.ca/r/twisted-tail-steakhouse-and-saloon-logan",
+     "address": "",
+     "website": "",
+     "note": "OpenTable listing seen in search results only; private room not confirmed; page fetch returned 503"
+    },
+    {
+     "name": "Sacred Heart Parish Center",
+     "town": "Woodbine IA",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "704 Normal St., Woodbine, IA 51579",
+     "website": "",
+     "note": "Parish hall; rental not confirmed"
+    },
+    {
+     "name": "Modale United Methodist Church",
+     "town": "Modale IA",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "108 E Haley St., Modale, IA 51556",
+     "website": "",
+     "note": "Church; rental not confirmed"
+    },
+    {
+     "name": "Mondamin Community Center",
+     "town": "Mondamin IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "200 Maple St., Mondamin, IA 51557",
+     "website": "",
+     "note": "Rental terms not found"
+    },
+    {
+     "name": "Magnolia City Hall",
+     "town": "Magnolia IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "380 Magnolia St., Magnolia, IA 51550",
+     "website": "",
+     "note": "Rental not confirmed"
+    },
+    {
+     "name": "Little Sioux City Hall",
+     "town": "Little Sioux IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "407 N. 1st St., Little Sioux, IA 51545",
+     "website": "",
+     "note": "Rental not confirmed"
+    },
+    {
+     "name": "Persia Fire Hall",
+     "town": "Persia IA",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://harrisoncounty.iowa.gov/voting-precincts/",
+     "address": "112 Main St., Persia, IA 51563",
+     "website": "",
+     "note": "Fire hall; rental not confirmed"
+    },
+    {
+     "name": "Willow Lake Recreation Area shelter (Harrison County Conservation)",
+     "town": "Woodbine IA",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://mycountyparks.com/County/Harrison/Park/Willow-Lake-Recreation-Area/Facility/Shelter-Willow-Lake-Large.aspx",
+     "address": "",
+     "website": "",
+     "note": "County shelter, full day listed at $45; nearest town not confirmed from page (believed near Woodbine, unverified). Page not fetched."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Missouri Valley IA",
+     "how": "Zola/Eventective search results and fetches, venue listing pages, BBB snippet, Harrison County polling place list, Campendium",
+     "found": 5
+    },
+    {
+     "town": "Logan IA",
+     "how": "Zola/Eventective search, Calvary Falls listing fetch, OpenTable and county polling list",
+     "found": 3
+    },
+    {
+     "town": "Woodbine IA",
+     "how": "Eventective/Zola search, Good Fellows listing fetch, county polling list; Willow Lake shelter seen in search",
+     "found": 3
+    },
+    {
+     "town": "Modale IA",
+     "how": "Combined search with Blencoe and California Junction, plus county polling list; no standalone venue pages",
+     "found": 1
+    },
+    {
+     "town": "Mondamin IA",
+     "how": "Harrison County combined search and county polling list",
+     "found": 1
+    },
+    {
+     "town": "Persia IA",
+     "how": "Combined search and county polling list",
+     "found": 1
+    },
+    {
+     "town": "Magnolia IA",
+     "how": "Combined search and county polling list",
+     "found": 1
+    },
+    {
+     "town": "Little Sioux IA",
+     "how": "Combined search and county polling list",
+     "found": 1
+    },
+    {
+     "town": "River Sioux IA",
+     "how": "Not searched individually; nothing surfaced in any search or listing",
+     "found": 0
+    },
+    {
+     "town": "California Junction IA",
+     "how": "Combined search with Modale and Blencoe; Eventective listings showed nothing there",
+     "found": 0
+    },
+    {
+     "town": "Blencoe IA",
+     "how": "Combined search with Modale and California Junction; nothing found",
+     "found": 0
+    },
+    {
+     "town": "Portsmouth IA",
+     "how": "Combined search with Tennant, Corley, Persia, Magnolia; only generic Eventective directory pages, no named local place",
+     "found": 0
+    },
+    {
+     "town": "Tennant IA",
+     "how": "Combined search with Portsmouth, Corley; nothing found",
+     "found": 0
+    },
+    {
+     "town": "Corley IA",
+     "how": "Combined search with Portsmouth, Tennant; nothing found",
+     "found": 0
+    }
+   ],
+   "searches_used": 12,
+   "blocked": [
+    "theknot.com (403 on page fetch)",
+    "www.missourivalleyiowa.com (host did not resolve)",
+    "opentable.ca (503 on fetch)"
+   ],
+   "notes": "The search budget was spent on combined queries for the smaller towns, so River Sioux, California Junction, Blencoe, Portsmouth, Tennant and Corley were not searched one at a time. A zero for them means nothing surfaced, not that nothing exists. No city or chamber pages loaded, so American Legion, VFW, Eagles, Elks and Masonic halls and the Missouri Valley and Logan restaurants and bars were not confirmed. Eventective showed VFW Post 2503 with two banquet rooms, but its town is unconfirmed, so it is left out. Also seen and left out for lack of a confirmed location in my towns: American Legion Post 32 Hall, Dubliner Pub (Woodbine, per one snippet) and The Mile Away event hall. Rand Center, Dunlap, Pisgah and the Harrison County polling places came from the county polling-place list. Pisgah (United Methodist Church Fellowship Hall, 420 Front St) and Dunlap City Hall (716 Iowa Ave) are not in my towns but may help the agent covering them. Castle Unicorn (Pacific Junction, Mills County) and Willow Creek (Shelby, Shelby County) showed up repeatedly and belong to other agents' towns."
+  },
+  {
+   "key": "mills",
+   "candidates": [
+    {
+     "name": "The Fountains Ballroom & Vineyard",
+     "town": "Glenwood IA",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/iowa/the-fountains-ballroom",
+     "address": "51496 230th Street, Glenwood, IA 51534",
+     "note": "Listed on Zola, Wedding Spot, Eventective, Cvent as a wedding venue."
+    },
+    {
+     "name": "Bella Terre Reception Hall & Vineyard",
+     "town": "Glenwood IA",
+     "category": "event_venue",
+     "markets_weddings": "yes",
+     "evidence_url": "https://weddingwire.com/biz/bella-terre-glenwood/26b315b747aac3e2.html",
+     "address": "23375 Barrus Rd, Glenwood, IA",
+     "note": "Address from search result snippet (MapQuest/WeddingWire listing); vineyard with indoor reception hall and outdoor ceremony site."
+    },
+    {
+     "name": "Glenwood Lake Park shelters (A, B, C) and Museum Shelter",
+     "town": "Glenwood IA",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofglenwood.org/?p=79",
+     "note": "City reservation page for park shelters (207 E. Sharp St is the city office). Museum Shelter reserved via Mills County Historical Society, 712-527-5038."
+    },
+    {
+     "name": "Davies Amphitheatre, Glenwood Lake Park",
+     "town": "Glenwood IA",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofglenwood.org/attraction-in-glenwood-lake-park",
+     "note": "Summer entertainment venue in the park; rental not confirmed."
+    },
+    {
+     "name": "Mills County Historical Museum",
+     "town": "Glenwood IA",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.traveliowa.com/places/mills-county-museum/4870",
+     "note": "On the edge of Glenwood Lake Park; event rental not confirmed."
+    },
+    {
+     "name": "Glenwood Golf Club",
+     "town": "Glenwood IA",
+     "category": "country_golf_club",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.golflink.com/golf-courses/ia/glenwood/glenwood-country-club",
+     "address": "57073 240th St, Glenwood, IA",
+     "note": "9-hole course, phone 712-527-9798. One listing suggests a banquet hall, another says no function rooms; unconfirmed."
+    },
+    {
+     "name": "Castle Unicorn",
+     "town": "Pacific Junction IA",
+     "category": "private_estate_rental",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.mapquest.com/us/iowa/castle-unicorn-304538894",
+     "address": "57034 Deacon Rd, Pacific Junction, IA 51561",
+     "note": "400-acre Loess Hills estate, wedding venue, about 20 minutes from Omaha."
+    },
+    {
+     "name": "Liberty Memorial Building",
+     "town": "Malvern IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://malvernia.com/wp-content/uploads/2016/12/Rental-Agreement.pdf",
+     "note": "City-run, rents basement with kitchen, gym or whole building; booked through City Hall 712-624-8282. Rental agreement dates from 2017."
+    },
+    {
+     "name": "Mills County Fairgrounds",
+     "town": "Malvern IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://tradeshowz.com/events/12599/mills-county-fair",
+     "address": "61317 315th St, Malvern, IA",
+     "note": "Address from one listing; rental of buildings not confirmed. Contact Mills County Fair Board."
+    },
+    {
+     "name": "Art Church Iowa",
+     "town": "Malvern IA",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://zola.com/wedding-vendors/wedding-venues/art-church-weddings",
+     "note": "Zola lists it under Malvern IA (exhibits, concerts, private events, up to 80 guests); one other listing places it near Silver City. Exact town unconfirmed."
+    },
+    {
+     "name": "Henderson Town Hall Council Room",
+     "town": "Henderson IA",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://mapquest.com/us/iowa/henderson-town-hall-council-room-375238958",
+     "address": "310 Maple St, Henderson, IA",
+     "note": "City hall address from Iowa League of Cities; phone 712-825-5151. Rental not confirmed."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Glenwood IA",
+     "how": "Two venue searches, golf/chamber search, Lake Park shelter search, fair, restaurant/Legion/VFW search; fetched Eventective party venue list (city lake park page 404). Restaurants, churches, Legion/VFW not found for Glenwood itself.",
+     "found": 6
+    },
+    {
+     "town": "Malvern IA",
+     "how": "Venue search and Hoff Center search (Hoff Center is in Council Bluffs, excluded); fairgrounds search.",
+     "found": 3
+    },
+    {
+     "town": "Pacific Junction IA",
+     "how": "One hall/venue search plus Castle Unicorn address search. Looft Hall is Iowa Western in Council Bluffs, excluded.",
+     "found": 1
+    },
+    {
+     "town": "Emerson IA",
+     "how": "One community hall search; no Emerson-specific venue found.",
+     "found": 0
+    },
+    {
+     "town": "Henderson IA",
+     "how": "One community center search; only city hall found.",
+     "found": 1
+    },
+    {
+     "town": "Hastings IA",
+     "how": "One search; only aggregator pages, no Hastings-specific venue found.",
+     "found": 0
+    },
+    {
+     "town": "Silver City IA",
+     "how": "Combined search with Mineola; no venue confirmed in town (banquet room listed 18 miles away).",
+     "found": 0
+    },
+    {
+     "town": "Mineola IA",
+     "how": "Combined search with Silver City; no venue confirmed in town (Bayliss Park Hall is in Council Bluffs).",
+     "found": 0
+    }
+   ],
+   "searches_used": 13,
+   "blocked": [
+    "theknot.com (not fetched, per instructions)",
+    "cityofglenwood.org lake park page returned 404"
+   ],
+   "notes": "Searches mostly returned aggregator pages (Zola, Eventective) that mix in Omaha and Council Bluffs venues, so towns this small had few confirmed local places. Churches, VFW and Legion halls, and restaurants with private rooms in these towns were not surfaced and need a pass from church finders and city sites. Excluded Council Bluffs places (Hoff Center, Looft Hall, Bayliss Park Hall)."
+  },
+  {
+   "key": "sp-churches",
+   "candidates": [
+    {
+     "name": "American Legion Post 32 (Papillion)",
+     "town": "Papillion",
+     "category": "hall_fraternal",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/papillion-ne/american-legion-post-32-701193.html",
+     "address": "230 W Lincoln St, Papillion, NE",
+     "note": "Eventective listing says it accepts weddings; third-party listing, confirm with the post."
+    },
+    {
+     "name": "St. Columbkille Catholic Church and Parish (Social Hall, Sacred Heart Center)",
+     "town": "Papillion",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://papillion.solutiosoftware.com/worship-sacraments/sacraments/holy-matrimony",
+     "address": "200 East 6th St, Papillion, NE 68046",
+     "website": "saintcolumbkille.org",
+     "note": "Parish page invites weddings at the church (402-339-3285). Parish has a Social Hall and Sacred Heart Center; no source seen on whether they are rented for receptions."
+    },
+    {
+     "name": "Hungry Moose Lodge (Bellevue Berry Farm)",
+     "town": "Papillion",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.wedding-spot.com/venue/7247/Bellevue-Berry-Farm-Hungry-Moose/",
+     "note": "Barn style venue at Bellevue Berry Farm, not a Moose fraternal hall. Search summary placed it in Papillion area; address not seen."
+    },
+    {
+     "name": "St. Patrick Church and Parish Center (Gretna)",
+     "town": "Gretna",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://stpatricksgretna.org/parish-center",
+     "website": "stpatricksgretna.org",
+     "note": "Parish Center rental agreement says a wedding reception rental requires the wedding to be at St. Patrick Church; rates listed for parishioners. Already in first pass."
+    },
+    {
+     "name": "Springfield Community Hall (Community Building)",
+     "town": "Springfield",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://gohistoric.com/places/331341-springfield-community-hall",
+     "address": "104 Main Street, Springfield, NE",
+     "note": "City-rented; history notes past receptions. Rental coordinator is the City Clerk at City Hall, 170 N 3rd St (402-253-2204 per Sarpy Chamber listing). Also hosts a congregation and pickleball. Rates not seen."
+    },
+    {
+     "name": "First United Methodist Church (Springfield)",
+     "town": "Springfield",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.superpages.com/springfield-ne/churches",
+     "note": "Listed in a third-party directory of Springfield NE churches; address and hall not seen."
+    },
+    {
+     "name": "Our Redeemer Lutheran Church (Springfield)",
+     "town": "Springfield",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.superpages.com/springfield-ne/churches",
+     "note": "Listed in a third-party directory; address and hall not seen."
+    },
+    {
+     "name": "St. Joseph Church (Springfield)",
+     "town": "Springfield",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.superpages.com/springfield-ne/churches",
+     "note": "Listed in a third-party directory; address and hall not seen."
+    },
+    {
+     "name": "La Vista Church of Christ",
+     "town": "La Vista",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://lavistachurchofchrist.org/cms/",
+     "address": "8920 Granville Parkway, La Vista, NE",
+     "website": "lavistachurchofchrist.org",
+     "note": "Site says no kitchen, banquet hall, gymnasium or party room. Possible ceremony only."
+    },
+    {
+     "name": "City of La Vista Central Park Clubhouse",
+     "town": "La Vista",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cityoflavista.org/1828/Facility-Rentals",
+     "note": "City rental clubhouse with a rental agreement and FAQ; rental inquiries to Recreation Department 402-331-3455. Whether receptions are allowed not confirmed."
+    },
+    {
+     "name": "VFW Post 2503",
+     "town": "La Vista",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://eventective.com/la-vista-ne/meeting-venues",
+     "note": "A listing says it offers two banquet rooms for special events and meetings. Town not confirmed as La Vista; check."
+    },
+    {
+     "name": "St. Mary Catholic Church (Bellevue)",
+     "town": "Bellevue",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://stmarysbellevue.com/sacraments/marriage",
+     "address": "2302 Crawford St, Bellevue, NE",
+     "website": "stmarysbellevue.com",
+     "note": "Parish marriage page. Former church now called St. Mark's Hall; no source says it is rentable."
+    },
+    {
+     "name": "St. Bernadette Catholic Church (Bellevue)",
+     "town": "Bellevue",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.saintbernadette.com/uploads/docs/sacraments/weddingpolicyapr2024.pdf",
+     "address": "7600 South 42nd St, Bellevue, NE 68147",
+     "website": "saintbernadette.com",
+     "note": "Wedding policy requires registered parishioner status for six months; hall rental not seen."
+    },
+    {
+     "name": "Knights Event Center / Industrial Social Hall",
+     "town": "Bellevue",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.sarpychamber.org/list/member/knights-event-center-43079309",
+     "address": "1020 Lincoln Road, Bellevue, NE",
+     "note": "Sarpy Chamber member; one listing gives 300 seats. Mapquest says it is now Industrial Social Hall. Knights of Columbus tie not confirmed. Bellevue is outside this fraternal scope but noted."
+    },
+    {
+     "name": "Offutt AFB 55th Wing Chapel (SAC Memorial Chapel and Capehart Chapel)",
+     "town": "Offutt AFB",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.offutt.af.mil/Units/55th-Wing/55th-Wing-Staff-Agencies/55th-Wing-Chapel",
+     "note": "Chapel phone 402-294-6244. Archived Offutt guide lists both chapels as wedding sites. Military OneSource says active duty, retirees, dependents and activated Guard and Reserve are generally eligible. Civilian use not confirmed; ask for the current Wedding Guide. Page itself blocked fetch, seen only in search results."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Bellevue",
+     "how": "Two searches for St. Mary and St. Bernadette parishes and for K of C, Eagles and VFW halls. No fraternal hall confirmed beyond the Knights Event Center lead.",
+     "found": 3
+    },
+    {
+     "town": "Papillion",
+     "how": "Searched church fellowship halls, St. Columbkille, and Moose, K of C and VFW halls. Only the Legion Post 32 and St. Columbkille found. No Moose or K of C hall page seen. Other Papillion churches not found by search.",
+     "found": 3
+    },
+    {
+     "town": "La Vista",
+     "how": "Two searches for halls and for churches. Found one church (no hall), the city clubhouse and a VFW lead. No K of C, Eagles or Moose hall found. Other La Vista churches not identified.",
+     "found": 3
+    },
+    {
+     "town": "Gretna",
+     "how": "One search for church fellowship halls. Only St. Patrick Parish Center found, already known.",
+     "found": 1
+    },
+    {
+     "town": "Springfield",
+     "how": "Two searches for halls and churches. Found the community hall and three churches via a third-party directory. No Legion or other fraternal hall seen.",
+     "found": 4
+    },
+    {
+     "town": "Offutt AFB",
+     "how": "One search on the base chapel. Official page blocked fetch, so details come from search results.",
+     "found": 1
+    }
+   ],
+   "searches_used": 12,
+   "blocked": [
+    "offutt.af.mil (HTTP 403 on fetch)"
+   ],
+   "notes": "Search results were mostly commercial venues, so church coverage stays thin. Not found: Papillion Moose, K of C, VFW halls; Methodist, Lutheran and Presbyterian churches with fellowship halls in Papillion, La Vista and Gretna; a Springfield Legion hall. A church finder or the Sarpy chamber directory by category would be the next fetch. The Hungry Moose Lodge is a barn venue, not a fraternal hall."
+  },
+  {
+   "key": "cb-civic",
+   "candidates": [
+    {
+     "name": "Historic General Dodge House",
+     "town": "Council Bluffs",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.dodgehouse.org/?p=61",
+     "website": "https://dodgehouse.org",
+     "address": "",
+     "note": "Third-floor ballroom rents for weddings, dinners and parties; outdoor south lawn and front porch rent separately. Phone 712-322-2406. Street address appears as both 605 and 621 3rd St across pages, unconfirmed."
+    },
+    {
+     "name": "Westfair Fairgrounds and Amphitheater",
+     "town": "Council Bluffs",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://iowawestfoundation.org/news/iowa-west-foundation-grants-2-5-million-to-westfairs-massive-modernization-and-expansion-efforts-in-pottawattamie-county",
+     "website": "westfair.org",
+     "address": "22984 Highway 6, Council Bluffs, IA",
+     "note": "Phone (712) 322-3400. Search results show a $10M improvement plan with a new air-conditioned expo building. No rental or wedding page seen."
+    },
+    {
+     "name": "Union Pacific Railroad Museum",
+     "town": "Council Bluffs",
+     "category": "museum_garden_zoo_historic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.uprrmuseum.org/uprrm/visit/index.htm",
+     "website": "https://www.uprrmuseum.org",
+     "address": "200 Pearl Street, Council Bluffs, IA",
+     "note": "Housed in the 1904 Carnegie Library building. No private rental information seen in search results."
+    },
+    {
+     "name": "Carter Lake Community Center and Library",
+     "town": "Carter Lake",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofcarterlake.com/attractions/",
+     "website": "https://cityofcarterlake.com",
+     "address": "1120 Willow Drive, Carter Lake, IA",
+     "note": "City site links a Facilities Available for Rent booking page (clcc.activityreg.com). Has a Multi-Purpose Room per a photo caption. Not confirmed that it rents for events. City Hall (712) 347-6320."
+    },
+    {
+     "name": "Shoreline Golf Course clubhouse",
+     "town": "Carter Lake",
+     "category": "country_golf_club",
+     "markets_weddings": "yes",
+     "evidence_url": "https://eventective.com/carter-lake-ia/shoreline-golf-course-99751.html",
+     "website": "",
+     "address": "210 E Locust St, Carter Lake, IA",
+     "note": "Eventective listing describes a 175-person clubhouse marketed for wedding receptions and events."
+    },
+    {
+     "name": "Fraternal Order of Eagles (Iowa State Eagles aerie)",
+     "town": "Council Bluffs",
+     "category": "hall_fraternal",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://fraternalfinder.pages.dev/states/ia/council-bluffs/iowa-state-fraternal-order-of-eagles/",
+     "website": "",
+     "address": "",
+     "note": "Listed as an Eagles aerie in Council Bluffs. No hall rental information seen."
+    },
+    {
+     "name": "Ditmars Orchard and Vineyard",
+     "town": "Council Bluffs",
+     "category": "barn_farm",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.unleashcb.com/events/game_night_at_the_orchard/2026-04-24",
+     "website": "",
+     "address": "19475 225th Street, Council Bluffs, IA",
+     "note": "Hosts public events with a bar and kitchen. Phone 712-256-7053 per event listing. No private rental info seen."
+    },
+    {
+     "name": "Big Lake Park",
+     "town": "Council Bluffs",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.unleashcb.com/blog/big_things_are_coming_to_big_lake_park_in_council_bluffs/",
+     "website": "",
+     "address": "2600 North 8th Street, Council Bluffs, IA",
+     "note": "CVB blog says upgrades include an additional picnic shelter. Reservation process not found."
+    },
+    {
+     "name": "St. Peter's Catholic Church",
+     "town": "Council Bluffs",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://saintpeterscb.org/?p=1006",
+     "website": "https://saintpeterscb.org",
+     "address": "1 Bluff St, Council Bluffs, IA",
+     "note": "Parish organized 1887. No wedding policy seen."
+    },
+    {
+     "name": "Holy Family Church (Corpus Christi Parish)",
+     "town": "Council Bluffs",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://catholicmasstime.org/church/holy-family/9675",
+     "website": "",
+     "address": "2217 Avenue B, Council Bluffs, IA",
+     "note": "Corpus Christi parish site. Queen of Apostles at 3304 Fourth Avenue is the parish's other listing, per catholicmasstime.org."
+    },
+    {
+     "name": "Queen of Apostles Church (Corpus Christi Parish)",
+     "town": "Council Bluffs",
+     "category": "church_chapel",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://catholicmasstime.org/church/queen-of-apostles/3195",
+     "website": "",
+     "address": "3304 Fourth Avenue, Council Bluffs, IA",
+     "note": "No wedding information seen."
+    },
+    {
+     "name": "St. Patrick Catholic Church",
+     "town": "Council Bluffs",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.theknot.com/marketplace/st-patrick-catholic-church-council-bluffs-ia-972261",
+     "website": "",
+     "address": "4 Valley View Drive, Council Bluffs, IA",
+     "note": "A 2025 Knot wedding page reports ceremony, cocktail hour and reception held there."
+    },
+    {
+     "name": "Pottawattamie Conservation Bluestem Room at Loess Hills Lodge",
+     "town": "Council Bluffs",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://pottconservation.com/facilities/the_bluestem_room_at_the_loess_hills_lodge",
+     "website": "https://pottconservation.com",
+     "address": "",
+     "note": "County conservation rental facility. Location town not confirmed from the snippet, so verify it is near Council Bluffs. Other county shelters (Narrows River Park Cottonwood Shelter, Heartwood Pavilion, Missouri River Overlook Shelter) also rent."
+    },
+    {
+     "name": "Rivers Edge Pavilion",
+     "town": "Council Bluffs",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "yes",
+     "evidence_url": "https://unleashcb.com/venues/rivers_edge_pavilion/",
+     "website": "",
+     "address": "",
+     "note": "Unleash CB listing says indoor and outdoor space for weddings and receptions."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Council Bluffs",
+     "how": "8 searches plus a fetch of the Dodge House rental page. Searched Dodge House, Westfair, UP Museum, Squirrel Cage Jail, fraternal halls, Ditmars, Big Lake Park and Catholic churches. Council Bluffs city site returned 403.",
+     "found": 13
+    },
+    {
+     "town": "Carter Lake",
+     "how": "2 searches plus a fetch of cityofcarterlake.com/attractions. City site has a rental booking link but no shelter list.",
+     "found": 2
+    }
+   ],
+   "searches_used": 10,
+   "blocked": [
+    "councilbluffs-ia.gov (403)"
+   ],
+   "notes": "Found nothing for Squirrel Cage Jail, Moose, VFW, Knights of Columbus or Masonic halls in Council Bluffs. I did not search mainline Protestant churches by name beyond one query. Old First Church and First Lutheran results seen were not confirmed as Council Bluffs. The Carter Lake rental booking site (clcc.activityreg.com) was not opened. Eventective and Knot Carter Lake listings were not read."
+  },
+  {
+   "key": "pott-towns",
+   "candidates": [
+    {
+     "name": "Crescent Hill at Hitchcock (formerly Mt. Crescent Ski Area) lodge",
+     "town": "Crescent",
+     "category": "other",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://skicrescent.com/welcome",
+     "address": "17026 Snowhill Ln, Honey Creek, IA 51542",
+     "website": "https://skicrescent.com",
+     "note": "Search snippet says lodge rentals for special events and holiday parties; 7000 sq ft lodge with cafe and bar. Located in Honey Creek, near Crescent. County parks page says not accessible outside the ski season. Fetch of the site failed (HTTP 500), so evidence is the search result."
+    },
+    {
+     "name": "The Goldfinch Room at the Loess Hills Lodge (Hitchcock Nature Center)",
+     "town": "Crescent",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.pottconservation.com/facilities/the_goldfinch_room_at_the_loess_hills_lodge/",
+     "address": "27792 Ski Hill Loop, Honey Creek, IA 51542",
+     "note": "Page lists family gatherings, civic events, retreats; no wedding mention. A Bluestem Room at the same lodge also appears at mycountyparks.com."
+    },
+    {
+     "name": "The Greenhouse Event Space",
+     "town": "Underwood",
+     "category": "event_venue",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.unleashcb.com/venues/the_greenhouse_event_space/",
+     "address": "131 3rd Street Building C, Underwood, IA 51576",
+     "website": "https://www.thegreenhouseia.com/",
+     "note": "Confirmed in Underwood. Micro venue for up to 49 guests; listing names showers, birthdays, meetings, workshops, not weddings. Phone (402) 995-9897."
+    },
+    {
+     "name": "UMBA Hall (Underwood Memorial Building Association)",
+     "town": "Underwood",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.unleashcb.com/venues/umba_hall/",
+     "address": "300 2nd Avenue, Underwood, IA 51576",
+     "website": "http://umbahall.com/",
+     "note": "Three rooms for rent; listing does not mention weddings."
+    },
+    {
+     "name": "Underwood City Offices community center room",
+     "town": "Underwood",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://underwoodia.com/?p=15",
+     "note": "A 211 listing seen in search results describes a room with kitchen seating 100, rentable by private parties. Address not seen. Evidence page is the city site from the same search; the 211 listing itself was not opened."
+    },
+    {
+     "name": "Treynor Community Center",
+     "town": "Treynor",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://wedding-spot.com/venue/14845/treynor-community-center",
+     "address": "11 West Main, Treynor, IA 51575",
+     "note": "Page says it hosts wedding ceremonies and receptions. Phone 402-689-0261."
+    },
+    {
+     "name": "Palace Event Center",
+     "town": "Treynor",
+     "category": "barn_farm",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.herecomestheguide.com/wedding-venues/iowa/palace-event-center",
+     "address": "33153 IA-92, Treynor, IA 51575",
+     "note": "Restored barn listed as a wedding venue; seen in search results only."
+    },
+    {
+     "name": "Art Church Iowa",
+     "town": "Treynor",
+     "category": "church_chapel",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.zola.com/wedding-vendors/search/treynor-ia--wedding-venues--parks-gardens",
+     "note": "Seen in a Zola search result as a Treynor venue for up to 300 with indoor and outdoor space. Address not seen."
+    },
+    {
+     "name": "Neola Area Community Center",
+     "town": "Neola",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "yes",
+     "evidence_url": "https://www.unleashcb.com/venues/neola_area_community_center",
+     "address": "110 4th Street, Neola, IA 51559",
+     "website": "http://www.neolacommcenter.com/",
+     "note": "Listing says it has hosted wedding receptions; three rooms, largest about 120."
+    },
+    {
+     "name": "DeWitt Community Center (Community Building)",
+     "town": "Macedonia",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.macedoniaiowa.com/dewitt-community-center.html",
+     "address": "322 Main Street, Macedonia, IA 51549",
+     "note": "Available for all social and business events, seats 125, full kitchen. Contact Saedy Cope 402-960-0724."
+    },
+    {
+     "name": "Oakland Community Center",
+     "town": "Oakland",
+     "category": "community_center_fairground_civic",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://cityofoaklandiowa.com/node/83",
+     "note": "City page has rental contract rules, bar and alcohol rules and a 1am end, so private parties are allowed. Street address not on the page; City Hall is 614 Dr. Van Zee Rd. A listing says three rooms."
+    },
+    {
+     "name": "City of Avoca park shelters (seven shelters)",
+     "town": "Avoca",
+     "category": "park_shelter_lodge",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.cityofavoca.com/vimages/shared/vnews/stories/631f61c00e0bc/PARK RENTAL FORM.pdf",
+     "website": "https://www.cityofavoca.com",
+     "note": "City park rental form lists seven shelters; names and locations not read. Pottawattamie County Fairgrounds also sits in Avoca (campground listing seen)."
+    },
+    {
+     "name": "Willow Creek",
+     "town": "Shelby",
+     "category": "barn_farm",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://partyslate.com/venues/willow-creek",
+     "address": "4066 325th St, Shelby, IA 51570",
+     "note": "Address and a 13 hour rental minimum seen in a search snippet; the page returned 403 on fetch. Barn style per the search summary."
+    },
+    {
+     "name": "Breezy Hills Vineyard and Winery",
+     "town": "Minden",
+     "category": "brewery_winery_distillery",
+     "markets_weddings": "unknown",
+     "evidence_url": "https://www.waymarking.com/waymarks/WM117M",
+     "address": "31735 Tamarack Road, Minden, IA",
+     "website": "breezyhills.com",
+     "note": "Exists near Minden off I-80, but Unleash and Wanderlog list it permanently closed. Status unconfirmed. Wedding use not seen."
+    }
+   ],
+   "towns": [
+    {
+     "town": "Crescent",
+     "how": "Searched Mt. Crescent lodge and town venue search; fetched county parks page. Ski lodge is in Honey Creek, not Crescent proper. No Legion, city hall or parish hall found for Crescent itself.",
+     "found": 2
+    },
+    {
+     "town": "Loveland",
+     "how": "One search for community building or hall rental. Nothing for Loveland.",
+     "found": 0
+    },
+    {
+     "town": "Underwood",
+     "how": "Searched the Granary and Greenhouse, then a second search for halls. Fetched the Greenhouse and UMBA pages. The Granary listing is in Ralston, Nebraska, not Underwood.",
+     "found": 3
+    },
+    {
+     "town": "Treynor",
+     "how": "One venue search, fetched the Wedding Spot page.",
+     "found": 3
+    },
+    {
+     "town": "Weston",
+     "how": "Shared combined search with McClelland and Bentley. Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "McClelland",
+     "how": "Shared combined search. Only Mickey's Tavern and Event Center turned up, which is at 166 S 2nd St, Springfield, NE per its Eventective page, so it is excluded.",
+     "found": 0
+    },
+    {
+     "town": "Bentley",
+     "how": "Shared combined search. Nothing found.",
+     "found": 0
+    },
+    {
+     "town": "Neola",
+     "how": "One search; fetched the community center listing. No Legion or parish hall seen.",
+     "found": 1
+    },
+    {
+     "town": "Minden",
+     "how": "Searched the winery and a hall search. Hall results (townofminden.com CVIC Hall, a Minden Community Club Knot listing) appear to be Minden, Nevada, so excluded. Winery found but listed closed.",
+     "found": 1
+    },
+    {
+     "town": "Carson",
+     "how": "Two searches (combined and Legion). A Legion at 316 S Commercial St, Carson per MapQuest, but no rental information seen, so not listed.",
+     "found": 0
+    },
+    {
+     "town": "Macedonia",
+     "how": "Combined search; fetched the city page.",
+     "found": 1
+    },
+    {
+     "town": "Hancock",
+     "how": "Combined search with Carson and Macedonia. Nothing relevant.",
+     "found": 0
+    },
+    {
+     "town": "Oakland",
+     "how": "One venue search and fetched the city community center page. No Legion or other halls seen.",
+     "found": 1
+    },
+    {
+     "town": "Avoca",
+     "how": "Two searches; found the city shelter rental form. No Legion, fire hall or community center seen.",
+     "found": 1
+    },
+    {
+     "town": "Walnut",
+     "how": "One search. Only Zola and Eventective aggregator results for the Omaha area. Nothing in Walnut.",
+     "found": 0
+    },
+    {
+     "town": "Shelby",
+     "how": "One search. Found Willow Creek only. No community center or Legion seen.",
+     "found": 1
+    }
+   ],
+   "searches_used": 18,
+   "blocked": [
+    "partyslate.com (HTTP 403 on fetch)",
+    "skicrescent.com (HTTP 500 on fetch)"
+   ],
+   "notes": "The Granary is not in Underwood: the only listing found is Venues at The Granary in Ralston, Nebraska. The Greenhouse is in Underwood. Mt. Crescent's lodge is in Honey Creek and the site now calls it Crescent Hill at Hitchcock. Mickey's Tavern and Event Center is in Springfield, NE, not McClelland. Minden hall results were Minden, Nevada, and were dropped. Search results for Weston, Bentley, Loveland, Hancock, Walnut and Carson gave only aggregator pages. Legion posts and parish halls in these towns need a direct source such as the Iowa Legion post locator, city sites or diocese lists."
+  }
+ ],
+ "gaps": [
+  {
+   "scope": "Fremont and Blair: the kinds of rentable rooms the first pass did not reach. That means American Legion, VFW, Eagles, Elks, Moose and Knights of Columbus halls; churches with a fellowship or parish hall; Fremont's city park shelters; library and school rooms; and restaurants with a private or banquet room in Blair.",
+   "towns": [
+    "Fremont NE",
+    "Blair NE"
+   ],
+   "why": "Fremont is the largest town in the region and has 17 entries, but its own search note says no fraternal halls, churches or park shelters surfaced. Only the Parks & Rec meeting room is listed, not shelters. Blair has 9 entries and none of them is a veterans or fraternal hall, a church or a restaurant. The Blair-Washington Chamber site was not reached."
+  },
+  {
+   "scope": "Veterans and fraternal halls (Legion, VFW, Eagles, K of C, Elks, Moose), churches with a hall, and restaurants with a private room in the mid-size towns. Also the two county fairgrounds there, which are named from memory and need confirming: Burt County in Oakland and Harrison County in Missouri Valley.",
+   "towns": [
+    "Wahoo NE",
+    "Ashland NE",
+    "Tekamah NE",
+    "Oakland NE",
+    "Plattsmouth NE",
+    "Louisville NE",
+    "Glenwood IA",
+    "Missouri Valley IA",
+    "Logan IA",
+    "Malvern IA"
+   ],
+   "why": "Outside Nebraska City, churches appear only in Kennard, Modale, Malvern, Fort Calhoun and Woodbine. Fraternal halls appear only in Fort Calhoun, Union, Woodbine, Persia and Plattsmouth. Wahoo, Ashland, Tekamah, Glenwood, Missouri Valley and Logan list no veterans hall and no church. Glenwood's note says restaurants, churches and Legion/VFW were not found. Plattsmouth has Eagles and VFW but no Legion, K of C or church. Wahoo, Ashland, Glenwood and Missouri Valley list no restaurant room. Oakland has only the Swedish Heritage Center."
+  },
+  {
+   "scope": "Specific well-known places that are absent. These come from memory and were not checked this run, so confirm that each exists and rents space for private events: Strategic Air Command & Aerospace Museum and Lee G. Simmons Wildlife Safari Park near Ashland; Glacial Till Vineyard's Ashland tasting room; the Saunders County Historical Society museum in Wahoo; the Cass County Historical Society Museum in Plattsmouth; the Louis E. May Museum in Fremont; Keg Creek Brewing in Glenwood; the Harrison County Historical Village and Welcome Center and Wilson Island State Recreation Area at Missouri Valley; Small's Fruit Farm in Mondamin; Riverview Marina State Recreation Area in Nebraska City.",
+   "towns": [
+    "Ashland NE",
+    "Wahoo NE",
+    "Plattsmouth NE",
+    "Fremont NE",
+    "Glenwood IA",
+    "Missouri Valley IA",
+    "Mondamin IA",
+    "Nebraska City NE"
+   ],
+   "why": "None of these is on the list, although several are among the best-known attractions in their towns. The museum and winery kinds are thin outside Nebraska City: breweries, wineries and distilleries have only 3 entries in the whole region. Glacial Till's vineyard is in Palmyra (Otoe County), which is also not on the list."
+  },
+  {
+   "scope": "Village halls, fire halls, Legion halls, school gyms and park shelters in the Washington, Burt, Dodge, Colfax and Saunders villages that returned zero. Use the county election offices' polling-place lists and village websites rather than aggregators. Also look for the Washington County fairgrounds (Arlington) and the Dodge County fairgrounds (Scribner), Czech fraternal halls (Sokol, ZCBJ) in Saunders County, and Czechland Lake near Prague and Memphis State Recreation Area, all named from memory.",
+   "towns": [
+    "Arlington NE",
+    "Washington NE",
+    "Fontanelle NE",
+    "Craig NE",
+    "Hooper NE",
+    "North Bend NE",
+    "Nickerson NE",
+    "Winslow NE",
+    "Inglewood NE",
+    "Ames NE",
+    "Uehling NE",
+    "Rogers NE",
+    "Schuyler NE",
+    "Yutan NE",
+    "Leshara NE",
+    "Mead NE",
+    "Memphis NE",
+    "Wann NE",
+    "Cedar Bluffs NE",
+    "Colon NE",
+    "Ithaca NE",
+    "Weston NE",
+    "Malmo NE",
+    "Morse Bluff NE",
+    "Prague NE"
+   ],
+   "why": "All of these have 0 entries. Most were covered only by combined searches that returned Zola and Eventective pages, and Leshara and Wann were not searched. Arlington, North Bend, Hooper, Yutan, Mead and Cedar Bluffs list no hall of any kind. The Harrison County polling-place list is how most small Iowa towns got an entry; no Nebraska county's list was read. Colfax County has only Rogers on the town list, so Schuyler, its largest town, is added here (check drive time)."
+  },
+  {
+   "scope": "Small towns in Cass, Otoe and Nemaha counties: village or community halls, Legion and fire halls, and lake-community clubhouses or lodges at Beaver Lake and Lake Waconda (these may rent only to members). Also the Otoe County fairgrounds in Syracuse (from memory), and the Nemaha County towns missing from the list.",
+   "towns": [
+    "South Bend NE",
+    "Alvo NE",
+    "Eagle NE",
+    "Murray NE",
+    "Beaver Lake NE",
+    "Lake Waconda NE",
+    "Otoe NE",
+    "Julian NE",
+    "Syracuse NE",
+    "Palmyra NE",
+    "Auburn NE",
+    "Brownville NE",
+    "Peru NE"
+   ],
+   "why": "South Bend, Alvo, Otoe and Julian had only shared searches that returned aggregators. Eagle found a restaurant but no village or Legion hall, and Murray found no rentable hall. Beaver Lake and Lake Waconda got one combined search that returned nothing relevant. Syracuse lists only Williams Park. Palmyra appeared only in a combined search. Nemaha County is in the region, but none of its towns is on the town list. They may be past an hour, so check drive time first."
+  },
+  {
+   "scope": "Iowa small towns and county towns missing from the list: community and city halls, Legion and fire halls, park shelters and fairgrounds. Read the Mills, Fremont, Shelby and Monona county polling-place lists the way the Harrison list was read. Also check Lewis and Clark State Park near Onawa (from memory).",
+   "towns": [
+    "Shelby IA",
+    "Dunlap IA",
+    "Onawa IA",
+    "Sidney IA",
+    "Portsmouth IA",
+    "Tennant IA",
+    "Corley IA",
+    "Blencoe IA",
+    "River Sioux IA",
+    "California Junction IA",
+    "Emerson IA",
+    "Hastings IA",
+    "Silver City IA",
+    "Mineola IA",
+    "Randolph IA",
+    "Percival IA",
+    "Bartlett IA"
+   ],
+   "why": "Shelby County is in the region, but only Portsmouth, Tennant and Corley are listed, all with nothing found. The town of Shelby, on I-80, is not on the list. Monona County has only Blencoe on the list; Onawa is not. Dunlap (Harrison County) and Sidney (Fremont County) are also not on the list (check drive time for Onawa and Sidney). The listed Mills and Fremont County villages each got one combined search with no result. River Sioux was not searched at all."
+  }
+ ],
+ "logs": [
+  "Find: 218 distinct candidates from 10 of 10 agents; 137 searches reported"
+ ]
+}
