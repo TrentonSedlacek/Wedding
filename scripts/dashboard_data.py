@@ -118,6 +118,8 @@ def main():
             "website_kind": "own_site" if str(m.get("website", "")).startswith("http") else found_sites.get(s["id"], {}).get("kind", ""),
             "listings": venue_listings(list(dict.fromkeys(s["evidence"].split())), m.get("official_name") or s["name"], s["town"],
                                        m.get("website", "")),
+            # Where the place was first seen, kept as the last-resort link for a place with no site or venue page.
+            "found_at": next((u for u in s["evidence"].split() if u.startswith("http")), ""),
             "address": m.get("address", ""),
             "lat": num(g.get("lat")), "lon": num(g.get("lon")), "geo_basis": g.get("geo_basis", ""),
             "drive_median": num(g.get("median_min")), "drive_fastest": num(g.get("min_min")),

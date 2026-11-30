@@ -158,5 +158,12 @@
   "kind": "social_page",
   "evidence": "Search surfaced this Facebook page for The FarmHouse Event Center listing 995 County Rd 20, Wahoo, NE. The Wahoo city venue map PDF shows the same address and phone 402-443-9447. No standalone website found. The page was not opened (not fetched).",
   "note": "Phone (402) 443-9447."
+ },
+ {
+  "id": "v0455",
+  "website": "https://smallsfruitfarm.com",
+  "kind": "own_site",
+  "note": "Not fetched: host did not resolve in this session's network. Domain taken from search-result listings for the farm; no evidence found that it hosts weddings.",
+  "evidence": "Search results describing the 33-acre orchard 3 miles east of Mondamin, IA (Loess Hills) gave smallsfruitfarm.com and phone (712) 646-2723 as its website and phone. Could not open the page to confirm."
  }
 ]

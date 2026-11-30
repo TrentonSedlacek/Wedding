@@ -336,7 +336,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
         && (!p.catering || (p.catering === 'outside' ? ['outside_allowed', 'none_provided'].includes(v.catering) : v.catering === p.catering)))
         .map((v) => ({ id: v.id, name: v.name, town: v.town, state: v.state, type: v.type, seated: v.seated, other_max: otherMax(v),
           drive_median: v.drive_median, catering: v.catering, rating: v.rating, rating_count: v.rating_count,
-          website: safeUrl(v.website) || '', listing: asList(v.listings).find((u) => safeUrl(u)) || '',
+          website: safeUrl(v.website) || '', listing: asList(v.listings).find((u) => safeUrl(u)) || '', found_at: safeUrl(v.found_at) || '',
           lat: v.lat, lon: v.lon, geo_basis: v.geo_basis, holds: holdsClass(v, p.guests) }));
     },
   });
@@ -588,7 +588,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const row = el('div', 'wv-row');
     const more = el('button', 'wv-btn', 'Details'); more.type = 'button'; more.addEventListener('click', () => openPlace(v.id));
     row.append(more);
-    const site = linkEl(v.website, 'Website') || linkEl(v.listing, 'Listing'); if (site) row.append(site);
+    const site = linkEl(v.website, 'Website') || linkEl(v.listing, 'Listing') || linkEl(v.found_at, 'Where found'); if (site) row.append(site);
     c.replaceChildren(close, el('b', null, v.name), el('span', null, `${v.town}, ${v.state}${v.drive_median != null ? `, ${Math.round(v.drive_median)} min drive` : ''}`), el('span', null, sizeText(v)), row);
     c.hidden = false;
   }
@@ -625,7 +625,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       const tr = el('tr'); tr.dataset.key = encodeURIComponent(v.id);
       const place = el('td', 'wv-place'); place.append((starred.has(v.id) ? '★ ' : '') + v.name, el('span', null, `${v.town}, ${v.state}`));
       const cell = (t, cls) => el('td', cls, t);
-      const link = el('td'); const a = linkEl(v.website, 'Website', 'wv-link') || linkEl(v.listing, 'Listing', 'wv-link'); if (a) link.append(a);
+      const link = el('td'); const a = linkEl(v.website, 'Website', 'wv-link') || linkEl(v.listing, 'Listing', 'wv-link') || linkEl(v.found_at, 'Where found', 'wv-link'); if (a) link.append(a);
       const pr = cost.get(v.id);
       tr.append(place, cell(v.seated != null ? fmtInt(v.seated) : '', 'wv-r'), cell(v.other_max != null ? fmtInt(v.other_max) : '', 'wv-r'),
         cell(pr ? fmtUsd(pr.total) + (pr.basis === 'food' ? '' : '+') : '', 'wv-r'), cell(v.drive_median != null ? `${Math.round(v.drive_median)} min` : '', 'wv-r'), link);
@@ -660,6 +660,7 @@ details.wv-how > div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     const links = el('div', 'wv-links');
     const site = linkEl(v.website, 'Website'); if (site) links.append(site);
     for (const u of asList(v.listings)) { if (!site || hostOf(u) !== hostOf(v.website)) { const a = linkEl(u); if (a) links.append(a); } }
+    if (!links.childNodes.length) { const a = linkEl(v.found_at, 'Where it was found'); if (a) links.append(a); }
     if (links.childNodes.length) kids.push(links);
     const pr = priceAt(v, p.guests);
     const facts = el('div', 'wv-facts');
