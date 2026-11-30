@@ -218,6 +218,10 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   const fmtInt = d3.format(',');
   const fmtUsd = (v) => v == null ? '' : (v >= 10000 ? '$' + d3.format(',.0f')(Math.round(v / 100) * 100) : '$' + d3.format(',.0f')(v));
   const fmtPct = d3.format('.0%');
+  // The dashboard hands nested values in a row to the page as JSON text, so lists and records are read through these.
+  const parsed = (x, open) => { if (typeof x !== 'string' || !x.trim().startsWith(open)) return null; try { return JSON.parse(x); } catch (e) { return null; } };
+  const asList = (x) => Array.isArray(x) ? x : (parsed(x, '[') || []);
+  const asObj = (x) => x && typeof x === 'object' ? x : parsed(x, '{');
   const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//i.test(u)) ? u : null;
   window.wvUrl = safeUrl;
 
@@ -241,7 +245,7 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
   const DINNER = /dinner|plated|buffet|package|wedding|entr[eé]e|family.style|duet|station|per guest/i;
   const PEAK = /saturday|peak|prime|summer|may|june|july|august|september|october/i;
   const priceAt = (v, g) => {
-    const items = (v.prices || []).filter((p) => p.low > 0);
+    const items = asList(v.prices).filter((p) => p && p.low > 0);
     const text = (p) => `${p.quote || ''} ${p.when || ''}`;
     const rentals = items.filter((p) => p.item === 'rental' && p.unit === 'flat');
     const peak = rentals.filter((p) => PEAK.test(text(p)));
@@ -605,15 +609,16 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
     row('Alcohol', ({ venue_bar: 'Venue bar', licensed_outside: 'Licensed outside bartender', byob: 'Bring your own', none: 'No alcohol', not_stated: 'Not stated' })[v.alcohol] || v.alcohol);
     row('Rating', v.rating != null ? `${v.rating} from ${fmtInt(v.rating_count || 0)} reviews on ${v.rating_source} ` : 'none found', v.rating != null && v.rating_url ? sourceLink(v.rating_url, 'source') : '');
     for (const [k, label] of [['air_conditioning', 'Air conditioning'], ['ceremony_on_site', 'Ceremony on site'], ['rain_plan', 'Rain plan'], ['accessibility', 'Accessibility'], ['lgbtq', 'LGBTQ+ statement'], ['lodging', 'Lodging'], ['end_time', 'End time'], ['booking_window', 'Booking window']]) {
-      const o = v[k]; if (!o) continue;
+      const o = asObj(v[k]); if (!o) continue;
       const q = document.createElement('span'); q.className = 'wv-quote'; q.textContent = o.quote ? ` "${o.quote}" ` : ' ';
       row(label, o.value || '', q, o.url ? sourceLink(o.url, 'source') : '');
     }
     kids.push(dl);
-    if (v.spaces && v.spaces.length) {
+    const spaces = asList(v.spaces), prices = asList(v.prices);
+    if (spaces.length) {
       const hh = document.createElement('h2'); hh.textContent = 'Spaces and the figures read'; kids.push(hh);
       const ul = document.createElement('ul'); ul.className = 'wv-list';
-      for (const s of v.spaces) {
+      for (const s of spaces) {
         const li = document.createElement('li');
         const t = document.createElement('span');
         const figs = [['seated', 'seated'], ['standing', 'standing'], ['ceremony', 'ceremony'], ['unlabeled', 'maximum']].filter(([k]) => s[k] != null).map(([k, l]) => `${fmtInt(s[k])} ${l}`);
@@ -623,10 +628,10 @@ details.wv-notes div { display: grid; gap: var(--cds-gap-sm); padding-top: var(-
       }
       kids.push(ul);
     }
-    if (v.prices && v.prices.length) {
+    if (prices.length) {
       const hh = document.createElement('h2'); hh.textContent = 'Prices read'; kids.push(hh);
       const ul = document.createElement('ul'); ul.className = 'wv-list';
-      for (const x of v.prices) {
+      for (const x of prices) {
         const li = document.createElement('li');
         const t = document.createElement('span');
         const amt = x.unit === 'percent' ? `${x.low}%${x.high != null && x.high !== x.low ? ' to ' + x.high + '%' : ''}` : `${fmtUsd(x.low)}${x.high != null && x.high !== x.low ? ' to ' + fmtUsd(x.high) : ''}${x.unit === 'per_person' ? ' a guest' : x.unit === 'per_hour' ? ' an hour' : ''}`;
