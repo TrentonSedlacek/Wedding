@@ -32,7 +32,7 @@ def load(journals):
                 vid = v.get("id") or v.get("cid")
                 if not vid:
                     continue
-                if "status" in v:
+                if "official_name" in v:  # only main readings carry it; price readings sometimes add status or capacity
                     d["main"][vid] = {**v, "run": run}
                 else:
                     d["prices"].setdefault(vid, []).append({**v, "run": run})
@@ -64,22 +64,22 @@ def main(journals):
         if not m:
             rows.append({"id": s["id"], "name": s["name"], "town": s["town"], "state": s["state"], "county": s["county"],
                          "tier": s["tier"], "read": "no"}); continue
-        c = m["capacity"]
+        c = m.get("capacity") or {}
         prices = pooled_prices(m, d["prices"].get(s["id"], []))
         rl, rh = lo_hi(prices, {"rental"}, "flat")
         pl, ph = lo_hi(prices, {"per_person_food", "package_per_person"}, "per_person")
         fl, fh = lo_hi(prices, {"fb_minimum"}, "flat")
         best = max(m.get("ratings") or [{}], key=lambda r: r.get("count") or 0)
         second_cat = next((x["catering"]["policy"] for x in d["prices"].get(s["id"], []) if x.get("catering")), "")
-        cat = m["catering"]["policy"]
+        cat = (m.get("catering") or {}).get("policy", "not_stated")
         rows.append({
             "id": s["id"], "name": m.get("official_name") or s["name"], "town": s["town"], "state": s["state"],
-            "county": s["county"], "tier": s["tier"], "read": "yes", "status": m["status"], "type": m["type"],
-            "markets_weddings": m["markets_weddings"], "website": m.get("website", ""), "address": m.get("address", ""),
+            "county": s["county"], "tier": s["tier"], "read": "yes", "status": m.get("status", ""), "type": m.get("type", ""),
+            "markets_weddings": m.get("markets_weddings", ""), "website": m.get("website", ""), "address": m.get("address", ""),
             "seated_max": c.get("seated_max"), "standing_max": c.get("standing_max"), "ceremony_max": c.get("ceremony_max"),
             "unlabeled_max": c.get("unlabeled_max"), "min_guests": c.get("min_guests"),
             "catering": cat if cat != "not_stated" or not second_cat else second_cat,
-            "alcohol": m["alcohol"]["policy"], "rental_low": rl, "rental_high": rh, "per_person_low": pl,
+            "alcohol": (m.get("alcohol") or {}).get("policy", "not_stated"), "rental_low": rl, "rental_high": rh, "per_person_low": pl,
             "per_person_high": ph, "fb_min_low": fl, "fb_min_high": fh, "price_items": len(prices),
             "rating": best.get("rating", ""), "rating_count": best.get("count", ""), "rating_source": best.get("source", ""),
             "pages_read": len(m.get("pages_read") or []), "run": m["run"]})
