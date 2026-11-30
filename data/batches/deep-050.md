@@ -1,0 +1,5 @@
+- v0498: Country Sliced Ham & Cafe, Lincoln, NE (found as restaurant_bar; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0499: Courtside Banquet Hall, Lincoln, NE (found as hall_fraternal; address 333 Speedway Circle, Lincoln, NE 68502; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0501: Crooked Creek Golf Club, Lincoln, NE (found as country_golf_club; seen at https://www-eur.cvent.com/venues/lincoln/golf-course/crooked-creek-golf-club/venue-403e79a4-4385-4fdb-b1de-0ecec7e7f1f3)
+- v0505: Delray 817, Lincoln, NE (found as event_venue; website https://www.817venues.com/; seen at https://www.817venues.com/ https://www.theknot.com/marketplace/delray-817-lincoln-ne-2054750)
+- v0507: Embassy Suites by Hilton Lincoln, Lincoln, NE (found as hotel; seen at https://eventective.com/waverly-ne/wedding-venues https://www.hilton.com/en/hotels/lnkeses-embassy-suites-lincoln/events/)

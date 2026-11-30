@@ -1,0 +1,5 @@
+- v0951: Willow Lakes Golf Course, Offutt AFB, NE (found as country_golf_club; seen at https://www.golfnow.com/courses/1033472-willow-lakes-golf-course-dev-details)
+- v0952: American Legion Post 32 (Papillion), Papillion, NE (found as hall_fraternal; website https://www.americanlegionpost32.com/; address 230 W Lincoln St, Papillion, NE; seen at https://eventective.com/papillion-ne/american-legion-post-32-701193.html https://eventective.com/papillion-ne/party-event-venues)
+- v0953: Bellevue Berry Farm and Pumpkin Ranch (banquet hall, Western Barn), Papillion, NE (found as barn_farm; address 11001 S 48th Street, Papillion, NE 68133; seen at https://eventective.com/papillion-ne/party-event-venues https://eventective.com/papillion-ne/wedding-venues)
+- v0955: Eagle Hills Golf Course, Papillion, NE (found as country_golf_club; seen at https://www.cvent.com/venues/papillion/golf-course/eagle-hills-golf-course/venue-7f9bdaa7-a194-4427-bbd9-9382e285c84d)
+- v0957: Hungry Moose Lodge (Bellevue Berry Farm), Papillion, NE (found as barn_farm; seen at https://www.wedding-spot.com/venue/7247/Bellevue-Berry-Farm-Hungry-Moose/)

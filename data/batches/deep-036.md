@@ -1,0 +1,5 @@
+- v0356: Sundee Event Venue, Omaha, NE (found as event_venue; address 6007 Maple Street; seen at https://www.theknot.com/marketplace/sundee-event-venue-omaha-ne-2076200)
+- v0359: TD Ameritrade Park Omaha (Charles Schwab Field), Omaha, NE (found as community_center_fairground_civic; seen at https://charlesschwabfieldomaha.com/book-your-event/ https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0360: Temple Israel, Omaha, NE (found as church_chapel; website https://www.templeisraelomaha.com; address 13111 Sterling Ridge Dr, Omaha, NE 68144; seen at https://www.templeisraelomaha.com/our-building.html)
+- v0361: Tenaska Center for Arts Engagement, Omaha, NE (found as other; website https://o-pa.org/visit-our-venues/event-rentals/; address 12th and Douglas St, Omaha, NE 68102; seen at https://o-pa.org/visit-our-venues/event-rentals/)
+- v0362: The Admiral (former Sokol Auditorium) and Sokol Underground, Omaha, NE (found as event_venue; address 2234 S 13th St, Omaha, NE; seen at https://visitnebraska.com/omaha/sokol-underground https://www.theknot.com/marketplace/the-admiral-omaha-ne-2089643)

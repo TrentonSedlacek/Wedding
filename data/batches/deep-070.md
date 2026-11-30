@@ -1,0 +1,5 @@
+- v0703: Wilderness Ridge Club & Resort, Lincoln, NE (found as country_golf_club; address 1800 Wilderness Woods Place, Lincoln, NE 68512; seen at https://www.allisongarrett.com/nebraska-wedding-reception-venues/ https://www.herecomestheguide.com/wedding-venues/nebraska/wilderness-ridge-country-club)
+- v0704: WSI Banquet Hall, Lincoln, NE (found as hall_fraternal; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0705: Yes Chef at Robber's Cave, Lincoln, NE (found as event_venue; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0717: Bella Terre Reception Hall & Vineyard, Glenwood, IA (found as brewery_winery_distillery; address 23375 Barrus Rd, Glenwood, IA; seen at https://eventective.com/council-bluffs-ia/party-event-venues/?p=2 https://weddingwire.com/biz/bella-terre-glenwood/26b315b747aac3e2.html)
+- v0719: Glenwood Golf Club, Glenwood, IA (found as country_golf_club; address 57073 240th St, Glenwood, IA; seen at https://www.golflink.com/golf-courses/ia/glenwood/glenwood-country-club)

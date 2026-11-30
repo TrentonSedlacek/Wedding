@@ -1,0 +1,5 @@
+- v0931: Tiburon Golf Club & Banquet, Gretna, NE (found as country_golf_club; address 10302 S 168th St; seen at https://www.theknot.com/marketplace/tiburon-golf-club-outdoor-wedding-ceremony-site-omaha-ne-244176)
+- v0932: Vala's Pumpkin Patch (party barns), Gretna, NE (found as barn_farm; address 12102 S 180th St, Gretna; seen at https://visitnebraska.com/gretna/valas-pumpkin-patch)
+- v0933: Venues at The Granary, Gretna, NE (found as event_venue; seen at https://zola.com/wedding-vendors/search/gretna-ne--wedding-venues)
+- v0935: Courtyard by Marriott Omaha La Vista, La Vista, NE (found as hotel; seen at https://eventective.com/la-vista-ne/party-event-venues https://eventective.com/la-vista-ne/wedding-venues)
+- v0936: Embassy Suites by Hilton Omaha La Vista Hotel & Conference Center, La Vista, NE (found as hotel; seen at https://eventective.com/la-vista-ne/party-event-venues https://eventective.com/la-vista-ne/wedding-venues)

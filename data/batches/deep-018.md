@@ -1,0 +1,5 @@
+- v0195: First Christian Church Omaha, Omaha, NE (found as church_chapel; address 6630 Dodge St, Omaha, NE 68132; seen at https://www.weddingwire.com/biz/first-christian-church-omaha-omaha/7ca780b5fee20042.html)
+- v0196: First Unitarian Church of Omaha (First UU, 'The Wedding Church'), Omaha, NE (found as church_chapel; website https://firstuuomaha.org/weddings; address 3114 Harney St, Omaha, NE 68131; seen at https://firstuuomaha.org/weddings)
+- v0197: First Unitarian Universalist Church of Omaha, Omaha, NE (found as church_chapel; seen at https://firstuuomaha.org/weddings)
+- v0198: Fleming's Prime Steakhouse & Wine Bar, Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/wedding-venues https://www.flemingssteakhouse.com/locations/ne/omaha/private-dining)
+- v0199: Florence City Hall, Omaha, NE (found as hall_fraternal; address 2864 State St, Omaha, NE; seen at https://www.theknot.com/marketplace/florence-city-hall-omaha-ne-2021226)

@@ -1,0 +1,5 @@
+- v0190: Field Club of Omaha (Johnny Goodman Room), Omaha, NE (found as country_golf_club; website https://theknot.com/marketplace/the-field-club-of-omaha-omaha-ne-624652; seen at https://omahachamber.org/member-updates/special-for-hosting-an-event-at-the-field-club-of-omaha)
+- v0191: Fig Omaha, Omaha, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/fig-omaha)
+- v0192: Film Streams (Ruth Sokolof Theater and Dundee Theater), Omaha, NE (found as event_venue; seen at https://filmstreams.org/rentals)
+- v0193: Firefighters Union Hall, Omaha, NE (found as hall_fraternal; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0194: First Central Congregational Church, Omaha, NE (found as church_chapel; website https://firstcentral.org; address 421 S 36th St, Omaha; seen at https://firstcentral.org/contact-us/wedding)

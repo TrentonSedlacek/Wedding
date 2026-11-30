@@ -1,0 +1,5 @@
+- v0209: General Crook House Museum, Omaha, NE (found as museum_garden_zoo_historic; website https://douglascohistory.org/crook-house-museum/museum-rentals/; seen at https://douglascohistory.org/crook-house-museum/museum-rentals/)
+- v0210: German American Society, Omaha, NE (found as hall_fraternal; website https://germanamericansociety.org/rental-info; address 3717 S 120th St, Omaha, NE 68144; seen at https://germanamericansociety.org/rental-info https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0212: Granite City Food & Brewery Omaha, Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0217: Hampton Inn Omaha West-Lakeside, Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/meeting-venues/?p=2 https://www.theknot.com/marketplace/omaha-palazzo-omaha-ne-647877)
+- v0219: Hampton Inn Omaha/West Dodge Road (Old Mill), Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)

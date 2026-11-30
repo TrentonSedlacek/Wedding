@@ -1,0 +1,5 @@
+- v0960: St. Columbkille Catholic Church and Parish (Social Hall, Sacred Heart Center), Papillion, NE (found as church_chapel; website saintcolumbkille.org; address 200 East 6th St, Papillion, NE 68046; seen at https://papillion.solutiosoftware.com/worship-sacraments/sacraments/holy-matrimony)
+- v0963: Tara Hills Golf Course, Papillion, NE (found as country_golf_club; address 1410 Western Hills Drive, Papillion; seen at https://www.cvent.com/venues/papillion/golf-course/tara-hills-golf-course/venue-2d14d3cf-db67-4ccd-ae5d-062ce160c042)
+- v0964: The Fireside Banquet Room, Papillion, NE (found as restaurant_bar; seen at https://www.theknot.com/marketplace/the-fireside-papillion-ne-392540 https://www.zola.com/wedding-vendors/search/papillion-ne--wedding-venues)
+- v0965: The Social Studio by CJ's Events, Papillion, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/the-fireside-banquet-room)
+- v0967: Werner Park (Hy-Vee Pavilion, covered space, party decks), Papillion, NE (found as event_venue; address 12356 Ballpark Way, Papillion, NE 68046; seen at https://www.milb.com/omaha/ballpark/special-events)

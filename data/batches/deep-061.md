@@ -1,0 +1,5 @@
+- v0616: Pioneers Park Columns, Lincoln, NE (found as park_shelter_lodge; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application)
+- v0620: Pla Mor Ballroom, Lincoln, NE (found as event_venue; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0621: Prairie Creek Inn, Lincoln, NE (found as hotel; seen at https://www.lincolntoday.co/?p=1385)
+- v0624: Residence Inn Lincoln South, Lincoln, NE (found as hotel; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0626: Roca Berry Farm, Lincoln, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/roca-berry-farm)

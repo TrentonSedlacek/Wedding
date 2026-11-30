@@ -1,0 +1,5 @@
+- v0694: Venue 5 Twenty-Two, Lincoln, NE (found as event_venue; seen at https://eventective.com/waverly-ne/wedding-venues https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0695: Venue Restaurant & Lounge, Lincoln, NE (found as restaurant_bar; address 4111 Pioneer Woods Drive, Lincoln, NE; seen at https://eventective.com/waverly-ne/wedding-venues https://www.wedding-spot.com/venue/10060/Venue-Restaurant--Lounge/)
+- v0699: Wellington Greens Home Association Clubhouse, Lincoln, NE (found as community_center_fairground_civic; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0700: Westview B&B, Lincoln, NE (found as hotel; seen at https://visitnebraska.com/lincoln/westview-bb)
+- v0702: Wick Alumni Center and Nebraska Champions Club (UNL), Lincoln, NE (found as college; address 1520 R Street, Lincoln; seen at https://eventective.com/waverly-ne/wedding-venues https://wedding-spot.com/venue/12799/nebraska-champions-club)

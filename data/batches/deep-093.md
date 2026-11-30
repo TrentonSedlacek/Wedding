@@ -1,0 +1,3 @@
+- v1034: Harvest Design Co. Boutique & Event Space, Fort Calhoun, NE (found as event_venue; website harvestdesignco.shop; address 925 N. 13th Street, Fort Calhoun, NE 68023; seen at https://www.fortcalhoun.org/meeting-and-party-spaces)
+- v1035: Northern Lights Venue, Fort Calhoun, NE (found as event_venue; website https://www.northernlightsvenue.com/; address 310 North 14th Street, Fort Calhoun, NE 68023; seen at https://www.herecomestheguide.com/wedding-venues/nebraska/northern-lights-venue)
+- v1038: ANBE Events, Herman, NE (found as event_venue; seen at https://www.weddingwire.com/biz/anbe-events/f278fcb17a8163dc.html)

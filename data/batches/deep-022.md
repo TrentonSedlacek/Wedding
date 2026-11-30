@@ -1,0 +1,5 @@
+- v0226: Hiro 88 Millard, Omaha, NE (found as restaurant_bar; address 17664 Welch Plz, Omaha, NE; seen at https://bridebook.com/us-en/wedding-venues/hiro-88-millard-omaha-nebraska-usqgnpwz8N)
+- v0227: Holiday Inn Downtown Omaha Waterpark, Omaha, NE (found as hotel; seen at https://www.zola.com/wedding-vendors/wedding-venues/holiday-inn-downtown-omaha-waterpark https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up)
+- v0230: Holiday Inn Omaha Downtown-Airport, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0231: Home2 Suites by Hilton Omaha West, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0233: Hotel Deco Omaha, Omaha, NE (found as hotel; website https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/; seen at https://eventective.com/omaha-ne/wedding-venues https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/)

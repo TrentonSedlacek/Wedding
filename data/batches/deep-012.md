@@ -1,0 +1,5 @@
+- v0150: Champions Run, Omaha, NE (found as country_golf_club; seen at https://championsomaha.com/web/pages/events https://www.zola.com/wedding-vendors/wedding-venues/champions-run)
+- v0151: Charlie's On the Lake, Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0152: CHI Health Center Omaha (Lexus Club, suites), Omaha, NE (found as community_center_fairground_civic; seen at https://chihealthcenteromaha.com/?p=854 https://eventective.com/omaha-ne/wedding-venues)
+- v0153: Claiborne Centre, Omaha, NE (found as event_venue; address 6553 Ames Ave, Omaha, NE 68104; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)
+- v0154: Corkscrew Wine & Cheese (Blackstone), Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/wedding-venues https://prod.thevendry.com/venue/233637/corkscrew-wine-cheese-blackstone-district-omaha-ne)

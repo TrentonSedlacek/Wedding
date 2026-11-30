@@ -1,0 +1,5 @@
+- v0521: GLTC Event Space, Lincoln, NE (found as event_venue; seen at https://eventective.com/lincoln-ne/party-event-venues)
+- v0523: Government Square Park, Lincoln, NE (found as park_shelter_lodge; seen at https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Government-Square-Park/Weddings-at-Government-Square-Park)
+- v0524: Grace Chapel, Lincoln, NE (found as church_chapel; address 1345 S 16th St, Lincoln, NE; seen at https://www.theknot.com/us/joslyn-rathje-and-patrick-keegan-aug-2025/travel)
+- v0525: Graduate by Hilton Lincoln, Lincoln, NE (found as hotel; seen at https://theknot.com/marketplace/graduate-lincoln-lincoln-ne-2043068 https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0526: Graduate Lincoln, Lincoln, NE (found as hotel; seen at https://www.theknot.com/marketplace/graduate-by-hilton-lincoln-lincoln-ne-2043068)

@@ -1,0 +1,5 @@
+- v0133: Benson Park Golf Course clubhouse (city course), Omaha, NE (found as country_golf_club; seen at https://www.golfpass.com/travel-advisor/courses/1021-benson-park-golf-course?page=2)
+- v0136: Blue Sky Patio and Pickleball, Omaha, NE (found as other; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0138: BLUEBARN Theatre, Omaha, NE (found as event_venue; seen at https://www.cvent.com/venues/ru-RU/omaha/entertainment-venue/bluebarn-theatre/venue-338fcbea-6d1b-4e02-93ca-7b754a45ee6d)
+- v0140: Bob & Willie's Wonderbowl Regency, Omaha, NE (found as other; seen at https://eventective.com/omaha-ne/wedding-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0141: Bohemian Gardens (former Czech dance hall), Omaha, NE (found as event_venue; address 1424 S 13th St, Omaha; seen at https://www.herecomestheguide.com/wedding-venues/nebraska/the-bohemian-gardens https://www.wowt.com/2026/10/13/behind-brick-wall-historic-venue-revitalizes-czech-landmark-omaha/)

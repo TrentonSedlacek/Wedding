@@ -63,9 +63,11 @@ def main(out_path, *find_paths):
         d = json.load(open(path))
         for a in d["agents"]:
             # A town name shared by two states (Weston, Avoca, Oakland) goes to the state the agent's region names.
-            default = "IA" if re.search(r"iowa|pott|harrison|mills|shelby|-ia$|cb-", a["key"] + " " + (d.get("region") or "").split(" and ")[0].lower()) else "NE"
+            # The Sarpy and Pottawattamie run's shared names (Oakland, Avoca, Weston) were all Iowa towns.
+            default = "IA" if ("sarpy-pott" in path or re.search(r"iowa|pott|harrison|mills|shelby|-ia$|cb-", a["key"])) else "NE"
             for c in a["candidates"]:
-                k = place_key(c["town"], default, towns)
+                m = re.search(r",\s*(IA|NE|MO|Iowa|Nebraska)\b", c.get("address") or "")
+                k = place_key(c["town"], STATE_WORDS[m.group(1).lower()] if m else default, towns)
                 r = {"name": c["name"].strip(), "town": k[0] if k else c["town"].strip(), "state": k[1] if k else "",
                      "category": c["category"], "markets_weddings": c["markets_weddings"], "website": c.get("website", ""),
                      "address": c.get("address", ""), "evidence": c["evidence_url"], "source": f"{path.rsplit('/', 1)[-1][5:-5]}:{a['key']}"}

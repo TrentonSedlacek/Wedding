@@ -1,0 +1,5 @@
+- v0663: Suite Events, Lincoln, NE (found as event_venue; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0664: Suite One Eleven Event Venue, Lincoln, NE (found as event_venue; address 6891 A Street, Lincoln, NE; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0666: Sunken Gardens (wedding site), Lincoln, NE (found as museum_garden_zoo_historic; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Reservations/Wedding-Reservation-Application)
+- v0667: The Apothecary Lofts & Ridnour Room, Lincoln, NE (found as event_venue; address 140 N. 8th Street, Lincoln, NE; seen at https://eventective.com/waverly-ne/wedding-venues https://www.theknot.com/marketplace/apothecary-lofts-and-ridnour-room-lincoln-ne-477862)
+- v0668: The Barred Owl @ The Scarlet Hotel, Lincoln, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/the-barred-owl-the-scarlet-hotel)

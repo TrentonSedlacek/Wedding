@@ -1,0 +1,5 @@
+- v0041: Bay Hills Golf Club at Buccaneer Bay, Plattsmouth, NE (found as country_golf_club; address 3200 Buccaneer Blvd, Plattsmouth, NE 68048; seen at https://visitcasscounty.com/directory/bay-hills-at-buccaneer-bay/)
+- v0046: Lake Ridge Golf Course and Sports Bar, Plattsmouth, NE (found as country_golf_club; address 1536 Country Club Circle, Plattsmouth, NE 68048; seen at https://visitcasscounty.com/directory-directory/categories/group-facilities/)
+- v0047: Plattsmouth Community Center, Plattsmouth, NE (found as community_center_fairground_civic; seen at https://www.wedding-spot.com/venue/13546/plattsmouth-community-center/)
+- v0048: Plattsmouth Community/Senior Center, Plattsmouth, NE (found as community_center_fairground_civic; address 308 S 18th St, Plattsmouth, NE 68048; seen at https://www.wedding-spot.com/venue/13546/plattsmouth-community-center/)
+- v0051: Rock Hill Windmill Event Center, Plattsmouth, NE (found as event_venue; address 5910 Ranch Rd, Plattsmouth, NE 68048; seen at https://www.eventective.com/council-bluffs-ia/wedding-venues/ https://www.herecomestheguide.com/wedding-venues/nebraska/rock-hill-windmill-event-center)

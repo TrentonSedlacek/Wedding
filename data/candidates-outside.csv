@@ -52,12 +52,8 @@ Panama Presbyterian Church,Panama,NE,church_chapel,unknown,,,https://www.faithst
 Sprague Community Church,Sprague,NE,church_chapel,unknown,,,https://www.punchbowl.com/vendors/ne-nebraska/sprague/c-church.amp,pilot:gap-r2-2
 Roca Methodist church,Roca,NE,church_chapel,unknown,,,https://www.faithstreet.com/roca-ne/denominations/methodist-umc,pilot:gap-r2-2
 Loess Hills Lodge at Hitchcock Nature Center,Honey Creek,,park_shelter_lodge,unknown,,,https://www.unleashcb.com/blog/venues_in_council_bluffs/,sarpy-pott:directories
-Willow Creek,Shelby,NE,event_venue,yes,,,https://www.eventective.com/council-bluffs-ia/wedding-venues/?p=2,sarpy-pott:directories
 "Heartwood Pavilion, Hitchcock Nature Center",Honey Creek,,park_shelter_lodge,unknown,https://pottconservation.com/facilities/heartwood_pavilion,,https://pottconservation.com/facilities,sarpy-pott:public
 "Loess Hills Lodge (Bluestem Room and Goldfinch Room), Hitchcock Nature Center",Honey Creek,,park_shelter_lodge,unknown,https://pottconservation.com/facilities/the_bluestem_room_at_the_loess_hills_lodge,,https://pottconservation.com/facilities,sarpy-pott:public
-Willow Creek,Shelby,NE,barn_farm,yes,,,https://www.zola.com/wedding-vendors/search/avoca-ia--wedding-venues--ballrooms-banquet-halls,sarpy-pott:halls
-Bella Terre Vineyard & Reception Hall,Shelby,NE,brewery_winery_distillery,yes,,,https://www.bbb.org/us/ia/avoca/category/event-center,sarpy-pott:halls
-Willow Creek Barn & Glass Chapel,Shelby,NE,barn_farm,yes,willowcreekglasschapel.com,"4066 325th St, Shelby, IA 51570",https://www.herecomestheguide.com/wedding-venues/iowa/willow-creek,sarpy-pott:commercial
 Big Grove Village,Pottawattamie County (town not stated),,event_venue,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
 Breezy Lodge,Pottawattamie County (town not stated),,park_shelter_lodge,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
 Loess Hills Lodge,Pottawattamie County (town not stated),,park_shelter_lodge,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
@@ -65,6 +61,21 @@ Olsen Lodge,Pottawattamie County (town not stated),,park_shelter_lodge,unknown,,
 Palace Event Center,Pottawattamie County (town not stated),,event_venue,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
 The Greenhouse Event Space,Pottawattamie County (town not stated),,event_venue,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
 UMBA Hall,Pottawattamie County (town not stated),,hall_fraternal,unknown,,,https://www.unleashcb.com/venues/,sarpy-pott:rooms
+Glacial Till Vineyard and Winery,Palmyra,NE,brewery_winery_distillery,unknown,,,https://visitnebraska.com/ashland/glacial-till-cider-house-tasting-room,gaps:known-places
+Snyder Auditorium,Snyder,NE,community_center_fairground_civic,unknown,,,https://dodgecounty.nebraska.gov/sites/default/files/doc/Publication%20G2024%20NOTICE.doc,gaps:north-villages
+Howells Community Center,Howells,NE,community_center_fairground_civic,unknown,,,https://colfaxcountyne.gov/election-office/precinct-and-polling-location/,gaps:north-villages
+Clarkson Fire Station,Clarkson,NE,hall_fraternal,unknown,,,https://colfaxcountyne.gov/election-office/precinct-and-polling-location/,gaps:north-villages
+St. Joseph's Hall,Earling,IA,church_chapel,unknown,,"118 Main Street, Earling, IA 51530",https://shelbycounty.iowa.gov/auditor/voting_precincts/,gaps:iowa-small
+Therkildsen Center,Harlan,IA,community_center_fairground_civic,unknown,,"706 Victoria Street, Harlan, IA 51537",https://shelbycounty.iowa.gov/auditor/voting_precincts/,gaps:iowa-small
+Elk Horn City Hall,Elk Horn,IA,community_center_fairground_civic,unknown,,"4212 Main Street, Elk Horn, IA 51531",https://shelbycounty.iowa.gov/auditor/voting_precincts/,gaps:iowa-small
+Irwin Community Building,Irwin,IA,community_center_fairground_civic,unknown,,"404 Ann Street, Irwin, IA 51446",https://shelbycounty.iowa.gov/auditor/voting_precincts/,gaps:iowa-small
+The Acreage,Palmyra,NE,barn_farm,yes,,"563 County Road L, Palmyra, NE 68418",https://www.herecomestheguide.com/wedding-venues/nebraska/the-acreage,gaps:ln-known
+Roca Ridge Events,Roca,NE,barn_farm,yes,,,https://weddingwire.com/c/ne-nebraska/lincoln/barn-farm-weddings/501-vendors.html,gaps:ln-known
+Roca Berry Farm,Roca,NE,barn_farm,yes,,,https://eventective.com/waverly-ne/wedding-venues,gaps:ln-known
+Sesostris Shrine Center,Roca,NE,hall_fraternal,yes,,,https://eventective.com/waverly-ne/wedding-venues,gaps:ln-known
+Bosona Events,Bennet,NE,event_venue,unknown,,,https://eventective.com/waverly-ne/wedding-venues,gaps:ln-known
+Hillside Events,Denton,NE,event_venue,yes,,,https://eventective.com/waverly-ne/wedding-venues,gaps:ln-known
+Junto Wine,Seward,NE,brewery_winery_distillery,yes,,,https://eventective.com/waverly-ne/wedding-venues,gaps:ln-known
 Bosona Events,Bennet,NE,,yes,,,https://www.zola.com/wedding-vendors/wedding-venues/bosona-events,zola
 Junto Wine,Seward,NE,,yes,,,https://www.zola.com/wedding-vendors/wedding-venues/junto-wine,zola
 Indian Creek,Elkhorn,NE,,yes,,,https://www.zola.com/wedding-vendors/wedding-venues/indian-creek--2,zola

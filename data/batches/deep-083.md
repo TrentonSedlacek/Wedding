@@ -1,0 +1,5 @@
+- v0904: Platteview Country Club, Bellevue, NE (found as country_golf_club; address 4215 Platteview Rd, Bellevue, NE 68123; seen at https://eventective.com/bellevue-ne/party-event-venues https://eventective.com/papillion-ne/wedding-venues)
+- v0906: Scott Conference Center, Bellevue, NE (found as college; seen at https://www.zola.com/wedding-vendors/search/bellevue-ne--wedding-venues--limited-services)
+- v0907: St. Bernadette Catholic Church (Bellevue), Bellevue, NE (found as church_chapel; website saintbernadette.com; address 7600 South 42nd St, Bellevue, NE 68147; seen at https://www.saintbernadette.com/uploads/docs/sacraments/weddingpolicyapr2024.pdf)
+- v0908: St. Mary Catholic Church (Bellevue), Bellevue, NE (found as church_chapel; website stmarysbellevue.com; address 2302 Crawford St, Bellevue, NE; seen at https://stmarysbellevue.com/sacraments/marriage)
+- v0909: The Light House, Bellevue, NE (found as event_venue; website https://thelh.org/; address 119 W Mission Avenue, Bellevue, NE; seen at https://eventective.com/bellevue-ne/party-event-venues https://www.eventective.com/bellevue-ne/the-light-house-793025.html)

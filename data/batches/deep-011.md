@@ -1,0 +1,5 @@
+- v0142: Brickway Brewery & Distillery, Omaha, NE (found as brewery_winery_distillery; seen at https://eventective.com/omaha-ne/brickway-brewery-distillery-771455.html https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0143: BW Plus Midwest Inn, Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0144: Cafe Postale, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/cafe-postale-omaha-ne-2067837)
+- v0145: Cambria Omaha, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0148: Castle Barrett Reception Hall, Omaha, NE (found as private_estate_rental; address 4330 Leavenworth St, Omaha, NE 68105; seen at https://www.theknot.com/marketplace/castle-barrett-omaha-ne-539867 https://www.yellowpages.com/omaha-ne/banquet-facility)

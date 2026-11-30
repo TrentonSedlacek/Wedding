@@ -1,0 +1,5 @@
+- v0911: Tregaron Golf Course, Bellevue, NE (found as country_golf_club; address 13909 Glengarry Circle, Bellevue, NE 68123; seen at https://golfadvisor.com/courses/1013-tregaron-golf-course)
+- v0912: Venues at The Granary, Bellevue, NE (found as event_venue; seen at https://www.zola.com/wedding-vendors/search/bellevue-ne--wedding-venues)
+- v0917: D'Elegance Chapel and Reception Hall, Gretna, NE (found as event_venue; seen at https://www.punchbowl.com/vendors/ne-nebraska/gretna/c-venues?page=2)
+- v0929: St. Patrick Church and Parish Center (Gretna), Gretna, NE (found as church_chapel; website https://stpatricksgretna.org/; address 508 Angus St, Gretna, NE; seen at https://stpatricksgretna.org/parish-center)
+- v0930: Stories Coffee Company (private events), Gretna, NE (found as restaurant_bar; seen at https://www.eventective.com/gretna-ne/party-event-venues/ https://www.eventective.com/gretna-ne/wedding-venues/)

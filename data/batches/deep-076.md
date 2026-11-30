@@ -1,0 +1,5 @@
+- v0816: Holiday Inn Hotel & Suites Council Bluffs I-29, Council Bluffs, IA (found as hotel; address 2202 River Road, Council Bluffs, IA; seen at https://eventective.com/council-bluffs-ia/party-event-venues https://www.theknot.com/marketplace/holiday-inn-and-suites-council-bluffs-i29-council-bluffs-ia-2055387)
+- v0819: Hoy Kilnoski Reception Center, Council Bluffs, IA (found as event_venue; seen at https://www.unleashcb.com/blog/venues_in_council_bluffs/)
+- v0829: Palace Event Center, Council Bluffs, IA (found as event_venue; seen at https://www.unleashcb.com/venues/)
+- v0835: River's Edge Pavilion / Tom Hanafan River's Edge Park, Council Bluffs, IA (found as park_shelter_lodge; website https://www.unleashcb.com/venues/rivers_edge_pavilion; seen at https://unleashcb.com/venues/rivers_edge_pavilion/ https://www.unleashcb.com/blog/venues_in_council_bluffs/)
+- v0837: St. Patrick Catholic Church (reception hall), Council Bluffs, IA (found as church_chapel; address 4 Valley View Dr, Council Bluffs, IA; seen at https://www.theknot.com/marketplace/st-patrick-catholic-church-council-bluffs-ia-972261)

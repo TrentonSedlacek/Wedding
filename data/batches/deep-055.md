@@ -1,0 +1,5 @@
+- v0546: Holmes Lake Golf Course and Clubhouse, Lincoln, NE (found as country_golf_club; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Lake-Park/Holmes-Wedding-Location)
+- v0547: Holmes Lake Park (wedding location), Lincoln, NE (found as park_shelter_lodge; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Park/Holmes-Wedding-Location)
+- v0550: Holmes Lake Park wedding site (open field south of Hyde Observatory), Lincoln, NE (found as park_shelter_lodge; address Holmes S Shore Rd, Lincoln NE 68506; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Holmes-Lake-Park/Holmes-Wedding-Location)
+- v0551: Holy Trinity Episcopal Church, Lincoln, NE (found as church_chapel; address 6001 A St, Lincoln, NE; seen at https://www.theknot.com/us/brooke-kreikemeier-and-parker-durham-aug-2026)
+- v0556: Hyatt Place Lincoln/Downtown Haymarket, Lincoln, NE (found as hotel; seen at https://eventective.com/waverly-ne/wedding-venues)

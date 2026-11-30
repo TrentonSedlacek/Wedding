@@ -1,0 +1,5 @@
+- v0060: WaConDa Woods & Gardens, Union, NE (found as private_estate_rental; address WaConDa Road, Union, NE 68455; seen at https://www.eventective.com/syracuse-ne/wedding-venues/ https://www.theknot.com/marketplace/waconda-woods-and-gardens-union-ne-2038289)
+- v0077: Fremont City Auditorium (East Community Room), Fremont, NE (found as community_center_fairground_civic; website https://fremontne.gov/871/Facility-Rentals; address 925 N Broad St, Fremont, NE 68025; seen at https://fremontne.gov/871/Facility-Rentals)
+- v0079: Fremont Golf Club, Fremont, NE (found as country_golf_club; seen at https://www.eventective.com/fremont-ne/wedding-venues/)
+- v0083: Heartland Country Barn, Fremont, NE (found as barn_farm; seen at https://www.weddingwire.com/biz/heartland-country-barn/f8e408dff0c81c15.html)
+- v0093: The May Brothers Building (East Wing), Fremont, NE (found as event_venue; address 105 E 6th St, Fremont, NE; seen at https://eventective.com/fremont-ne/the-may-brothers-building-701282.html)

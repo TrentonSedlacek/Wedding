@@ -1,0 +1,5 @@
+- v0307: Pacific Springs Golf Course, Omaha, NE (found as country_golf_club; seen at https://eventective.com/omaha-ne/party-event-venues https://www.eventective.com/elkhorn-ne/party-event-venues)
+- v0309: Paxton Ballroom, Omaha, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0313: Regency Lodge, Omaha, NE (found as event_venue; address 909 S 107th Ave, Omaha, NE 68114; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)
+- v0315: Relevant Center, Omaha, NE (found as church_chapel; seen at https://www.eventective.com/elkhorn-ne/party-event-venues https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0316: Residence Inn by Marriott Omaha Downtown/Old Market, Omaha, NE (found as hotel; seen at https://www.marriott.com/en-us/hotels/omart-residence-inn-omaha-downtown-old-market-area/events)

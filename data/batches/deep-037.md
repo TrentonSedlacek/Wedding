@@ -1,0 +1,5 @@
+- v0364: The Clover Leaf House, Omaha, NE (found as event_venue; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0365: The Downtown Omaha Oasis, Omaha, NE (found as event_venue; address 1402 Leavenworth, Omaha, NE; seen at https://venues.expopass.com/venues/the-downtown-omaha-oasis-omaha-uMJvwx64HN https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0366: The Durham Museum, Omaha, NE (found as museum_garden_zoo_historic; website https://durhammuseum.org/rentals/; address 801 S 10th St, Omaha, NE 68108; seen at https://durhammuseum.org/museum-rentals/ https://durhammuseum.org/rentals/)
+- v0367: The Farnam Hotel (Rosewater Ballroom), Omaha, NE (found as hotel; seen at https://www.thefarnamhotel.com/omaha-wedding-venues)
+- v0368: The Farnam, Autograph Collection, Omaha, NE (found as hotel; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://www.thefarnamhotel.com/omaha-wedding-venues)

@@ -1,0 +1,5 @@
+- v0375: The Magnolia Hotel Omaha, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/the-magnolia-hotel-omaha-omaha-ne-489475)
+- v0377: The Matt Omaha, Omaha, NE (found as event_venue; address 13th and Cass Streets; seen at https://www.partyslate.com/find-venues/wedding-venues/near/omaha-ne-usa)
+- v0378: The Old Mattress Factory, Omaha, NE (found as event_venue; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://www.wedding-spot.com/wedding-venues/nebraska/omaha/)
+- v0379: The Omar, Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/the-omar-omaha-ne-598310 https://www.zola.com/wedding-vendors/wedding-venues/the-omar-building)
+- v0380: The Omar (Omar Building), Omaha, NE (found as event_venue; seen at https://www.theknot.com/marketplace/the-omar-omaha-ne-598310 https://www.weddingwire.com/biz/omar-building-omaha/922534e246ef0fa9.html)

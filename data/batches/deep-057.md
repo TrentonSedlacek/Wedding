@@ -1,0 +1,5 @@
+- v0562: Ironhorse Bar and Event Room, Lincoln, NE (found as restaurant_bar; seen at https://eventective.com/lincoln-ne/ironhorse-private-event-room-663914.html https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0563: Ironhorse Private Event Room, Lincoln, NE (found as restaurant_bar; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0566: Jim Ager Golf Course, Lincoln, NE (found as country_golf_club; address 3761 Normal Blvd, Lincoln, NE; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Jim-Ager-Golf-Course)
+- v0571: Lancaster Event Center, Lincoln, NE (found as community_center_fairground_civic; seen at https://www.wedding-spot.com/venue/12889/lancaster-event-center/)
+- v0574: Lied Center For Performing Arts, Lincoln, NE (found as college; address 301 N 12th St, Lincoln, NE; seen at https://eventective.com/waverly-ne/wedding-venues https://liedcenter.org/node/180)

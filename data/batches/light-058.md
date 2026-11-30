@@ -1,0 +1,8 @@
+- v1031: Fort Calhoun Community Building, Fort Calhoun, NE (found as community_center_fairground_civic; address 124 S. 11th, Fort Calhoun, NE; seen at https://fortcalhoun.org/?p=2426)
+- v1032: Fort Calhoun Fire Hall, Fort Calhoun, NE (found as community_center_fairground_civic; address 602 N 14th St, Fort Calhoun, NE 68023; seen at https://www.fortcalhoun.org/meeting-and-party-spaces)
+- v1033: Fort Calhoun High School (auxiliary gym, library), Fort Calhoun, NE (found as community_center_fairground_civic; address 5876 County Rd P43, Fort Calhoun, NE 68023; seen at https://www.fortcalhoun.org/meeting-and-party-spaces)
+- v1036: Schwertley Hall (St. John's), Fort Calhoun, NE (found as church_chapel; address 203 N. 12th Street, Fort Calhoun, NE 68023; seen at https://www.fortcalhoun.org/meeting-and-party-spaces)
+- v1037: Washington County Museum, Fort Calhoun, NE (found as museum_garden_zoo_historic; seen at https://visitnebraska.com/fort-calhoun/washington-county-museum)
+- v1039: Grace United Methodist Church (Kennard), Kennard, NE (found as church_chapel; address 418 W. 2nd Street, Kennard, NE; seen at https://www.washingtoncountyne.gov/_files/ugd/a8784f_0fb6513da4234a35bad182398db90b52.pdf)
+- v1040: Kennard Auditorium, Kennard, NE (found as community_center_fairground_civic; seen at https://www.washingtoncountyne.gov/_files/ugd/a8784f_0fb6513da4234a35bad182398db90b52.pdf)
+- v1041: Washington precinct fire station, Washington, NE (found as hall_fraternal; address Dorchester St, Washington, NE; seen at https://www.washingtoncountyne.gov/_files/ugd/a8784f_0461e4c24b54432d8967e63cd6ae6379.pdf)

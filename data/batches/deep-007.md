@@ -1,0 +1,5 @@
+- v0112: 1316 Jones Street, Omaha, NE (found as event_venue; address 1316 Jones Street, Omaha, NE; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/1316-jones-street-omaha-ne-798477)
+- v0113: 1415 The Meeting Space, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/party-event-venues)
+- v0114: 1912 Benson, Omaha, NE (found as event_venue; seen at https://thevendry.com/venue/214800/1912-benson-omaha-ne)
+- v0115: 40th Street Theatre, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues)
+- v0116: A Venue on the Ridge, Omaha, NE (found as event_venue; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2 https://www.eventective.com/valley-ne/wedding-venues/)

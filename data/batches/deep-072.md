@@ -1,0 +1,5 @@
+- v0753: Lied Lodge at Arbor Day Farm, Nebraska City, NE (found as hotel; website https://www.arbordayfarm.org/accommodations/; address 2700 Sylvan Road, Nebraska City, NE 68410; seen at https://arbordayfarm.org/weddings/documents/wedding-brochure.pdf)
+- v0761: Red Gala, Nebraska City, NE (found as event_venue; seen at https://www.weddingwire.com/c/ne-nebraska/nebraska-city/wedding-venues/11-vendors.html)
+- v0766: The Golf Club at Table Creek, Nebraska City, NE (found as country_golf_club; seen at https://www.nebraskacity.com/explore)
+- v0768: Union Orchard, Nebraska City, NE (found as barn_farm; seen at https://www.nebraskacity.com/explore)
+- v0771: Wildwood Golf Course, Nebraska City, NE (found as country_golf_club; seen at https://www.nebraskacity.com/explore)

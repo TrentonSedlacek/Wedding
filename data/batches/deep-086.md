@@ -1,0 +1,5 @@
+- v0942: Lucky Bucket Brewing Company (Barrel Room), La Vista, NE (found as brewery_winery_distillery; address 11941 Centennial Rd, La Vista; seen at https://eventective.com/la-vista-ne/lucky-bucket-brewing-company-770886.html https://eventective.com/la-vista-ne/party-event-venues)
+- v0944: Smash Park La Vista, La Vista, NE (found as restaurant_bar; address 8121 S 125th St; seen at https://smashpark.com/la-vista/?p=752 https://www.eventective.com/papillion-ne/party-event-venues/)
+- v0945: The Astro, La Vista, NE (found as event_venue; seen at https://eventective.com/la-vista-ne/party-event-venues https://www.weddingwire.com/biz/the-astro/9886b6e63e67d44d.html)
+- v0947: The Steppe Center, La Vista, NE (found as event_venue; seen at https://eventective.com/la-vista-ne/party-event-venues https://eventective.com/papillion-ne/wedding-venues)
+- v0949: Offutt AFB 55th Wing Chapel (SAC Memorial Chapel and Capehart Chapel), Offutt AFB, NE (found as church_chapel; seen at https://www.offutt.af.mil/Units/55th-Wing/55th-Wing-Staff-Agencies/55th-Wing-Chapel)

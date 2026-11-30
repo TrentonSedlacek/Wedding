@@ -7,7 +7,6 @@ export const meta = {
   ],
 }
 
-const VENUES = args.venues
 const TIER = args.tier
 const CATS = ['event_venue', 'barn_farm', 'hotel', 'restaurant_bar', 'brewery_winery_distillery', 'country_golf_club',
   'museum_garden_zoo_historic', 'church_chapel', 'hall_fraternal', 'community_center_fairground_civic',
@@ -56,9 +55,9 @@ const RULES = `Rules:
 - status: operating; closed (with the evidence in notes); no_private_events if it plainly does not host private events; not_found if you cannot find it at all.
 - Never guess an address, a website or a number. List every page you read in pages_read and every page that failed to load in pages_failed.`
 
-const batches = []
-for (let i = 0; i < VENUES.length; i += args.batch) batches.push(VENUES.slice(i, i + args.batch))
-const fmt = vs => vs.map(v => `- ${v.id}: ${v.name}, ${v.town}, ${v.state} (found as ${v.category || 'a venue'}${v.website ? '; website ' + v.website : ''}${v.address ? '; address ' + v.address : ''}; seen at ${v.evidence})`).join('\n')
+// Each batch is a file of places (scripts/seed.py), read by the agent itself.
+const batches = args.batch_files
+const fmtList = vs => vs.map(v => `- ${v.id}: ${v.name}, ${v.town}, ${v.state} (found as ${v.category || 'a venue'}${v.website ? '; website ' + v.website : ''}${v.address ? '; address ' + v.address : ''}; seen at ${v.evidence})`).join('\n')
 
 const LIGHT = `This is the light pass, for places that mostly do not advertise weddings (churches, park shelters, halls, restaurants and similar). Read one to three pages per place: the rental, facility-use, private-events or shelter page if there is one, else the home page. Record status, type, whether it hosts weddings or private events, every guest capacity stated, the catering and alcohol policy, and the rental fee if one is posted. Leave ratings and other details empty unless they are on the page anyway.`
 const DEEP = `This is the deep pass, for places that host weddings. Read every relevant page: weddings, events, rentals, private dining, FAQ, pricing and packages, and every PDF packet or price sheet linked from them. Record everything in the schema. For ratings, add any rating with a review count you see on Zola, The Knot, WeddingWire, Google (in a search result), Yelp or Tripadvisor.`
@@ -74,21 +73,19 @@ const results = await pipeline(batches, async (b, _, i) => {
 
 ${TIER === 'deep' ? DEEP : LIGHT}
 
-Places in this batch (return one entry per id, in any order):
-${fmt(b)}
+Places in this batch: read the file ${b} with the Read tool first. Return one entry per id it lists, in any order.
 
 ${RULES}`, { label: `${TIER}:${i + 1}`, phase: 'Details', schema: VSCHEMA, model: 'sonnet' })
   const second = TIER === 'deep' ? agent(`You read the prices of places that host weddings, independently of anyone else's reading. For each place below, find its own website and read every page and PDF about wedding or event pricing, packages, minimums, required fees, deposits and catering and bar rules. Record each price exactly as stated, with its quote, URL and when it applies.
 
-Places (return one entry per id):
-${fmt(b)}
+Places: read the file ${b} with the Read tool first. Return one entry per id it lists.
 
 ${RULES.replace(`at most ${args.searches_per_batch} web searches`, `at most ${args.price_searches} web searches`)}`, { label: `prices:${i + 1}`, phase: 'Prices', schema: PRICE_ONLY, model: 'sonnet' }) : Promise.resolve(null)
   const [m, p] = await Promise.all([main, second])
-  return { batch: i + 1, ids: b.map(v => v.id), main: m, prices: p }
+  return { batch: b, main: m, prices: p }
 })
 
 const got = results.filter(Boolean).flatMap(r => (r.main && r.main.venues) || [])
-const missing = VENUES.map(v => v.id).filter(id => !got.some(g => g.id === id))
-log(`${TIER}: ${got.length} of ${VENUES.length} returned; ${missing.length} missing`)
-return { tier: TIER, returned: got.length, expected: VENUES.length, missing, searches: got.reduce((n, v) => n + (v.searches_used || 0), 0) }
+const failed = batches.filter((b, i) => !results[i] || !results[i].main)
+log(`${TIER}: ${got.length} places returned from ${batches.length - failed.length} of ${batches.length} batches`)
+return { tier: TIER, returned: got.length, failed_batches: failed, searches: got.reduce((n, v) => n + (v.searches_used || 0), 0) }

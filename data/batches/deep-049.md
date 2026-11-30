@@ -1,0 +1,5 @@
+- v0489: Cathedral of the Risen Christ, Lincoln, NE (found as church_chapel; seen at https://loverly.com/vendors/cathedral-of-the-risen-christ)
+- v0491: Christ United Methodist Church, Lincoln, NE (found as church_chapel; address 4530 A St, Lincoln, NE; seen at https://form.jotform.com/221956410697160)
+- v0495: Country Inn & Suites By Carlson Lincoln North, Lincoln, NE (found as hotel; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0496: Country Inn & Suites by Radisson Lincoln North Hotel and Conference Center, Lincoln, NE (found as hotel; address 5353 N 27th St, Lincoln, NE; seen at https://engine.com/hotels/lincoln-ne/wedding https://www.theknot.com/marketplace/country-inn-and-suites-by-carlson-lincoln-north-lincoln-ne-337710)
+- v0497: Country Pines, Lincoln, NE (found as barn_farm; seen at https://eventective.com/lincoln-ne/party-event-venues https://www.theknot.com/marketplace/country-pines-lincoln-ne-417795)

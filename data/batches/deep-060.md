@@ -1,0 +1,5 @@
+- v0602: Nebraska State Capitol, Lincoln, NE (found as museum_garden_zoo_historic; seen at https://capitol.nebraska.gov/visit/weddings/)
+- v0603: Nebraska Unions (Great Plains Room, Centennial Room, UNL), Lincoln, NE (found as college; seen at https://unions.unl.edu/wedding-reception-policy)
+- v0606: Oak Lake Island wedding site (Oak Lake Park), Lincoln, NE (found as park_shelter_lodge; address Sun Valley Blvd & Charleston St, Lincoln NE 68508; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Oak-Lake-Park/Weddings-at-Oak-Lake-Island)
+- v0609: Park Centers Banquet Hall, Lincoln, NE (found as hall_fraternal; address 2608 Park Blvd, Lincoln, NE; seen at https://eventective.com/lincoln-ne/park-centers-banquet-hall-690455.html https://eventective.com/waverly-ne/wedding-venues)
+- v0615: Pioneers Golf Course, Lincoln, NE (found as country_golf_club; seen at https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Golf/Pioneers-Golf-Course)

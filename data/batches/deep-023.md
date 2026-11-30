@@ -1,0 +1,5 @@
+- v0234: Hotel Deco Omaha, Tapestry Collection by Hilton, Omaha, NE (found as hotel; seen at https://www.hilton.com/en/hotels/omadeup-hotel-deco-omaha/events/)
+- v0235: Hotel Indigo Omaha Downtown, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/party-event-venues https://www.zola.com/wedding-vendors/wedding-venues/hotel-indigo-omaha-downtown)
+- v0239: Il Palazzo (Omaha Palazzo), Omaha, NE (found as event_venue; address 5110 N 132nd St, Omaha, NE; seen at https://wedding-spot.com/venue/7431/il-palazzo https://www.theknot.com/marketplace/omaha-palazzo-omaha-ne-647877)
+- v0240: Indian Creek Golf Course, Omaha, NE (found as country_golf_club; address 3825 N 202nd, Elkhorn, NE; seen at https://www.eventective.com/elkhorn-ne/party-event-venues https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0242: It's An Event! Social Hall, Omaha, NE (found as event_venue; address 8061 Blondo St, Omaha, NE 68134; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)

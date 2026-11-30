@@ -1,0 +1,5 @@
+- v0262: Le Bouillon, Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/le-bouillon-641108.html https://eventective.com/omaha-ne/wedding-venues)
+- v0263: Leo Ballroom, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://zola.com/wedding-vendors/search/omaha-ne--wedding-venues--set-up)
+- v0265: Livestock Exchange Ballrooms, Omaha, NE (found as event_venue; seen at https://eventective.com/omaha-ne/wedding-venues https://www.zola.com/wedding-vendors/wedding-venues/livestock-exchange-ballroom)
+- v0266: Lo Sole Mio Ristorante Italiano, Omaha, NE (found as restaurant_bar; seen at https://www.theknot.com/marketplace/lo-sole-mio-ristorante-italiano-omaha-ne-422435)
+- v0270: Lucile's Old Market, Omaha, NE (found as restaurant_bar; address 1316 Jones Street; seen at https://eventective.com/omaha-ne/lucile-s-old-market-581405.html https://eventective.com/omaha-ne/wedding-venues)

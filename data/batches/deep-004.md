@@ -1,0 +1,5 @@
+- v0053: Shindigs, Plattsmouth, NE (found as event_venue; address 209 S. 23rd St, Plattsmouth, NE 68048; seen at https://visitcasscounty.com/directory-directory/categories/group-facilities/)
+- v0054: The Main Event, Plattsmouth, NE (found as event_venue; address 410 Main St, Plattsmouth, NE 68048; seen at https://visitcasscounty.com/directory-directory/categories/group-facilities/ https://www.eventective.com/bellevue-ne/wedding-venues/)
+- v0055: Venue 1883, Plattsmouth, NE (found as private_estate_rental; seen at https://www.zola.com/wedding-vendors/wedding-venues/venue-1883)
+- v0057: Cloudrest Weddings, Union, NE (found as barn_farm; seen at https://www.zola.com/wedding-vendors/search/syracuse-ne--wedding-venues--indoor-space)
+- v0059: Venue 1883, Union, NE (found as barn_farm; seen at https://www.eventective.com/dunbar-ne/wedding-venues/?p=2)

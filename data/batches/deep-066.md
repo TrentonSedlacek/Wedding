@@ -1,0 +1,5 @@
+- v0670: The Confetti Corner, Lincoln, NE (found as event_venue; address 8211 Yankee Woods Dr, Lincoln, NE; seen at https://eventective.com/lincoln-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0671: The Gala - Lincoln, Lincoln, NE (found as event_venue; seen at https://eventective.com/waverly-ne/wedding-venues https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0672: The Jasmine Room by Venue, Lincoln, NE (found as event_venue; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html)
+- v0674: The Lincoln Marriott Cornhusker Hotel, Lincoln, NE (found as hotel; address 333 S 13th St, Lincoln, NE 68508; seen at https://weddingwire.com/c/ne-nebraska/lincoln/wedding-venues/11-vendors.html https://www.marriott.com/en-us/hotels/lnkfs-the-lincoln-marriott-cornhusker-hotel/events/)
+- v0675: The Nebraska Club, Lincoln, NE (found as restaurant_bar; seen at https://weddingwire.com/biz/the-nebraska-club-lincoln/025f2897533815fd.html)

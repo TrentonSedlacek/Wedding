@@ -1,0 +1,5 @@
+- v0980: Crete Carrier Riverview Lodge, Mahoney State Park, Ashland, NE (found as park_shelter_lodge; seen at https://outdoornebraska.gov/wp-content/uploads/2025/03/2025-156386-ETM-VisitorServiceGuide2025.pdf)
+- v0981: Eugene T. Mahoney State Park (Crete Carrier Riverview Lodge, Peter Kiewit Lodge), Ashland, NE (found as park_shelter_lodge; seen at https://outdoornebraska.gov/wp-content/uploads/2025/03/2025-156386-ETM-VisitorServiceGuide2025.pdf https://www.theknot.com/marketplace/eugene-t-mahoney-state-park-ashland-ne-536073)
+- v0983: Iron Horse Golf Club, Ashland, NE (found as country_golf_club; address 900 Clubhouse Drive, Ashland NE; seen at https://www.cvent.com/venues/ashland/golf-course/iron-horse-golf-club/venue-305851db-0de8-4d78-a597-80466eaaee43)
+- v0985: Quarry Oaks Golf Club, Ashland, NE (found as country_golf_club; seen at https://eventective.com/ashland-ne/party-event-venues https://eventective.com/waverly-ne/wedding-venues)
+- v0986: Strategic Air Command and Aerospace Museum, Ashland, NE (found as museum_garden_zoo_historic; website https://www.sacmuseum.org/; seen at https://www.sacmuseum.org/rentals/)

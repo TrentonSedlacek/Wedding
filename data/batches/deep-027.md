@@ -1,0 +1,5 @@
+- v0280: Millard Plaza Ballroom & Catering Service, Omaha, NE (found as event_venue; address 5339 S 139th Plz, Omaha, NE 68137; seen at https://www.yellowpages.com/omaha-ne/banquet-facility)
+- v0281: Millard Social Hall & Eddie's Catering, Omaha, NE (found as event_venue; address 10508 S 144th St, Omaha, NE; seen at https://eventective.com/omaha-ne/millard-social-hall-eddie-s-catering-641486.html https://eventective.com/omaha-ne/wedding-venues)
+- v0282: Miracle Hill Golf & Tennis Center (Legacy Room), Omaha, NE (found as country_golf_club; address 1401 North 120th Street, Omaha, NE 68154; seen at https://www.cvent.com/venues/omaha/golf-course/miracle-hill-golf-tennis-center/venue-e1bdee04-1bd9-4f0a-b80b-e3cf9183835f)
+- v0287: Oak Hills Country Club, Omaha, NE (found as country_golf_club; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/oak-hills-country-club-omaha-ne-624775)
+- v0290: Omaha Children's Museum, Omaha, NE (found as museum_garden_zoo_historic; seen at https://eventective.com/omaha-ne/wedding-venues)

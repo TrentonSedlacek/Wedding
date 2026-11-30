@@ -1,0 +1,5 @@
+- v0987: The Ball Room at Round The Bend Steakhouse, Ashland, NE (found as a venue; seen at https://www.zola.com/wedding-vendors/wedding-venues/the-ball-room-at-round-the-bend-steakhouse)
+- v0988: The Ball Room at RTB (Round The Bend), Ashland, NE (found as event_venue; address 30801 E Park Hwy, Ashland NE; seen at https://www.theknot.com/marketplace/the-ball-room-at-rtb-ashland-ne-601515)
+- v0990: The Elm, Ceresco, NE (found as event_venue; address 440 E. Elm St, Ceresco NE; seen at https://eventective.com/ceresco-ne/the-elm-761582.html https://eventective.com/waverly-ne/wedding-venues)
+- v1000: FarmHouse Event Center, Wahoo, NE (found as barn_farm; address 995 County Road 20, Wahoo NE; seen at https://eventective.com/wahoo-ne/farmhouse-event-center-702084.html)
+- v1001: Hilltop Country Club, Wahoo, NE (found as country_golf_club; seen at https://www.wahoo.ne.us/vimages/shared/vnews/stories/6258913929ef4/Map of)

@@ -1,0 +1,5 @@
+- v0169: District Loft Benson, Omaha, NE (found as event_venue; address 6121 Maple Street; seen at https://www.theknot.com/marketplace/district-loft-omaha-ne-2039091 https://www.weddingwire.com/c/ne-nebraska/omaha/banquet-hall-weddings/510-vendors.html?page=2)
+- v0170: DoubleTree by Hilton Hotel Omaha Downtown, Omaha, NE (found as hotel; seen at https://eventective.com/omaha-ne/wedding-venues https://www.hilton.com/en/hotels/omah-dt-doubletree-omaha-downtown/events)
+- v0173: Dubliner Pub, Omaha, NE (found as restaurant_bar; seen at https://eventective.com/omaha-ne/wedding-venues https://www.theknot.com/marketplace/the-omar-omaha-ne-598310)
+- v0177: Elegant Acres, Omaha, NE (found as event_venue; seen at https://weddingwire.com/biz/elegant-acres-llc/d79aa03d6fb2f7c1.html)
+- v0181: Elkhorn Shores, Omaha, NE (found as event_venue; address 23301 W Maple Rd, Elkhorn, NE 68022; seen at https://www.theknot.com/marketplace/elkhorn-shores-elkhorn-ne-2064643 https://www.weddingwire.com/biz/elkhorn-shores/bf6b24ffdc5f51ff.html)

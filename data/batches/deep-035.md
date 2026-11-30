@@ -1,0 +1,5 @@
+- v0343: St. Mary Parish Center (Holy Spirit Family), Omaha, NE (found as church_chapel; seen at https://holyspiritfamily.org/st-mary-church/smo-hall-rental https://www.holyspiritfamily.org/st-peter-church/spn-hall-rental)
+- v0344: St. Mary's Parish Center (SMO Hall), Omaha, NE (found as church_chapel; website https://holyspiritfamily.org/st-mary-church/smo-hall-rental; seen at https://holyspiritfamily.org/st-mary-church/smo-hall-rental)
+- v0345: St. Patrick Catholic Church, Omaha, NE (found as church_chapel; website https://stpatselkhorn.org; address 18602 W Maple Rd, Elkhorn, NE 68022; seen at https://stpatselkhorn.org/marriage.html)
+- v0349: Starlight Chateau, Omaha, NE (found as event_venue; seen at https://www.eventective.com/omaha-ne/wedding-venues/?p=2)
+- v0354: Stone Creek Golf Course, Omaha, NE (found as country_golf_club; address 6220 N 160th Ave, Omaha, NE; seen at https://www.cvent.com/venues/omaha/golf-course/stone-creek-golf-course/venue-b1798c29-8db5-426b-9dde-3203e74a8e68)

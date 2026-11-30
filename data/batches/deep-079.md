@@ -1,0 +1,5 @@
+- v0867: Quail Run Country Club, Neola, IA (found as country_golf_club; seen at https://zola.com/wedding-vendors/search/neola-ia--wedding-venues--golf-country-clubs)
+- v0868: Big Grove Village, Oakland, IA (found as barn_farm; address 18807 450th Street, Oakland, IA 51560; seen at https://www.unleashcb.com/venues/big_grove_village)
+- v0870: Oakland golf course (9-hole, 714 N Highway St), Oakland, IA (found as country_golf_club; address 714 N Highway St, Oakland, IA; seen at https://local.aarp.org/place/avoca-golf-and-country-club-avoca-ia.html)
+- v0871: Bella Terre Vineyard & Reception Hall, Shelby, IA (found as brewery_winery_distillery; seen at https://www.bbb.org/us/ia/avoca/category/event-center)
+- v0875: Willow Creek (Barn and Glass Chapel), Shelby, IA (found as event_venue; website willowcreekglasschapel.com; address 4066 325th St, Shelby, IA 51570; seen at https://partyslate.com/venues/willow-creek https://www.eventective.com/council-bluffs-ia/wedding-venues/?p=2)

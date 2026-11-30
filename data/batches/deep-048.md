@@ -1,0 +1,5 @@
+- v0464: Abraham Lincoln Unitarian Universalist Congregation, Lincoln, NE (found as church_chapel; seen at https://www.wedding-spot.com/venue/14454/abraham-lincoln-unitarian-universalist-congregation)
+- v0465: Acreage next to Pawnee Lake (VRBO, sleeps 12), Lincoln, NE (found as private_estate_rental; seen at https://www.vrbo.com/2163370)
+- v0479: Billy's Restaurant, Lincoln, NE (found as restaurant_bar; seen at https://eventective.com/waverly-ne/wedding-venues)
+- v0482: Boiler Brewery Company / Boiler Grand Hall, Lincoln, NE (found as brewery_winery_distillery; address 129 N 10th St, Lincoln, NE 68508; seen at https://www.wedding-spot.com/venue/14310/Boiler-Brewery-Company-Boiler-Grand-Hall/ https://www.wedding-spot.com/wedding-venues/museum-gallery-weddings/nebraska/lincoln/)
+- v0483: Bowling Lake Park (wedding site), Lincoln, NE (found as park_shelter_lodge; seen at https://lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake https://www.lincoln.ne.gov/City/Departments/Parks-and-Recreation/Parks-Facilities/Parks-A-to-Z/Bowling-Lake-Park/Weddings-at-Bowling-Lake)
